@@ -1,0 +1,109 @@
+{
+  "name": "Recent Hapa Work",
+  "schemaVersion": "1.0",
+  "updated": "2026-12-06",
+  "since": "2026-08-08",
+  "sourceBoundary": "Only public repositories, public release documentation and public demos. No owner data, private execution evidence, new career claims or refreshed private-corpus metrics.",
+  "entries": [
+    {
+      "id": "hapa-verseus-evidence",
+      "repo": "hapa-verseUs-prototype",
+      "title": "Hapa Versus",
+      "skill": "Acceptance criteria, replayable evaluation, and release qualification",
+      "statement": "A playable tactical Card prototype pairs a public browser demo with documented desktop release candidates and a replay-verifying competition workflow.",
+      "boundary": "The public browser opponent is a local heuristic. The desktop evidence is scoped to the documented test setup, and competition records do not establish stronger play or player adoption.",
+      "links": [
+        {
+          "label": "Play the browser prototype",
+          "url": "https://calderwong.github.io/hapa-verseUs-prototype/",
+          "scope": "Playable heuristic opponent"
+        },
+        {
+          "label": "Read the competition evidence",
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/blob/main/docs/reviews/2026-11-28-ai-competition-response.md",
+          "scope": "Experiment pipeline and limits"
+        },
+        {
+          "label": "Inspect the desktop candidate",
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/releases/tag/v0.1.0-friend.9",
+          "scope": "Pre-release artifact, not general availability"
+        }
+      ],
+      "claimClass": "prototype"
+    },
+    {
+      "id": "hapa-memory-custody",
+      "repo": "hapa-second-brain-node",
+      "title": "Second Brain + Hapa Card Plane",
+      "skill": "Local-first memory, provenance, and service-boundary design",
+      "statement": "The public Second Brain documentation separates custody of raw records from append-only Card publication and rebuildable retrieval indexes.",
+      "boundary": "This is documented prototype architecture. The owner corpus is not included, and the repo is not proof of operating capacity or multi-user adoption.",
+      "links": [
+        {
+          "label": "Read the public source and architecture",
+          "url": "https://github.com/calderwong/hapa-second-brain-node",
+          "scope": "Card Plane, custody, retrieval projections and scope"
+        }
+      ],
+      "claimClass": "prototype"
+    },
+    {
+      "id": "hapa-node-contract",
+      "repo": "hapa-verseUs-prototype",
+      "title": "Base Hapa Node Standard",
+      "skill": "Interface contracts, conformance criteria, and explicit maturity",
+      "statement": "The draft Node Standard defines a shared input/output bar and conformance cases, with Hapa Versus carrying a public adoption record.",
+      "boundary": "The adoption record says targeting, not assessed. A draft standard and local adoption record do not certify conformance.",
+      "links": [
+        {
+          "label": "Inspect the standard and adoption record",
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/tree/main/docs/standards",
+          "scope": "Public draft and local adoption, not certification"
+        }
+      ],
+      "claimClass": "prototype"
+    },
+    {
+      "id": "hapa-ecosystem-explorer",
+      "repo": "hapa-ecosystem-explorer",
+      "title": "Hapa Ecosystem Explorer",
+      "skill": "Ecosystem mapping, public discovery, and dependency communication",
+      "statement": "An interactive directory makes published Hapa components and relationships explorable, with local-only Flowcraft JSON import.",
+      "boundary": "The directory is a curated public projection, not live telemetry or proof that every node is deployed or connected.",
+      "links": [
+        {
+          "label": "Explore the live directory",
+          "url": "https://calderwong.github.io/hapa-ecosystem-explorer/",
+          "scope": "Public interactive directory"
+        },
+        {
+          "label": "Inspect the source boundary",
+          "url": "https://github.com/calderwong/hapa-ecosystem-explorer",
+          "scope": "Published input sources and local import scope"
+        }
+      ],
+      "claimClass": "prototype"
+    },
+    {
+      "id": "hapa-original-frontends",
+      "repo": "hapa-prototype-demos",
+      "title": "Five original prototype front ends",
+      "skill": "Release scoping, product fidelity, and public/private separation",
+      "statement": "The public gallery runs the original front ends for Dreamer, Harness, Writers’ Room, Language, and Wisdom Studio with live data connections removed.",
+      "boundary": "These are offline interface previews, not deployed backends. Source repository access is separate from demo access.",
+      "links": [
+        {
+          "label": "Open the original front ends",
+          "url": "https://calderwong.github.io/hapa-prototype-demos/",
+          "scope": "Public Pages demos"
+        },
+        {
+          "label": "Inspect the static release",
+          "url": "https://github.com/calderwong/hapa-prototype-demos/commit/4851f825564b289151a2b3a87f4c580ac46d4317",
+          "scope": "Exact published frontend release"
+        }
+      ],
+      "claimClass": "prototype"
+    }
+  ]
+}

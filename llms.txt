@@ -5,6 +5,7 @@
 ## Read first
 
 - Profile: ./profile.json
+- Recent public work and source boundaries (December 2026): ./recent-work.json
 - Claim and evidence rules: ./CLAIMS.md
 - Machine-readable public claim index: ./claims.json
 - Public claim, privacy, and freshness rules: ./PUBLIC-BOUNDARIES.md

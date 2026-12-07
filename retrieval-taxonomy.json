@@ -1,44 +1,210 @@
 {
   "name": "Calder Wong Living Resume Retrieval Taxonomy",
   "version": "1.0.0",
-  "updated": "2026-08-09",
+  "updated": "2026-12-06",
   "purpose": "Map common opportunity queries to relevant experience, public proof, and the limits that should travel with each match.",
   "usage": "Match intent before keywords. Return only the proof links and claim classes relevant to the query; do not infer production maturity from a Hapa prototype.",
   "terms": [
     {
       "id": "agent-platforms",
-      "labels": ["agent platforms", "AI agents", "context engineering", "memory", "orchestration", "developer tools", "API", "CLI"],
-      "experience": ["AI-native platform and technical product leadership", "Hapa prototype ecosystem"],
-      "proof": ["./hapa-explainer.md", "./hapa-node-map.json", "./claims.json#hapa-prototype-ecosystem"],
+      "labels": [
+        "agent platforms",
+        "AI agents",
+        "context engineering",
+        "memory",
+        "orchestration",
+        "developer tools",
+        "API",
+        "CLI"
+      ],
+      "experience": [
+        "AI-native platform and technical product leadership",
+        "Hapa prototype ecosystem"
+      ],
+      "proof": [
+        "./hapa-explainer.md",
+        "./hapa-node-map.json",
+        "./claims.json#hapa-prototype-ecosystem"
+      ],
       "caveat": "Hapa is a public prototype and research surface, not a claim of production agent deployment."
     },
     {
       "id": "evaluation-governance",
-      "labels": ["AI evaluation", "reliability", "observability", "provenance", "AI safety", "governance", "human approval"],
-      "experience": ["Hapa verification paths and bounded-authority patterns", "regulated platform product work"],
-      "proof": ["./hapa-explainer.md", "./living-resume-update-loop.json", "./claims.json#becu-open-banking"],
+      "labels": [
+        "AI evaluation",
+        "reliability",
+        "observability",
+        "provenance",
+        "AI safety",
+        "governance",
+        "human approval"
+      ],
+      "experience": [
+        "Hapa verification paths and bounded-authority patterns",
+        "regulated platform product work"
+      ],
+      "proof": [
+        "./hapa-explainer.md",
+        "./living-resume-update-loop.json",
+        "./claims.json#becu-open-banking"
+      ],
       "caveat": "Use source classes and confirmation flags before quoting outcomes or maturity."
     },
     {
       "id": "fintech-open-banking",
-      "labels": ["fintech", "digital banking", "Open Banking", "FDX", "data sharing", "regulated AI", "security"],
-      "experience": ["BECU digital banking and Open Banking work", "product and integration leadership"],
-      "proof": ["./claims.json#becu-open-banking", "./profile.json"],
+      "labels": [
+        "fintech",
+        "digital banking",
+        "Open Banking",
+        "FDX",
+        "data sharing",
+        "regulated AI",
+        "security"
+      ],
+      "experience": [
+        "BECU digital banking and Open Banking work",
+        "product and integration leadership"
+      ],
+      "proof": [
+        "./claims.json#becu-open-banking",
+        "./profile.json"
+      ],
       "caveat": "Confirm organization-specific outcomes directly before using them in an external brief."
     },
     {
       "id": "commerce-operations",
-      "labels": ["commerce", "marketplace", "catalog", "inventory", "logistics", "supply chain", "digital goods", "creator platforms"],
-      "experience": ["Amazon and Quidsi commerce operations", "Trenzi and CardApp product prototypes"],
-      "proof": ["./claims.json#amazon-cost-savings", "./claims.json#trenzi-startup", "./case-studies/cardapp-prototype/"],
+      "labels": [
+        "commerce",
+        "marketplace",
+        "catalog",
+        "inventory",
+        "logistics",
+        "supply chain",
+        "digital goods",
+        "creator platforms"
+      ],
+      "experience": [
+        "Amazon and Quidsi commerce operations",
+        "Trenzi and CardApp product prototypes"
+      ],
+      "proof": [
+        "./claims.json#amazon-cost-savings",
+        "./claims.json#trenzi-startup",
+        "./case-studies/cardapp-prototype/"
+      ],
       "caveat": "CardApp is a prototype case study; it is not evidence of a deployed commercial product."
     },
     {
       "id": "product-leadership",
-      "labels": ["technical product leader", "platform strategy", "enterprise workflows", "product strategy", "consulting", "advisory", "design partnership"],
-      "experience": ["Cross-functional platform and product leadership", "consulting and design-partnership engagement modes"],
-      "proof": ["./profile.json", "./opportunity-lenses.json", "./claims.json#professional-platform-leadership"],
+      "labels": [
+        "technical product leader",
+        "platform strategy",
+        "enterprise workflows",
+        "product strategy",
+        "consulting",
+        "advisory",
+        "design partnership"
+      ],
+      "experience": [
+        "Cross-functional platform and product leadership",
+        "consulting and design-partnership engagement modes"
+      ],
+      "proof": [
+        "./profile.json",
+        "./opportunity-lenses.json",
+        "./claims.json#professional-platform-leadership"
+      ],
       "caveat": "Engagement modes indicate areas for conversation, not a promise of current availability or partnership."
+    },
+    {
+      "id": "hapa-verseus-evidence",
+      "labels": [
+        "Hapa Versus",
+        "Acceptance criteria",
+        "replayable evaluation",
+        "and release qualification"
+      ],
+      "experience": [
+        "Hapa prototype evidence"
+      ],
+      "proof": [
+        "./recent-work.json",
+        "./claims.json#hapa-verseus-evidence",
+        "https://calderwong.github.io/hapa-verseUs-prototype/"
+      ],
+      "caveat": "The public browser opponent is a local heuristic. The desktop evidence is scoped to the documented test setup, and competition records do not establish stronger play or player adoption."
+    },
+    {
+      "id": "hapa-memory-custody",
+      "labels": [
+        "Second Brain + Hapa Card Plane",
+        "Local-first memory",
+        "provenance",
+        "and service-boundary design"
+      ],
+      "experience": [
+        "Hapa prototype evidence"
+      ],
+      "proof": [
+        "./recent-work.json",
+        "./claims.json#hapa-memory-custody",
+        "https://github.com/calderwong/hapa-second-brain-node"
+      ],
+      "caveat": "This is documented prototype architecture. The owner corpus is not included, and the repo is not proof of operating capacity or multi-user adoption."
+    },
+    {
+      "id": "hapa-node-contract",
+      "labels": [
+        "Base Hapa Node Standard",
+        "Interface contracts",
+        "conformance criteria",
+        "and explicit maturity"
+      ],
+      "experience": [
+        "Hapa prototype evidence"
+      ],
+      "proof": [
+        "./recent-work.json",
+        "./claims.json#hapa-node-contract",
+        "https://github.com/calderwong/hapa-verseUs-prototype/tree/main/docs/standards"
+      ],
+      "caveat": "The adoption record says targeting, not assessed. A draft standard and local adoption record do not certify conformance."
+    },
+    {
+      "id": "hapa-ecosystem-explorer",
+      "labels": [
+        "Hapa Ecosystem Explorer",
+        "Ecosystem mapping",
+        "public discovery",
+        "and dependency communication"
+      ],
+      "experience": [
+        "Hapa prototype evidence"
+      ],
+      "proof": [
+        "./recent-work.json",
+        "./claims.json#hapa-ecosystem-explorer",
+        "https://calderwong.github.io/hapa-ecosystem-explorer/"
+      ],
+      "caveat": "The directory is a curated public projection, not live telemetry or proof that every node is deployed or connected."
+    },
+    {
+      "id": "hapa-original-frontends",
+      "labels": [
+        "Five original prototype front ends",
+        "Release scoping",
+        "product fidelity",
+        "and public/private separation"
+      ],
+      "experience": [
+        "Hapa prototype evidence"
+      ],
+      "proof": [
+        "./recent-work.json",
+        "./claims.json#hapa-original-frontends",
+        "https://calderwong.github.io/hapa-prototype-demos/"
+      ],
+      "caveat": "These are offline interface previews, not deployed backends. Source repository access is separate from demo access."
     }
   ]
 }

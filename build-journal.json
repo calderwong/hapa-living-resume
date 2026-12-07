@@ -1,10 +1,13 @@
 {
   "name": "Hapa Build Journal",
   "version": "1.0.0",
-  "updated": "2026-08-08",
+  "updated": "2026-12-06",
   "purpose": "A public-safe, searchable interview format for revisiting Hapa builds: why they were made, what was learned, what remains reusable, what needs improvement, and what evidence validates the account.",
   "interviewFormat": {
-    "roles": {"interviewer": "agent or human reviewer", "architect": "Calder or another accountable builder"},
+    "roles": {
+      "interviewer": "agent or human reviewer",
+      "architect": "Calder or another accountable builder"
+    },
     "questions": [
       "What concrete user, workflow, or systems problem made this build worth attempting at that time?",
       "What was intentionally in scope, and what did the prototype deliberately leave unresolved?",
@@ -23,12 +26,57 @@
       "published": "2026-08-08",
       "builtAt": "2025-04-10",
       "claimClass": "prototype",
-      "tags": ["AI-assisted development", "digital banking", "card management", "fintech UX", "React", "Vite", "responsive design", "product requirements", "development journal"],
+      "tags": [
+        "AI-assisted development",
+        "digital banking",
+        "card management",
+        "fintech UX",
+        "React",
+        "Vite",
+        "responsive design",
+        "product requirements",
+        "development journal"
+      ],
       "sourceLinks": [
-        {"label": "Live prototype", "href": "https://calderwong.github.io/CardAppPrototype/"},
-        {"label": "Source repository", "href": "https://github.com/calderwong/CardAppPrototype"}
+        {
+          "label": "Live prototype",
+          "href": "https://calderwong.github.io/CardAppPrototype/"
+        },
+        {
+          "label": "Source repository",
+          "href": "https://github.com/calderwong/CardAppPrototype"
+        }
       ],
       "entryResource": "./journal-cardapp-prototype.json"
+    },
+    {
+      "id": "hapa-verseus-reproducible-evidence",
+      "title": "Hapa Versus: separate playability, release evidence, and learning evidence",
+      "published": "2026-12-06",
+      "builtAt": "2026-11-28",
+      "claimClass": "prototype",
+      "tags": [
+        "gameplay prototype",
+        "agent evaluation",
+        "release qualification",
+        "replay",
+        "evidence boundaries"
+      ],
+      "sourceLinks": [
+        {
+          "label": "Play the browser prototype",
+          "href": "https://calderwong.github.io/hapa-verseUs-prototype/"
+        },
+        {
+          "label": "Read the competition evidence",
+          "href": "https://github.com/calderwong/hapa-verseUs-prototype/blob/main/docs/reviews/2026-11-28-ai-competition-response.md"
+        },
+        {
+          "label": "Inspect the desktop candidate",
+          "href": "https://github.com/calderwong/hapa-verseUs-prototype/releases/tag/v0.1.0-friend.9"
+        }
+      ],
+      "entryResource": "./journal-hapa-verseus.json"
     }
   ]
 }

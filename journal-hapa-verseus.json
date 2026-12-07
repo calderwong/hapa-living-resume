@@ -1,0 +1,35 @@
+{
+  "id": "hapa-verseus-reproducible-evidence",
+  "title": "Hapa Versus: separate playability, release evidence, and learning evidence",
+  "published": "2026-12-06",
+  "builtAt": "2026-11-28",
+  "claimClass": "prototype",
+  "tags": [
+    "gameplay prototype",
+    "agent evaluation",
+    "release qualification",
+    "replay",
+    "evidence boundaries"
+  ],
+  "sourceLinks": [
+    {
+      "label": "Play the browser prototype",
+      "href": "https://calderwong.github.io/hapa-verseUs-prototype/"
+    },
+    {
+      "label": "Read the competition evidence",
+      "href": "https://github.com/calderwong/hapa-verseUs-prototype/blob/main/docs/reviews/2026-11-28-ai-competition-response.md"
+    },
+    {
+      "label": "Inspect the desktop candidate",
+      "href": "https://github.com/calderwong/hapa-verseUs-prototype/releases/tag/v0.1.0-friend.9"
+    }
+  ],
+  "entryResource": "./journal-hapa-verseus.json",
+  "format": "Public-source retrospective; not an architect interview.",
+  "problem": "Make an experimental Card game playable and its test outcomes inspectable.",
+  "scope": "The public browser opponent is a local heuristic. The desktop evidence is scoped to the documented test setup, and competition records do not establish stronger play or player adoption.",
+  "learned": "A public browser game, desktop release check, and strategy experiment answer different questions.",
+  "reusable": "Seeded replay, decision notes, and bounded release evidence.",
+  "improve": "Test transfer in new human play before making a learning claim."
+}

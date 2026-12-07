@@ -1,5 +1,9 @@
 # Agent-ready Living Resume release
 
+## 2026-12-06 — Verified public portfolio refresh
+
+Added five source-bound prototype highlights, a Versus evidence retrospective, new architecture milestones, and the November 30 Hapa Awesome registry plus verified portfolio additions. The human page and discovery resources link to the same evidence. Career history and historical corpus counts are unchanged; the latter remain historical. This update does not publish owner records or add live endpoints.
+
 ## What is reliably available
 
 - A canonical public professional profile with crawler, social-preview, and profile structured data.

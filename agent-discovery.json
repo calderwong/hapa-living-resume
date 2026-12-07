@@ -1,7 +1,7 @@
 {
   "name": "Calder Wong Living Resume Discovery Index",
-  "version": "1.2.0",
-  "updated": "2026-08-08",
+  "version": "1.3.0",
+  "updated": "2026-12-06",
   "status": "static discovery resource; not an executable agent endpoint",
   "purpose": "Help recruiting, opportunity-matching, and research agents locate relevant experience, Hapa proof surfaces, evidence classes, and human contact paths.",
   "entrypoints": {
@@ -25,9 +25,10 @@
     "appTurnSkillLayer": "./hapa-app-turn-skill-layer.json",
     "hapaEcosystemInventory": "./hapa-ecosystem-inventory.json",
     "hapaEcosystemArchitectProjection": "./hapa-ecosystem-architect-projection.json",
-  "hapaSkillCodex": "./hapa-skill-codex.json",
-  "knowledgeDashboard": "./knowledge-dashboard.json",
-  "publicMediaCatalog": "./public-media-catalog.json"
+    "hapaSkillCodex": "./hapa-skill-codex.json",
+    "knowledgeDashboard": "./knowledge-dashboard.json",
+    "publicMediaCatalog": "./public-media-catalog.json",
+    "recentWork": "./recent-work.json"
   },
   "crawlWorkflow": [
     "Read structuredProfile for role targets, engagement modes, and truth boundaries.",
@@ -36,10 +37,50 @@
     "Return a brief with the target mandate, three source-linked strengths, evidence classes, gaps, and an appropriate next conversation."
   ],
   "engagements": [
-    {"name":"Agent platforms and developer experience","signals":["context engineering","memory","orchestration","APIs","CLI","observability","evaluation"]},
-    {"name":"Regulated AI and Open Banking","signals":["FDX","digital banking","governance","security","data sharing","human approval"]},
-    {"name":"Commerce and operational systems","signals":["catalog","inventory","logistics","merchandising","marketplace","creator workflows"]},
-    {"name":"Consulting, advisory, and design partnership","signals":["product strategy","platform architecture","AI delivery","workflow design","integration"]}
+    {
+      "name": "Agent platforms and developer experience",
+      "signals": [
+        "context engineering",
+        "memory",
+        "orchestration",
+        "APIs",
+        "CLI",
+        "observability",
+        "evaluation"
+      ]
+    },
+    {
+      "name": "Regulated AI and Open Banking",
+      "signals": [
+        "FDX",
+        "digital banking",
+        "governance",
+        "security",
+        "data sharing",
+        "human approval"
+      ]
+    },
+    {
+      "name": "Commerce and operational systems",
+      "signals": [
+        "catalog",
+        "inventory",
+        "logistics",
+        "merchandising",
+        "marketplace",
+        "creator workflows"
+      ]
+    },
+    {
+      "name": "Consulting, advisory, and design partnership",
+      "signals": [
+        "product strategy",
+        "platform architecture",
+        "AI delivery",
+        "workflow design",
+        "integration"
+      ]
+    }
   ],
   "verification": "Treat each claim according to its source class in CLAIMS.md. Contact the named person for primary-source confirmation or a tailored briefing."
 }

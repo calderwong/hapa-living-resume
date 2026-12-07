@@ -1,21 +1,59 @@
 {
   "schemaVersion": "1.1",
-  "updated": "2026-08-08",
+  "updated": "2026-12-06",
   "identity": {
     "name": "Calder Wong",
-    "alternateNames": ["CJ Wong", "Calder C.J. Wong"],
+    "alternateNames": [
+      "CJ Wong",
+      "Calder C.J. Wong"
+    ],
     "headline": "AI-Native Platform & Technical Product Leader",
     "location": "Seattle, Washington, United States",
-    "contact": {"email": "cjwong25@gmail.com", "linkedin": "https://www.linkedin.com/in/calderwong", "github": "https://github.com/calderwong"}
+    "contact": {
+      "email": "cjwong25@gmail.com",
+      "linkedin": "https://www.linkedin.com/in/calderwong",
+      "github": "https://github.com/calderwong"
+    }
   },
   "positioning": {
     "summary": "Product leader connecting agent capabilities, APIs, data, governance, vendor integrations, and operational workflows. Production background includes Amazon, BECU, startups, commerce, digital banking, Open Banking, supply chain, and consumer experiences. Recent Hapa work explores reusable human-agent memory, context, modular capability, observability, evaluation, provenance, and approval patterns.",
-    "engagements": ["leadership role", "consulting", "advisory", "design partnership", "research collaboration", "open-source contribution"]
+    "engagements": [
+      "leadership role",
+      "consulting",
+      "advisory",
+      "design partnership",
+      "research collaboration",
+      "open-source contribution"
+    ],
+    "recentHapaEvidence": "Public prototype evidence now covers replay-verifying evaluation, local-first memory custody, an explicit node standard, and release boundaries between interfaces and private services."
   },
   "retrieval": {
-    "roleLenses": ["agent platforms", "developer tools", "evaluation and reliability", "enterprise AI", "safety and governance", "fintech and Open Banking", "commerce and logistics"],
-    "opportunityLenses": ["agent platform and developer experience", "regulated AI and Open Banking", "commerce catalog and operating systems", "consulting advisory and design partnership"],
-    "resources": ["./llms.txt", "./CLAIMS.md", "./claims.json", "./agent-discovery.json", "./retrieval-taxonomy.json", "https://calderwong.github.io/hapa-node-atlas/", "https://calderwong.github.io/hapa-node-atlas/nodes/character-sheet/index.html#presentation"]
+    "roleLenses": [
+      "agent platforms",
+      "developer tools",
+      "evaluation and reliability",
+      "enterprise AI",
+      "safety and governance",
+      "fintech and Open Banking",
+      "commerce and logistics"
+    ],
+    "opportunityLenses": [
+      "agent platform and developer experience",
+      "regulated AI and Open Banking",
+      "commerce catalog and operating systems",
+      "consulting advisory and design partnership"
+    ],
+    "resources": [
+      "./llms.txt",
+      "./CLAIMS.md",
+      "./claims.json",
+      "./agent-discovery.json",
+      "./retrieval-taxonomy.json",
+      "https://calderwong.github.io/hapa-node-atlas/",
+      "https://calderwong.github.io/hapa-node-atlas/nodes/character-sheet/index.html#presentation",
+      "./recent-work.json"
+    ],
+    "recentWork": "./recent-work.json"
   },
   "truthBoundary": {
     "professionalProduction": "Amazon, BECU, Quidsi, Trenzi/Paramation, and Vbelt represent professional product, platform, integration, operational, and customer-experience work.",

@@ -1,20 +1,32 @@
 {
   "schemaVersion": "1.0",
-  "updated": "2026-08-09",
+  "updated": "2026-12-06",
   "purpose": "Public-safe claim index for human and agent discovery. A linked source establishes only the scope stated for that source; use confirmBeforeQuoting when a detail is not independently public.",
   "claims": [
     {
       "id": "professional-platform-leadership",
       "class": "professional_production",
       "statement": "Calder Wong has professional product and platform experience spanning Amazon, BECU, startups, commerce, digital banking, Open Banking, supply chain, and consumer product.",
-      "sources": [{"label": "Professional profile", "url": "https://www.linkedin.com/in/calderwong", "scope": "Public career identity and role history"}],
+      "sources": [
+        {
+          "label": "Professional profile",
+          "url": "https://www.linkedin.com/in/calderwong",
+          "scope": "Public career identity and role history"
+        }
+      ],
       "confirmBeforeQuoting": false
     },
     {
       "id": "amazon-cost-savings",
       "class": "professional_production",
       "statement": "A supply-chain capability is described in the Living Resume as being credited with approximately $1B in cost savings.",
-      "sources": [{"label": "Living Resume professional record", "url": "https://calderwong.github.io/hapa-living-resume/#experience", "scope": "Calder's first-person professional portfolio statement"}],
+      "sources": [
+        {
+          "label": "Living Resume professional record",
+          "url": "https://calderwong.github.io/hapa-living-resume/#experience",
+          "scope": "Calder's first-person professional portfolio statement"
+        }
+      ],
       "confirmBeforeQuoting": true,
       "confirmationReason": "The outcome is not linked to an independent public employer source in this index."
     },
@@ -22,7 +34,13 @@
       "id": "becu-open-banking",
       "class": "professional_production",
       "statement": "The Living Resume describes BECU product strategy work involving digital banking, Open Banking, data sharing, security, vendor integrations, and FDX participation.",
-      "sources": [{"label": "Living Resume professional record", "url": "https://calderwong.github.io/hapa-living-resume/#experience", "scope": "Calder's first-person professional portfolio statement"}],
+      "sources": [
+        {
+          "label": "Living Resume professional record",
+          "url": "https://calderwong.github.io/hapa-living-resume/#experience",
+          "scope": "Calder's first-person professional portfolio statement"
+        }
+      ],
       "confirmBeforeQuoting": true,
       "confirmationReason": "Use a role-specific confirmation for details beyond the public portfolio statement."
     },
@@ -30,30 +48,164 @@
       "id": "trenzi-startup",
       "class": "professional_production",
       "statement": "Trenzi is presented as a founder-led social-commerce startup and software-studio experience.",
-      "sources": [{"label": "GeekWire startup profile", "url": "https://www.geekwire.com/2016/trenzi/", "scope": "Independent press coverage"}, {"label": "Living Resume professional record", "url": "https://calderwong.github.io/hapa-living-resume/#experience", "scope": "Calder's first-person professional portfolio statement"}],
+      "sources": [
+        {
+          "label": "GeekWire startup profile",
+          "url": "https://www.geekwire.com/2016/trenzi/",
+          "scope": "Independent press coverage"
+        },
+        {
+          "label": "Living Resume professional record",
+          "url": "https://calderwong.github.io/hapa-living-resume/#experience",
+          "scope": "Calder's first-person professional portfolio statement"
+        }
+      ],
       "confirmBeforeQuoting": false
     },
     {
       "id": "hapa-prototype-ecosystem",
       "class": "public_prototype",
       "statement": "Hapa is presented as a public prototype ecosystem for human-agent collaboration, not as a claim of production deployment or customer adoption.",
-      "sources": [{"label": "Hapa Node Atlas", "url": "https://calderwong.github.io/hapa-node-atlas/", "scope": "Public prototype surface"}, {"label": "GitHub portfolio", "url": "https://github.com/calderwong", "scope": "Public source repositories"}],
+      "sources": [
+        {
+          "label": "Hapa Node Atlas",
+          "url": "https://calderwong.github.io/hapa-node-atlas/",
+          "scope": "Public prototype surface"
+        },
+        {
+          "label": "GitHub portfolio",
+          "url": "https://github.com/calderwong",
+          "scope": "Public source repositories"
+        }
+      ],
       "confirmBeforeQuoting": false
     },
     {
       "id": "cardapp-prototype",
       "class": "public_prototype",
       "statement": "CardAppPrototype is an AI-assisted React and Vite prototype case study with explicit limits on production, adoption, and performance claims.",
-      "sources": [{"label": "CardAppPrototype case study", "url": "https://calderwong.github.io/hapa-living-resume/case-studies/cardapp-prototype/", "scope": "Public case study and boundary statement"}, {"label": "Source repository", "url": "https://github.com/calderwong/CardAppPrototype", "scope": "Public source surface"}],
+      "sources": [
+        {
+          "label": "CardAppPrototype case study",
+          "url": "https://calderwong.github.io/hapa-living-resume/case-studies/cardapp-prototype/",
+          "scope": "Public case study and boundary statement"
+        },
+        {
+          "label": "Source repository",
+          "url": "https://github.com/calderwong/CardAppPrototype",
+          "scope": "Public source surface"
+        }
+      ],
       "confirmBeforeQuoting": false
     },
     {
       "id": "character-sheet-counts",
       "class": "derived_snapshot",
       "statement": "Character Sheet counts, skill ranks, nodes, turns, and bridges are dated derived snapshots used for navigation and provenance.",
-      "sources": [{"label": "Living Resume claim ledger", "url": "https://calderwong.github.io/hapa-living-resume/CLAIMS.md", "scope": "Public evidence boundary"}],
+      "sources": [
+        {
+          "label": "Living Resume claim ledger",
+          "url": "https://calderwong.github.io/hapa-living-resume/CLAIMS.md",
+          "scope": "Public evidence boundary"
+        }
+      ],
       "confirmBeforeQuoting": true,
       "confirmationReason": "Derived counts are not employer ratings, token totals, or production-usage metrics."
+    },
+    {
+      "id": "hapa-verseus-evidence",
+      "class": "public_prototype",
+      "statement": "A playable tactical Card prototype pairs a public browser demo with documented desktop release candidates and a replay-verifying competition workflow.",
+      "sources": [
+        {
+          "label": "Play the browser prototype",
+          "url": "https://calderwong.github.io/hapa-verseUs-prototype/",
+          "scope": "Playable heuristic opponent"
+        },
+        {
+          "label": "Read the competition evidence",
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/blob/main/docs/reviews/2026-11-28-ai-competition-response.md",
+          "scope": "Experiment pipeline and limits"
+        },
+        {
+          "label": "Inspect the desktop candidate",
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/releases/tag/v0.1.0-friend.9",
+          "scope": "Pre-release artifact, not general availability"
+        }
+      ],
+      "asOf": "2026-12-06",
+      "boundary": "The public browser opponent is a local heuristic. The desktop evidence is scoped to the documented test setup, and competition records do not establish stronger play or player adoption.",
+      "confirmBeforeQuoting": false
+    },
+    {
+      "id": "hapa-memory-custody",
+      "class": "public_prototype",
+      "statement": "The public Second Brain documentation separates custody of raw records from append-only Card publication and rebuildable retrieval indexes.",
+      "sources": [
+        {
+          "label": "Read the public source and architecture",
+          "url": "https://github.com/calderwong/hapa-second-brain-node",
+          "scope": "Card Plane, custody, retrieval projections and scope"
+        }
+      ],
+      "asOf": "2026-12-06",
+      "boundary": "This is documented prototype architecture. The owner corpus is not included, and the repo is not proof of operating capacity or multi-user adoption.",
+      "confirmBeforeQuoting": false
+    },
+    {
+      "id": "hapa-node-contract",
+      "class": "public_prototype",
+      "statement": "The draft Node Standard defines a shared input/output bar and conformance cases, with Hapa Versus carrying a public adoption record.",
+      "sources": [
+        {
+          "label": "Inspect the standard and adoption record",
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/tree/main/docs/standards",
+          "scope": "Public draft and local adoption, not certification"
+        }
+      ],
+      "asOf": "2026-12-06",
+      "boundary": "The adoption record says targeting, not assessed. A draft standard and local adoption record do not certify conformance.",
+      "confirmBeforeQuoting": false
+    },
+    {
+      "id": "hapa-ecosystem-explorer",
+      "class": "public_prototype",
+      "statement": "An interactive directory makes published Hapa components and relationships explorable, with local-only Flowcraft JSON import.",
+      "sources": [
+        {
+          "label": "Explore the live directory",
+          "url": "https://calderwong.github.io/hapa-ecosystem-explorer/",
+          "scope": "Public interactive directory"
+        },
+        {
+          "label": "Inspect the source boundary",
+          "url": "https://github.com/calderwong/hapa-ecosystem-explorer",
+          "scope": "Published input sources and local import scope"
+        }
+      ],
+      "asOf": "2026-12-06",
+      "boundary": "The directory is a curated public projection, not live telemetry or proof that every node is deployed or connected.",
+      "confirmBeforeQuoting": false
+    },
+    {
+      "id": "hapa-original-frontends",
+      "class": "public_prototype",
+      "statement": "The public gallery runs the original front ends for Dreamer, Harness, Writers’ Room, Language, and Wisdom Studio with live data connections removed.",
+      "sources": [
+        {
+          "label": "Open the original front ends",
+          "url": "https://calderwong.github.io/hapa-prototype-demos/",
+          "scope": "Public Pages demos"
+        },
+        {
+          "label": "Inspect the static release",
+          "url": "https://github.com/calderwong/hapa-prototype-demos/commit/4851f825564b289151a2b3a87f4c580ac46d4317",
+          "scope": "Exact published frontend release"
+        }
+      ],
+      "asOf": "2026-12-06",
+      "boundary": "These are offline interface previews, not deployed backends. Source repository access is separate from demo access.",
+      "confirmBeforeQuoting": false
     }
   ]
 }
