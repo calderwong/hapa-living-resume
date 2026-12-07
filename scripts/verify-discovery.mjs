@@ -44,7 +44,10 @@ const economicGuide = JSON.parse(economics);
 const briefingPackets = JSON.parse(briefings);
 const jsonLd = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)?.[1] || 'null');
 
+const homeSitemapDate = sitemap.match(/<loc>https:\/\/calderwong\.github\.io\/hapa-living-resume\/<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/)?.[1];
+
 const checks = [
+  ['homepage freshness matches profile and sitemap', Boolean(homeSitemapDate) && jsonLd?.dateModified === homeSitemapDate && JSON.parse(profile).updated === homeSitemapDate],
   ['profile canonical', html.includes(`rel="canonical" href="${site}"`)],
   ['Open Graph canonical', html.includes(`property="og:url" content="${site}"`)],
   ['Open Graph image', html.includes('property="og:image"') && html.includes('property="og:image:alt"')],
