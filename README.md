@@ -34,3 +34,14 @@ This is a public-safe projection, not a data dump. It deliberately distinguishes
 ## Verify discovery assets
 
 Before publishing, run `node scripts/verify-discovery.mjs`. It checks the canonical URL, crawler files, social-preview metadata, agent-discovery entry point, structured resources, and the CardAppPrototype case-study route.
+
+
+## Maintainer checks
+
+See the [agent guide](AGENTS.md) for verification steps and data boundaries. The [manifest](hapa-node.json) identifies this project. A checkout alone does not start a service.
+
+## Interface coverage
+
+| Capability | UI | API | CLI | Data source | Authorization | Verification | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Review the public portfolio and its discovery documents | Portfolio | Discovery JSON | Discovery verifier | Cleared claims | Public examples only | [Scoped check](AGENTS.md#verification) | Public portfolio |
