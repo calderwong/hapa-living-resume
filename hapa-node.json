@@ -1,5 +1,45 @@
 {
+  "schema": "hapa.node.manifest.v1",
   "id": "hapa-living-resume",
   "name": "Hapa Living Resume",
-  "intention": "Present verified public portfolio claims with links to their supporting evidence."
+  "owner_id": "hapa-living-resume",
+  "kind": "tool",
+  "stage": "prototype",
+  "intention": "Present a public portfolio and link professional experience and Hapa prototypes to scoped evidence.",
+  "use_cases": [
+    "Follow a portfolio claim to its public proof and check the structured discovery package."
+  ],
+  "non_goals": [
+    "Prototype metrics do not imply employer ratings, current employment or human approval."
+  ],
+  "source_ref": ".",
+  "source_revision": "8d9829a7683927399e59b70f6b23cf7dec463b10",
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "index": "docs/INDEX.md",
+    "boundaries": "PUBLIC-BOUNDARIES.md"
+  },
+  "interfaces": {
+    "web": "index.html",
+    "verification": "node scripts/verify-discovery.mjs"
+  },
+  "activation": "Only as described in the owner guide. Registration starts nothing.",
+  "dependencies": [
+    "Browser",
+    "Node.js for packaged discovery checks"
+  ],
+  "write_owner": "hapa-living-resume",
+  "privacy": "Source metadata only. Runtime and private evidence stay with their owners.",
+  "launch_eligibility": "No service. Source discovery only.",
+  "verification": {
+    "date": "2026-12-13",
+    "scope": "Verified all 24 packaged discovery checks and changed documentation links",
+    "result": "Passed the stated source checks. Runtime and human acceptance unassessed."
+  },
+  "limitations": [
+    "Prototype metrics do not imply employer ratings, current employment or human approval."
+  ],
+  "supersedes": null,
+  "board_ref": "hapa-living-resume"
 }

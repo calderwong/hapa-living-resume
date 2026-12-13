@@ -45,3 +45,27 @@ See the [agent guide](AGENTS.md) for verification steps and data boundaries. The
 | Capability | UI | API | CLI | Data source | Authorization | Verification | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Review the public portfolio and its discovery documents | Portfolio | Discovery JSON | Discovery verifier | Cleared claims | Public examples only | [Scoped check](AGENTS.md#verification) | Public portfolio |
+
+## Local setup and preview
+
+The release tree is a static site. Use an existing Python 3 installation to
+preview it without installing application dependencies:
+
+```sh
+python3 -m http.server 8128 --bind 127.0.0.1
+```
+
+Open the printed loopback address and stop the foreground server with Ctrl-C.
+The discovery verifier separately requires an existing Node.js installation;
+its source reads and validates the packaged files without publishing them.
+This checkout's contents and verification do not establish the current state of
+the live demo. Preserve the distinction between public projections and their
+private evidence sources.
+
+## Documentation
+
+Use the [documentation index](docs/INDEX.md) and [agent guidance](AGENTS.md)
+before updating claims, structured discovery resources or release material.
+Documentation-only work checks relative targets and whitespace and runs the
+existing discovery verifier when relevant. It does not update professional
+claims, expose private source data or authorize a Pages deployment.
