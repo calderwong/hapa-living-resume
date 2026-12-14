@@ -1,0 +1,1407 @@
+{
+  "schema": "hapa.founder-contributions/v1",
+  "asOf": "2026-12-13",
+  "measuredUtc": "2026-12-14T00:02:08+00:00",
+  "name": "Calder Wong",
+  "humanContributors": 1,
+  "scope": "Calder’s founding record, before a second human contributor. Includes earlier conversations across subjects. Human count comes from Calder.",
+  "conversations": {
+    "channels": {
+      "bionic": {
+        "additionalSentWords": 51,
+        "exchanges": 71,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 1932,
+        "replyWords": 78192,
+        "sentWords": 2530,
+        "threads": 8,
+        "withoutReply": 7
+      },
+      "chatgpt": {
+        "additionalSentWords": 105953,
+        "exchanges": 5298,
+        "mediaOrEmpty": 105,
+        "nonterminal": 0,
+        "partial": 63,
+        "replyMessages": 6395,
+        "replyWords": 3574793,
+        "sentWords": 1444337,
+        "threads": 568,
+        "withoutReply": 1034
+      },
+      "codex": {
+        "active": 1,
+        "additionalSentWords": 1268,
+        "exchanges": 2524,
+        "mediaOrEmpty": 11,
+        "nonterminal": 184,
+        "partial": 0,
+        "replyMessages": 92999,
+        "replyWords": 4415279,
+        "sentWords": 137542,
+        "threads": 275,
+        "withoutReply": 43
+      },
+      "grok": {
+        "exchanges": 35,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 47,
+        "replyWords": 21248,
+        "sentWords": 4203,
+        "threads": 3
+      },
+      "hermes": {
+        "additionalSentWords": 18928,
+        "exchanges": 228,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 1013,
+        "replyWords": 118686,
+        "sentWords": 31523,
+        "threads": 14,
+        "withoutReply": 56
+      },
+      "notebooklm": {
+        "additionalSentWords": 550,
+        "exchanges": 1037,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 1037,
+        "replyWords": 801268,
+        "sentWords": 19819,
+        "threads": 12,
+        "withoutReply": 13
+      },
+      "pi": {
+        "additionalSentWords": 1192,
+        "exchanges": 61,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 61,
+        "replyWords": 11564,
+        "sentWords": 5117,
+        "threads": 4,
+        "withoutReply": 12
+      },
+      "windsurf": {
+        "additionalSentWords": 194,
+        "exchanges": 355,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 2954,
+        "replyWords": 266320,
+        "sentWords": 16046,
+        "threads": 51,
+        "withoutReply": 7
+      }
+    },
+    "first": "2023-04-19T12:47:57+00:00",
+    "latest": "2026-12-13T22:42:29.782000+00:00",
+    "months": {
+      "2023-04": {
+        "exchanges": 2,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 2,
+        "replyWords": 369,
+        "sentWords": 15
+      },
+      "2023-06": {
+        "exchanges": 26,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 26,
+        "replyWords": 4897,
+        "sentWords": 495
+      },
+      "2023-07": {
+        "exchanges": 10,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 10,
+        "replyWords": 1392,
+        "sentWords": 168
+      },
+      "2023-08": {
+        "exchanges": 16,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 16,
+        "replyWords": 1505,
+        "sentWords": 288
+      },
+      "2023-09": {
+        "exchanges": 5,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 5,
+        "replyWords": 702,
+        "sentWords": 58
+      },
+      "2023-10": {
+        "exchanges": 1,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 1,
+        "replyWords": 141,
+        "sentWords": 11
+      },
+      "2023-11": {
+        "exchanges": 1,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 1,
+        "replyWords": 7,
+        "sentWords": 13
+      },
+      "2023-12": {
+        "exchanges": 94,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 94,
+        "replyWords": 14763,
+        "sentWords": 3049
+      },
+      "2024-01": {
+        "exchanges": 4,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 4,
+        "replyWords": 1071,
+        "sentWords": 37
+      },
+      "2024-02": {
+        "exchanges": 4,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 4,
+        "replyWords": 1183,
+        "sentWords": 45
+      },
+      "2024-03": {
+        "exchanges": 1,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 1,
+        "replyWords": 557,
+        "sentWords": 16
+      },
+      "2024-04": {
+        "exchanges": 2,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 2,
+        "replyWords": 176,
+        "sentWords": 24
+      },
+      "2024-05": {
+        "exchanges": 2,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 2,
+        "replyWords": 121,
+        "sentWords": 11
+      },
+      "2024-09": {
+        "exchanges": 2,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 2,
+        "replyWords": 117,
+        "sentWords": 32
+      },
+      "2025-02": {
+        "additionalSentWords": 122,
+        "withoutReply": 2
+      },
+      "2025-03": {
+        "additionalSentWords": 19,
+        "exchanges": 3,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 3,
+        "replyWords": 664,
+        "sentWords": 30,
+        "withoutReply": 1
+      },
+      "2025-04": {
+        "additionalSentWords": 8133,
+        "exchanges": 942,
+        "mediaOrEmpty": 31,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 1000,
+        "replyWords": 643710,
+        "sentWords": 185244,
+        "withoutReply": 16
+      },
+      "2025-05": {
+        "additionalSentWords": 370,
+        "exchanges": 417,
+        "mediaOrEmpty": 5,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 434,
+        "replyWords": 198940,
+        "sentWords": 34515,
+        "withoutReply": 13
+      },
+      "2025-06": {
+        "exchanges": 127,
+        "mediaOrEmpty": 12,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 128,
+        "replyWords": 31932,
+        "sentWords": 2151
+      },
+      "2025-07": {
+        "additionalSentWords": 99,
+        "exchanges": 698,
+        "mediaOrEmpty": 30,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 701,
+        "replyWords": 202980,
+        "sentWords": 147377,
+        "withoutReply": 7
+      },
+      "2025-08": {
+        "exchanges": 81,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 81,
+        "replyWords": 29153,
+        "sentWords": 14450
+      },
+      "2025-09": {
+        "additionalSentWords": 133,
+        "exchanges": 209,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 210,
+        "replyWords": 83770,
+        "sentWords": 54115,
+        "withoutReply": 2
+      },
+      "2025-10": {
+        "additionalSentWords": 322,
+        "exchanges": 149,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 154,
+        "replyWords": 83759,
+        "sentWords": 550450,
+        "withoutReply": 5
+      },
+      "2025-11": {
+        "additionalSentWords": 16,
+        "exchanges": 130,
+        "mediaOrEmpty": 1,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 151,
+        "replyWords": 150206,
+        "sentWords": 7918,
+        "withoutReply": 1
+      },
+      "2025-12": {
+        "additionalSentWords": 352,
+        "exchanges": 331,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 335,
+        "replyWords": 254093,
+        "sentWords": 221807,
+        "withoutReply": 12
+      },
+      "2026-01": {
+        "additionalSentWords": 60,
+        "exchanges": 179,
+        "mediaOrEmpty": 7,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 193,
+        "replyWords": 255308,
+        "sentWords": 59985,
+        "withoutReply": 1
+      },
+      "2026-02": {
+        "exchanges": 1,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 1,
+        "replyWords": 724,
+        "sentWords": 3929
+      },
+      "2026-03": {
+        "exchanges": 4,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 4,
+        "replyWords": 1597,
+        "sentWords": 165
+      },
+      "2026-04": {
+        "additionalSentWords": 50087,
+        "exchanges": 43,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 47,
+        "replyWords": 25670,
+        "sentWords": 28164,
+        "withoutReply": 4
+      },
+      "2026-05": {
+        "additionalSentWords": 4281,
+        "exchanges": 658,
+        "mediaOrEmpty": 1,
+        "nonterminal": 3,
+        "partial": 0,
+        "replyMessages": 8276,
+        "replyWords": 563078,
+        "sentWords": 38637,
+        "withoutReply": 109
+      },
+      "2026-06": {
+        "additionalSentWords": 15563,
+        "exchanges": 1070,
+        "mediaOrEmpty": 2,
+        "nonterminal": 55,
+        "partial": 0,
+        "replyMessages": 52619,
+        "replyWords": 2188471,
+        "sentWords": 78340,
+        "withoutReply": 408
+      },
+      "2026-07": {
+        "additionalSentWords": 11068,
+        "exchanges": 1205,
+        "mediaOrEmpty": 15,
+        "nonterminal": 31,
+        "partial": 0,
+        "replyMessages": 12753,
+        "replyWords": 921339,
+        "sentWords": 56519,
+        "withoutReply": 105
+      },
+      "2026-08": {
+        "additionalSentWords": 17566,
+        "exchanges": 385,
+        "mediaOrEmpty": 5,
+        "nonterminal": 4,
+        "partial": 0,
+        "replyMessages": 2246,
+        "replyWords": 479641,
+        "sentWords": 38203,
+        "withoutReply": 198
+      },
+      "2026-09": {
+        "additionalSentWords": 18939,
+        "exchanges": 463,
+        "mediaOrEmpty": 2,
+        "nonterminal": 2,
+        "partial": 22,
+        "replyMessages": 7554,
+        "replyWords": 798314,
+        "sentWords": 41180,
+        "withoutReply": 231
+      },
+      "2026-10": {
+        "additionalSentWords": 396,
+        "exchanges": 299,
+        "mediaOrEmpty": 2,
+        "nonterminal": 21,
+        "partial": 20,
+        "replyMessages": 6854,
+        "replyWords": 508380,
+        "sentWords": 21604,
+        "withoutReply": 22
+      },
+      "2026-11": {
+        "additionalSentWords": 291,
+        "exchanges": 372,
+        "mediaOrEmpty": 2,
+        "nonterminal": 38,
+        "partial": 16,
+        "replyMessages": 4653,
+        "replyWords": 465154,
+        "sentWords": 16288,
+        "withoutReply": 21
+      },
+      "2026-12": {
+        "active": 1,
+        "additionalSentWords": 76,
+        "exchanges": 206,
+        "mediaOrEmpty": 1,
+        "nonterminal": 30,
+        "partial": 5,
+        "replyMessages": 2104,
+        "replyWords": 223455,
+        "sentWords": 14606,
+        "withoutReply": 2
+      },
+      "undated": {
+        "additionalSentWords": 243,
+        "exchanges": 1467,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 5767,
+        "replyWords": 1150011,
+        "sentWords": 41178,
+        "withoutReply": 12
+      }
+    },
+    "totals": {
+      "active": 1,
+      "additionalSentWords": 128136,
+      "dated": 8142,
+      "exchangedWords": 10948467,
+      "exchanges": 9609,
+      "mediaOrEmpty": 116,
+      "nonterminal": 184,
+      "partial": 63,
+      "replyMessages": 106438,
+      "replyWords": 9287350,
+      "sentWords": 1661117,
+      "threads": 935,
+      "undated": 1467,
+      "withoutReply": 1172
+    },
+    "years": {
+      "2023": {
+        "exchanges": 155,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 155,
+        "replyWords": 23776,
+        "sentWords": 4097
+      },
+      "2024": {
+        "exchanges": 15,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 15,
+        "replyWords": 3225,
+        "sentWords": 165
+      },
+      "2025": {
+        "additionalSentWords": 9566,
+        "exchanges": 3087,
+        "mediaOrEmpty": 79,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 3197,
+        "replyWords": 1679207,
+        "sentWords": 1218057,
+        "withoutReply": 59
+      },
+      "2026": {
+        "active": 1,
+        "additionalSentWords": 118327,
+        "exchanges": 4885,
+        "mediaOrEmpty": 37,
+        "nonterminal": 184,
+        "partial": 63,
+        "replyMessages": 97304,
+        "replyWords": 6431131,
+        "sentWords": 397620,
+        "withoutReply": 1101
+      },
+      "undated": {
+        "additionalSentWords": 243,
+        "exchanges": 1467,
+        "nonterminal": 0,
+        "partial": 0,
+        "replyMessages": 5767,
+        "replyWords": 1150011,
+        "sentWords": 41178,
+        "withoutReply": 12
+      }
+    }
+  },
+  "calendar": [
+    {
+      "exchanges": 2,
+      "month": "2023-04",
+      "platform": "chatgpt",
+      "replyWords": 369,
+      "sentWords": 15
+    },
+    {
+      "exchanges": 26,
+      "month": "2023-06",
+      "platform": "chatgpt",
+      "replyWords": 4897,
+      "sentWords": 495
+    },
+    {
+      "exchanges": 10,
+      "month": "2023-07",
+      "platform": "chatgpt",
+      "replyWords": 1392,
+      "sentWords": 168
+    },
+    {
+      "exchanges": 16,
+      "month": "2023-08",
+      "platform": "chatgpt",
+      "replyWords": 1505,
+      "sentWords": 288
+    },
+    {
+      "exchanges": 5,
+      "month": "2023-09",
+      "platform": "chatgpt",
+      "replyWords": 702,
+      "sentWords": 58
+    },
+    {
+      "exchanges": 1,
+      "month": "2023-10",
+      "platform": "chatgpt",
+      "replyWords": 141,
+      "sentWords": 11
+    },
+    {
+      "exchanges": 1,
+      "month": "2023-11",
+      "platform": "chatgpt",
+      "replyWords": 7,
+      "sentWords": 13
+    },
+    {
+      "exchanges": 94,
+      "month": "2023-12",
+      "platform": "chatgpt",
+      "replyWords": 14763,
+      "sentWords": 3049
+    },
+    {
+      "exchanges": 4,
+      "month": "2024-01",
+      "platform": "chatgpt",
+      "replyWords": 1071,
+      "sentWords": 37
+    },
+    {
+      "exchanges": 4,
+      "month": "2024-02",
+      "platform": "chatgpt",
+      "replyWords": 1183,
+      "sentWords": 45
+    },
+    {
+      "exchanges": 1,
+      "month": "2024-03",
+      "platform": "chatgpt",
+      "replyWords": 557,
+      "sentWords": 16
+    },
+    {
+      "exchanges": 2,
+      "month": "2024-04",
+      "platform": "chatgpt",
+      "replyWords": 176,
+      "sentWords": 24
+    },
+    {
+      "exchanges": 2,
+      "month": "2024-05",
+      "platform": "chatgpt",
+      "replyWords": 121,
+      "sentWords": 11
+    },
+    {
+      "exchanges": 2,
+      "month": "2024-09",
+      "platform": "chatgpt",
+      "replyWords": 117,
+      "sentWords": 32
+    },
+    {
+      "exchanges": 3,
+      "month": "2025-03",
+      "platform": "chatgpt",
+      "replyWords": 664,
+      "sentWords": 30
+    },
+    {
+      "exchanges": 942,
+      "month": "2025-04",
+      "platform": "chatgpt",
+      "replyWords": 643710,
+      "sentWords": 185244
+    },
+    {
+      "exchanges": 417,
+      "month": "2025-05",
+      "platform": "chatgpt",
+      "replyWords": 198940,
+      "sentWords": 34515
+    },
+    {
+      "exchanges": 127,
+      "month": "2025-06",
+      "platform": "chatgpt",
+      "replyWords": 31932,
+      "sentWords": 2151
+    },
+    {
+      "exchanges": 698,
+      "month": "2025-07",
+      "platform": "chatgpt",
+      "replyWords": 202980,
+      "sentWords": 147377
+    },
+    {
+      "exchanges": 81,
+      "month": "2025-08",
+      "platform": "chatgpt",
+      "replyWords": 29153,
+      "sentWords": 14450
+    },
+    {
+      "exchanges": 209,
+      "month": "2025-09",
+      "platform": "chatgpt",
+      "replyWords": 83770,
+      "sentWords": 54115
+    },
+    {
+      "exchanges": 149,
+      "month": "2025-10",
+      "platform": "chatgpt",
+      "replyWords": 83759,
+      "sentWords": 550450
+    },
+    {
+      "exchanges": 130,
+      "month": "2025-11",
+      "platform": "chatgpt",
+      "replyWords": 150206,
+      "sentWords": 7918
+    },
+    {
+      "exchanges": 331,
+      "month": "2025-12",
+      "platform": "chatgpt",
+      "replyWords": 254093,
+      "sentWords": 221807
+    },
+    {
+      "exchanges": 179,
+      "month": "2026-01",
+      "platform": "chatgpt",
+      "replyWords": 255308,
+      "sentWords": 59985
+    },
+    {
+      "exchanges": 1,
+      "month": "2026-02",
+      "platform": "chatgpt",
+      "replyWords": 724,
+      "sentWords": 3929
+    },
+    {
+      "exchanges": 4,
+      "month": "2026-03",
+      "platform": "chatgpt",
+      "replyWords": 1597,
+      "sentWords": 165
+    },
+    {
+      "exchanges": 43,
+      "month": "2026-04",
+      "platform": "chatgpt",
+      "replyWords": 25670,
+      "sentWords": 28164
+    },
+    {
+      "exchanges": 19,
+      "month": "2026-05",
+      "platform": "chatgpt",
+      "replyWords": 18405,
+      "sentWords": 562
+    },
+    {
+      "exchanges": 499,
+      "month": "2026-05",
+      "platform": "codex",
+      "replyWords": 475139,
+      "sentWords": 31182
+    },
+    {
+      "exchanges": 2,
+      "month": "2026-05",
+      "platform": "grok",
+      "replyWords": 501,
+      "sentWords": 13
+    },
+    {
+      "exchanges": 138,
+      "month": "2026-05",
+      "platform": "hermes",
+      "replyWords": 69033,
+      "sentWords": 6880
+    },
+    {
+      "exchanges": 58,
+      "month": "2026-06",
+      "platform": "chatgpt",
+      "replyWords": 69635,
+      "sentWords": 23323
+    },
+    {
+      "exchanges": 950,
+      "month": "2026-06",
+      "platform": "codex",
+      "replyWords": 2106892,
+      "sentWords": 49885
+    },
+    {
+      "exchanges": 1,
+      "month": "2026-06",
+      "platform": "grok",
+      "replyWords": 380,
+      "sentWords": 15
+    },
+    {
+      "exchanges": 61,
+      "month": "2026-06",
+      "platform": "pi",
+      "replyWords": 11564,
+      "sentWords": 5117
+    },
+    {
+      "exchanges": 877,
+      "month": "2026-07",
+      "platform": "chatgpt",
+      "replyWords": 245883,
+      "sentWords": 37540
+    },
+    {
+      "exchanges": 326,
+      "month": "2026-07",
+      "platform": "codex",
+      "replyWords": 674066,
+      "sentWords": 18943
+    },
+    {
+      "exchanges": 2,
+      "month": "2026-07",
+      "platform": "hermes",
+      "replyWords": 1390,
+      "sentWords": 36
+    },
+    {
+      "exchanges": 330,
+      "month": "2026-08",
+      "platform": "chatgpt",
+      "replyWords": 403944,
+      "sentWords": 35786
+    },
+    {
+      "exchanges": 55,
+      "month": "2026-08",
+      "platform": "codex",
+      "replyWords": 75697,
+      "sentWords": 2417
+    },
+    {
+      "exchanges": 25,
+      "month": "2026-09",
+      "platform": "bionic",
+      "replyWords": 13382,
+      "sentWords": 1305
+    },
+    {
+      "exchanges": 213,
+      "month": "2026-09",
+      "platform": "chatgpt",
+      "replyWords": 373772,
+      "sentWords": 10973
+    },
+    {
+      "exchanges": 151,
+      "month": "2026-09",
+      "platform": "codex",
+      "replyWords": 369182,
+      "sentWords": 8094
+    },
+    {
+      "exchanges": 74,
+      "month": "2026-09",
+      "platform": "hermes",
+      "replyWords": 41978,
+      "sentWords": 20808
+    },
+    {
+      "exchanges": 3,
+      "month": "2026-10",
+      "platform": "bionic",
+      "replyWords": 2754,
+      "sentWords": 87
+    },
+    {
+      "exchanges": 104,
+      "month": "2026-10",
+      "platform": "chatgpt",
+      "replyWords": 156345,
+      "sentWords": 7400
+    },
+    {
+      "exchanges": 178,
+      "month": "2026-10",
+      "platform": "codex",
+      "replyWords": 342996,
+      "sentWords": 10318
+    },
+    {
+      "exchanges": 14,
+      "month": "2026-10",
+      "platform": "hermes",
+      "replyWords": 6285,
+      "sentWords": 3799
+    },
+    {
+      "exchanges": 143,
+      "month": "2026-11",
+      "platform": "chatgpt",
+      "replyWords": 232879,
+      "sentWords": 8122
+    },
+    {
+      "exchanges": 229,
+      "month": "2026-11",
+      "platform": "codex",
+      "replyWords": 232275,
+      "sentWords": 8166
+    },
+    {
+      "exchanges": 70,
+      "month": "2026-12",
+      "platform": "chatgpt",
+      "replyWords": 84423,
+      "sentWords": 6069
+    },
+    {
+      "exchanges": 136,
+      "month": "2026-12",
+      "platform": "codex",
+      "replyWords": 139032,
+      "sentWords": 8537
+    },
+    {
+      "exchanges": 43,
+      "month": "undated",
+      "platform": "bionic",
+      "replyWords": 62056,
+      "sentWords": 1138
+    },
+    {
+      "exchanges": 32,
+      "month": "undated",
+      "platform": "grok",
+      "replyWords": 20367,
+      "sentWords": 4175
+    },
+    {
+      "exchanges": 1037,
+      "month": "undated",
+      "platform": "notebooklm",
+      "replyWords": 801268,
+      "sentWords": 19819
+    },
+    {
+      "exchanges": 355,
+      "month": "undated",
+      "platform": "windsurf",
+      "replyWords": 266320,
+      "sentWords": 16046
+    }
+  ],
+  "archive": {
+    "exchanges": 15692,
+    "knownThreads": 5912,
+    "otherPairs": 6083,
+    "promptCharacters": 17179627,
+    "promptWords": 2835160,
+    "responseCharacters": 103999369,
+    "responseWords": 14317183,
+    "threadsWithTurns": 1934,
+    "turnCards": 15692
+  },
+  "withinHapa": {
+    "method": "One exchange per match, in order of precedence. Requests contain the word Hapa or a reviewed name for a mapped node. A name is a text match, not a count of work hours. General research and unnamed projects can fall outside the match.",
+    "requests": {
+      "patterns": {
+        "clusters": 183,
+        "examples": 5918,
+        "n": 1507,
+        "repeated": 118,
+        "top": [
+          [
+            "Build: Design System / Operator UX",
+            396
+          ],
+          [
+            "Build: Frontend Dashboard Composition",
+            384
+          ],
+          [
+            "Build: Data Visualization / Sensemaking UI",
+            381
+          ],
+          [
+            "Build: Responsive UI / Information Density",
+            364
+          ],
+          [
+            "Build: Hapa Ecosystem Architecture",
+            358
+          ]
+        ]
+      },
+      "totals": {
+        "exchanges": 1507,
+        "replyWords": 2254546,
+        "sentWords": 744258,
+        "threads": 455
+      },
+      "years": {
+        "2025": {
+          "exchanges": 236,
+          "replyWords": 150206,
+          "sentWords": 548550
+        },
+        "2026": {
+          "exchanges": 1026,
+          "replyWords": 1886178,
+          "sentWords": 176958
+        },
+        "undated": {
+          "exchanges": 245,
+          "replyWords": 218162,
+          "sentWords": 18750
+        }
+      }
+    },
+    "replyOnly": {
+      "patterns": {
+        "clusters": 267,
+        "examples": 14548,
+        "n": 3653,
+        "repeated": 195,
+        "top": [
+          [
+            "Build: Hapa Ecosystem Architecture",
+            877
+          ],
+          [
+            "Build: Design System / Operator UX",
+            795
+          ],
+          [
+            "Build: Data Visualization / Sensemaking UI",
+            784
+          ],
+          [
+            "Build: Frontend Dashboard Composition",
+            771
+          ],
+          [
+            "Build: Responsive UI / Information Density",
+            739
+          ]
+        ]
+      },
+      "totals": {
+        "exchanges": 3653,
+        "replyWords": 5090639,
+        "sentWords": 431296,
+        "threads": 486
+      },
+      "years": {
+        "2025": {
+          "exchanges": 536,
+          "replyWords": 400862,
+          "sentWords": 288449
+        },
+        "2026": {
+          "exchanges": 2006,
+          "replyWords": 3824342,
+          "sentWords": 122181
+        },
+        "undated": {
+          "exchanges": 1111,
+          "replyWords": 865435,
+          "sentWords": 20666
+        }
+      }
+    },
+    "titleOnly": {
+      "patterns": {
+        "clusters": 110,
+        "examples": 1175,
+        "n": 296,
+        "repeated": 74,
+        "top": [
+          [
+            "Build: Local Runtime / DevOps",
+            70
+          ],
+          [
+            "Build: Frontend Dashboard Composition",
+            66
+          ],
+          [
+            "Build: Data Visualization / Sensemaking UI",
+            65
+          ],
+          [
+            "Build: Design System / Operator UX",
+            65
+          ],
+          [
+            "Build: Test Automation / Smoke Validation",
+            62
+          ]
+        ]
+      },
+      "totals": {
+        "exchanges": 296,
+        "replyWords": 110707,
+        "sentWords": 7463,
+        "threads": 71
+      },
+      "years": {
+        "2025": {
+          "exchanges": 26,
+          "replyWords": 3708,
+          "sentWords": 326
+        },
+        "2026": {
+          "exchanges": 264,
+          "replyWords": 97983,
+          "sentWords": 7002
+        },
+        "undated": {
+          "exchanges": 6,
+          "replyWords": 9016,
+          "sentWords": 135
+        }
+      }
+    },
+    "other": {
+      "patterns": {
+        "clusters": 390,
+        "examples": 16179,
+        "n": 4153,
+        "repeated": 320,
+        "top": [
+          [
+            "Generate: Music Generation / Stem Workflow",
+            631
+          ],
+          [
+            "Build: Design System / Operator UX",
+            472
+          ],
+          [
+            "Build: Data Visualization / Sensemaking UI",
+            466
+          ],
+          [
+            "Build: Frontend Dashboard Composition",
+            465
+          ],
+          [
+            "Build: Responsive UI / Information Density",
+            464
+          ]
+        ]
+      },
+      "totals": {
+        "exchanges": 4153,
+        "replyWords": 1831458,
+        "sentWords": 478100,
+        "threads": 523
+      },
+      "years": {
+        "2023": {
+          "exchanges": 155,
+          "replyWords": 23776,
+          "sentWords": 4097
+        },
+        "2024": {
+          "exchanges": 15,
+          "replyWords": 3225,
+          "sentWords": 165
+        },
+        "2025": {
+          "exchanges": 2289,
+          "replyWords": 1124431,
+          "sentWords": 380732
+        },
+        "2026": {
+          "exchanges": 1589,
+          "replyWords": 622628,
+          "sentWords": 91479
+        },
+        "undated": {
+          "exchanges": 105,
+          "replyWords": 57398,
+          "sentWords": 1627
+        }
+      }
+    },
+    "wordHapa": {
+      "exchanges": 1389,
+      "replyWords": 2111844,
+      "sentWords": 635033,
+      "threads": 444
+    },
+    "nodeName": {
+      "exchanges": 776,
+      "replyWords": 1192696,
+      "sentWords": 472774,
+      "threads": 286
+    }
+  },
+  "cards": {
+    "turnCards": 15692,
+    "personalTurnCards": 9609,
+    "wikiCards": 11220,
+    "retainedPaths": 2,
+    "indexed": 11330,
+    "skillCards": 92,
+    "protocolCards": 16,
+    "wisdomSelection": 160
+  },
+  "skills": {
+    "archive": 450,
+    "repeatedAcrossArchive": 366,
+    "personal": 424,
+    "repeatPersonal": 347,
+    "crossConversation": 328,
+    "examples": 48983,
+    "personalExamples": 37820,
+    "masterSkills": 55,
+    "nodeSkills": 520,
+    "nodeSkillModes": {
+      "enhancing": 260,
+      "using": 260
+    },
+    "skillLinks": 128218,
+    "bridges": 14706
+  },
+  "ecosystem": {
+    "nodes": 138,
+    "roles": 16,
+    "otherRecords": 303,
+    "registrations": 152,
+    "registeredNodes": 122,
+    "registeredByType": {
+      "alias": 5,
+      "capability": 122,
+      "child": 6,
+      "hold": 7,
+      "reference": 9,
+      "role": 1,
+      "workstream": 2
+    },
+    "indexRecords": 260,
+    "indexTypes": {
+      "cymatica_node": 10,
+      "existing_node": 159,
+      "hapa_node": 77,
+      "node_map": 4,
+      "proposed_node": 10
+    },
+    "publicProjects": 58,
+    "mappedPublicNodes": 44,
+    "chapters": 22,
+    "withChapters": 22,
+    "nodeNames": {
+      "asked": 82,
+      "noText": 1,
+      "replyOnly": 55
+    },
+    "projectNames": {
+      "asked": 47,
+      "noText": 1,
+      "replyOnly": 10
+    }
+  },
+  "learning": {
+    "channels": {
+      "audible": {
+        "estimatedItems": 41,
+        "events": 50,
+        "importThrough": "2026-05-26",
+        "items": 50,
+        "modeledWordExposures": 5947374,
+        "modeledWords": 5947374,
+        "noModel": 9,
+        "uniqueItems": 50
+      },
+      "goodreads": {
+        "estimatedItems": 185,
+        "events": 758,
+        "importThrough": "2026-05-26",
+        "items": 757,
+        "modeledWordExposures": 605520,
+        "modeledWords": 455370,
+        "noModel": 568,
+        "uniqueItems": 753
+      },
+      "prime_video": {
+        "estimatedItems": 1699,
+        "events": 2014,
+        "importThrough": "2026-05-26",
+        "items": 1699,
+        "modeledWordExposures": 9416119,
+        "modeledWords": 8983297,
+        "uniqueItems": 1699
+      },
+      "youtube": {
+        "estimatedItems": 9800,
+        "events": 28982,
+        "importThrough": "2026-07-26",
+        "items": 22259,
+        "modeledWordExposures": 71487876,
+        "modeledWords": 57069065,
+        "noModel": 12459,
+        "transcriptItems": 9798,
+        "transcriptWords": 54367896,
+        "uniqueItems": 22259
+      }
+    },
+    "estimateMethods": {
+      "duration_minutes_x150_spoken_wpm": 38,
+      "no_estimate": 13036,
+      "song_duration_fallback": 2,
+      "text_words_x150_spoken_wpm": 10503,
+      "text_words_x250_reading_wpm": 188,
+      "watch_runtime_fallback": 994
+    },
+    "totals": {
+      "archiveTranscriptWords": 54367896,
+      "archiveTranscripts": 9798,
+      "estimatedItems": 11725,
+      "events": 31804,
+      "modeledWordExposures": 87456889,
+      "modeledWords": 72455106,
+      "repeatEvents": 7043,
+      "transcriptItems": 9798,
+      "transcriptWords": 54367896,
+      "uniqueItems": 24761
+    }
+  },
+  "decisionTrail": [
+    {
+      "date": "2025-04-20",
+      "title": "A shared protocol",
+      "detail": "Calder asked for a first draft of the Hapa Protocol. The public guide now gives people and agents one place to find the tools and the conventions they share.",
+      "repoId": 1258875643
+    },
+    {
+      "date": "2025-05-15",
+      "title": "An identity that can change models",
+      "detail": "Calder explored how several AI models could contribute to one identity. Avatar Builder now stores a character’s design separately from the model that speaks for it.",
+      "repoId": 1305251097
+    },
+    {
+      "date": "2026-05-21",
+      "title": "The same Card in two places",
+      "detail": "A Card looked different in the wiki and the app. Calder asked for its presentation to travel with it. Dev Proto shows the workspace where a conversation becomes a reusable Card.",
+      "repoId": 1123181480
+    },
+    {
+      "date": "2026-05-26",
+      "title": "Separate learning from creating",
+      "detail": "Calder asked Second Brain to distinguish what people and agents took in from what they produced. This profile keeps learning records, messages and results separate.",
+      "repoId": 1305251138
+    },
+    {
+      "date": "2026-05-31",
+      "title": "One view across project boards",
+      "detail": "Calder wanted to follow work across projects. Quest Keeper brings the boards together while each project keeps its task history.",
+      "repoId": 1258876053
+    },
+    {
+      "date": "2026-06-11",
+      "title": "Build a character once",
+      "detail": "Calder asked for a workspace to assemble a character’s media. Avatar Builder brings the visual design, voice, music and behavior together on a character record.",
+      "repoId": 1305251097
+    },
+    {
+      "date": "2026-06-29",
+      "title": "Invite another participant",
+      "detail": "Calder asked how to test joining a room. Roomlet lets a guest join an invited Tarot table without running the whole authoring studio.",
+      "repoId": 1305251195
+    },
+    {
+      "date": "2026-07-15",
+      "title": "Remember an expression in context",
+      "detail": "Calder connected the language project to the wider ecosystem. Language uses Cards to keep an expression with its meaning and the scene in which it was used.",
+      "repoId": 1305223888
+    },
+    {
+      "date": "2026-08-06",
+      "title": "Make a résumé people can explore",
+      "detail": "Calder asked for an interactive résumé. The character sheet connects skills and decisions to the work that demonstrates them.",
+      "repoId": 1328170781
+    },
+    {
+      "date": "2026-10-04",
+      "title": "Carry feedback into the next draft",
+      "detail": "Calder brought Writers’ Room and Wisdom Studio into the same writing process. One holds the draft while the other helps compare revisions.",
+      "repoId": 1486522117
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Connect the players",
+      "detail": "Calder asked how players could find each other for a match. The public Versus project documents the game and its releases. The request records a design goal.",
+      "repoId": 1468000013
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Remember another player",
+      "detail": "Calder asked how game characters could remember each other between matches. Harness coordinates a turn, Avatar Builder defines the character and Second Brain keeps its memories.",
+      "repoId": 1468501350
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Record the first contributor’s work",
+      "detail": "Before a second human joins Hapa, Calder requested a count of the exchanges, words and work behind the ecosystem. This edition records that starting point.",
+      "repoId": 1328170781
+    }
+  ],
+  "sources": {
+    "secondBrain": "https://github.com/calderwong/hapa-second-brain-node/tree/31262e1675ea4e93cfa9e764bfc27f98c24f225d",
+    "publicRegistry": "https://github.com/calderwong/hapa-awesome/blob/main/data/nodes.json",
+    "publicDirectoryAsOf": "2026-12-11",
+    "repoCheckUtc": "2026-12-13 23:30:00 UTC",
+    "methods": "./docs/COUNTS.md",
+    "details": [
+      "./hapa-app-turn-skill-layer.json",
+      "./github-portfolio.json",
+      "./hapa-architecture-timeline.json",
+      "./knowledge-dashboard.json",
+      "./hapa-skill-codex.json"
+    ]
+  },
+  "definitions": {
+    "exchange": "One recorded input on Calder’s side paired with visible AI text. Several replies to the same input count once. Supplied text can include pasted work or a selected suggestion.",
+    "dates": "UTC, using the original message time where available. NotebookLM, Windsurf, browser captures and other records with only conversation dates stay undated.",
+    "words": "Words in supplied text and visible replies, including code. Receiving text does not show how much was read. The extra inputs without replies are counted separately.",
+    "skill": "An action and a subject grouped by the Second Brain miner. A pattern can describe several turns. A turn can illustrate multiple patterns.",
+    "node": "One distinct capability with app or source evidence, including local services. Shared concepts, avatars, boards and aliases have their own records.",
+    "card": "One Turn Card represents a stored exchange. The wiki library, protocol records and selected wisdom summaries have their own scopes. Keep their counts separate.",
+    "learning": "Recorded watch, reading and listening activity covers 24,761 distinct items. Transcript words measure text available for watched titles. Modeled words include some of the same material."
+  }
+}

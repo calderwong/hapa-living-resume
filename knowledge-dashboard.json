@@ -1,449 +1,927 @@
 {
-  "version": "1.0.0",
-  "generatedAt": "2026-08-08T19:11:47.432305+00:00",
-  "title": "Second Brain Knowledge Dashboard",
-  "boundary": "Public-safe aggregate projection. It excludes titles, raw transcripts, private notes, source paths, URLs, and personal watch or reading lists.",
-  "wordCountMethod": "Topic totals are whitespace-token estimates over stored Second Brain text. Media totals use explicit category models: 150 spoken words/minute, 250 silent-reading words/minute, and stated Prime runtime defaults. These are comparative estimates, not verified time spent or title-level word counts. Topics overlap, so topic totals must not be added together.",
+  "name": "Second Brain learning record",
+  "title": "Second Brain learning record",
+  "version": "3.0.0",
+  "generatedAt": "2026-12-14T00:02:08+00:00",
+  "boundary": "Counts of registered watches, reads and listens. The original public catalog remains searchable as a separate edition.",
+  "wordCountMethod": "Each linked YouTube transcript counted once per watched title. Modeled volumes mix transcript, time and text estimates. Topics overlap.",
+  "skillLinkMethod": "The skill and topic share a watched, read or listened item in the index.",
   "totals": {
-    "items": 25809,
-    "modeledWords": 280377176,
-    "modeledMinutes": 1415578,
-    "transcriptItems": 9798
+    "items": 24761,
+    "archiveTranscriptWords": 54367896,
+    "archiveTranscripts": 9798,
+    "estimatedItems": 11725,
+    "events": 31804,
+    "modeledWordExposures": 87456889,
+    "modeledWords": 72455106,
+    "repeatEvents": 7043,
+    "transcriptItems": 9798,
+    "transcriptWords": 54367896,
+    "uniqueItems": 24761
   },
-  "media": [
-    {
-      "label": "Books",
-      "items": 1238,
-      "words": 170101200,
-      "minutes": 680405,
-      "note": "Modeled from the audiobook catalog mean: 916 reported minutes per title \u00d7 150 spoken words/minute, then 250 reading words/minute. Page metadata is not populated."
+  "channels": {
+    "audible": {
+      "estimatedItems": 41,
+      "events": 50,
+      "importThrough": "2026-05-26",
+      "items": 50,
+      "modeledWordExposures": 5947374,
+      "modeledWords": 5947374,
+      "noModel": 9,
+      "uniqueItems": 50
     },
-    {
-      "label": "Audiobooks",
-      "items": 230,
-      "words": 31587150,
-      "minutes": 210581,
-      "note": "Reported catalog duration \u00d7 150 spoken words/minute. Duration fields may say remaining time, so this is a modeled content volume\u2014not confirmed listening time."
+    "goodreads": {
+      "estimatedItems": 185,
+      "events": 758,
+      "importThrough": "2026-05-26",
+      "items": 757,
+      "modeledWordExposures": 605520,
+      "modeledWords": 455370,
+      "noModel": 568,
+      "uniqueItems": 753
     },
-    {
-      "label": "Amazon / Prime watch history",
-      "items": 2084,
-      "words": 32479500,
-      "minutes": 216530,
-      "note": "Modeled by record type: movie 110m, movie/show 100m, episode-or-season 45m, TV show 360m; converted at 150 spoken words/minute. No title-level runtimes are indexed."
+    "prime_video": {
+      "estimatedItems": 1699,
+      "events": 2014,
+      "importThrough": "2026-05-26",
+      "items": 1699,
+      "modeledWordExposures": 9416119,
+      "modeledWords": 8983297,
+      "uniqueItems": 1699
     },
-    {
-      "label": "YouTube videos and transcripts",
-      "items": 22257,
-      "words": 46209326,
-      "minutes": 308062,
-      "note": "Stored transcript word estimate \u00f7 150 spoken words/minute. Raw transcripts remain private and are not displayed."
-    },
-    {
-      "label": "IMDb watch list",
-      "items": 0,
-      "words": 0,
-      "minutes": 0,
-      "note": "No IMDb-specific import is currently indexed."
+    "youtube": {
+      "estimatedItems": 9800,
+      "events": 28982,
+      "importThrough": "2026-07-26",
+      "items": 22259,
+      "modeledWordExposures": 71487876,
+      "modeledWords": 57069065,
+      "noModel": 12459,
+      "transcriptItems": 9798,
+      "transcriptWords": 54367896,
+      "uniqueItems": 22259
     }
-  ],
+  },
   "topics": [
     {
-      "label": "geopolitics",
-      "items": 18689,
-      "words": 115055075,
-      "skills": [
-        {
-          "label": "Media Pipeline / Video Production",
-          "sharedItems": 8414,
-          "evidenceCount": 15915
-        },
-        {
-          "label": "Asset / Attachment Management",
-          "sharedItems": 8040,
-          "evidenceCount": 12270
-        },
-        {
-          "label": "Hapa Wiki Curation",
-          "sharedItems": 7434,
-          "evidenceCount": 14600
-        }
-      ]
-    },
-    {
+      "items": 11408,
       "label": "artificial intelligence",
-      "items": 34432,
-      "words": 82985792,
       "skills": [
         {
+          "evidenceCount": 1401,
           "label": "Media Pipeline / Video Production",
-          "sharedItems": 20020,
-          "evidenceCount": 37815
+          "sharedItems": 1401
         },
         {
-          "label": "Hapa Wiki Curation",
-          "sharedItems": 21379,
-          "evidenceCount": 41413
-        },
-        {
+          "evidenceCount": 864,
           "label": "Asset / Attachment Management",
-          "sharedItems": 20682,
-          "evidenceCount": 26334
-        }
-      ]
-    },
-    {
-      "label": "design and aesthetics",
-      "items": 41481,
-      "words": 80498280,
-      "skills": [
-        {
-          "label": "Hapa Wiki Curation",
-          "sharedItems": 28764,
-          "evidenceCount": 55690
+          "sharedItems": 864
         },
         {
-          "label": "Worldbuilding / Lore Taxonomy",
-          "sharedItems": 26995,
-          "evidenceCount": 48182
-        },
-        {
-          "label": "Asset / Attachment Management",
-          "sharedItems": 26881,
-          "evidenceCount": 37841
-        }
-      ]
-    },
-    {
-      "label": "media pipelines",
-      "items": 50882,
-      "words": 74889890,
-      "skills": [
-        {
-          "label": "Media Pipeline / Video Production",
-          "sharedItems": 43237,
-          "evidenceCount": 80643
-        },
-        {
-          "label": "Asset / Attachment Management",
-          "sharedItems": 40875,
-          "evidenceCount": 54866
-        },
-        {
-          "label": "Transcript Analysis / Source Distillation",
-          "sharedItems": 36208,
-          "evidenceCount": 71949
-        }
-      ]
-    },
-    {
-      "label": "software engineering",
-      "items": 23745,
-      "words": 63642907,
-      "skills": [
-        {
-          "label": "Media Pipeline / Video Production",
-          "sharedItems": 15297,
-          "evidenceCount": 29483
-        },
-        {
-          "label": "Hapa Wiki Curation",
-          "sharedItems": 15208,
-          "evidenceCount": 30193
-        },
-        {
-          "label": "Transcript Analysis / Source Distillation",
-          "sharedItems": 14391,
-          "evidenceCount": 28404
-        }
-      ]
-    },
-    {
-      "label": "history and civilization",
-      "items": 16992,
-      "words": 50558007,
-      "skills": [
-        {
-          "label": "Media Pipeline / Video Production",
-          "sharedItems": 10231,
-          "evidenceCount": 19373
-        },
-        {
-          "label": "Hapa Wiki Curation",
-          "sharedItems": 10126,
-          "evidenceCount": 19889
-        },
-        {
-          "label": "Semantic Enrichment / Metadata Mining",
-          "sharedItems": 10274,
-          "evidenceCount": 18484
-        }
-      ]
-    },
-    {
-      "label": "knowledge systems",
-      "items": 21263,
-      "words": 48451676,
-      "skills": [
-        {
-          "label": "Hapa Wiki Curation",
-          "sharedItems": 14773,
-          "evidenceCount": 26103
-        },
-        {
-          "label": "Worldbuilding / Lore Taxonomy",
-          "sharedItems": 13861,
-          "evidenceCount": 21862
-        },
-        {
-          "label": "Multi-Platform Export Parsing",
-          "sharedItems": 12633,
-          "evidenceCount": 18460
-        }
-      ]
-    },
-    {
-      "label": "hapa and worldbuilding",
-      "items": 32568,
-      "words": 44093075,
-      "skills": [
-        {
-          "label": "Worldbuilding / Lore Taxonomy",
-          "sharedItems": 30391,
-          "evidenceCount": 52643
-        },
-        {
-          "label": "Hapa Wiki Curation",
-          "sharedItems": 27740,
-          "evidenceCount": 51869
-        },
-        {
-          "label": "Asset / Attachment Management",
-          "sharedItems": 26044,
-          "evidenceCount": 38131
-        }
-      ]
-    },
-    {
-      "label": "games and simulation",
-      "items": 9617,
-      "words": 44084471,
-      "skills": [
-        {
-          "label": "Game / Simulation Systems",
-          "sharedItems": 3753,
-          "evidenceCount": 5948
-        },
-        {
-          "label": "Narrative Systems / Game Mechanics",
-          "sharedItems": 3198,
-          "evidenceCount": 3801
-        },
-        {
-          "label": "Media Pipeline / Video Production",
-          "sharedItems": 2776,
-          "evidenceCount": 4830
-        }
-      ]
-    },
-    {
-      "label": "science fiction",
-      "items": 8732,
-      "words": 41340618,
-      "skills": [
-        {
-          "label": "Media Pipeline / Video Production",
-          "sharedItems": 1985,
-          "evidenceCount": 3345
-        },
-        {
-          "label": "Hapa Wiki Curation",
-          "sharedItems": 1859,
-          "evidenceCount": 3600
-        },
-        {
-          "label": "AI Conversation Mining",
-          "sharedItems": 0,
-          "evidenceCount": 1485
-        }
-      ]
-    },
-    {
-      "label": "health and body",
-      "items": 7521,
-      "words": 40717853,
-      "skills": [
-        {
-          "label": "Local Runtime / DevOps",
-          "sharedItems": 0,
-          "evidenceCount": 1050
-        },
-        {
-          "label": "API Contract / Payload Design",
-          "sharedItems": 0,
-          "evidenceCount": 964
-        },
-        {
-          "label": "Hapa Ecosystem Architecture",
-          "sharedItems": 0,
-          "evidenceCount": 927
-        }
-      ]
-    },
-    {
-      "label": "business and startups",
-      "items": 7464,
-      "words": 38746510,
-      "skills": [
-        {
-          "label": "Agent Orchestration",
-          "sharedItems": 0,
-          "evidenceCount": 1035
-        },
-        {
-          "label": "Local Runtime / DevOps",
-          "sharedItems": 0,
-          "evidenceCount": 984
-        },
-        {
-          "label": "API Contract / Payload Design",
-          "sharedItems": 0,
-          "evidenceCount": 960
-        }
-      ]
-    },
-    {
-      "label": "music and performance",
-      "items": 10708,
-      "words": 38370963,
-      "skills": [
-        {
+          "evidenceCount": 791,
           "label": "Music Generation / Stem Workflow",
-          "sharedItems": 4579,
-          "evidenceCount": 7003
-        },
+          "sharedItems": 791
+        }
+      ],
+      "transcriptItems": 9445,
+      "words": 54262488
+    },
+    {
+      "items": 10982,
+      "label": "media pipelines",
+      "skills": [
         {
-          "label": "SQLite Performance / Index Tuning",
-          "sharedItems": 3381,
-          "evidenceCount": 3911
-        },
-        {
+          "evidenceCount": 3335,
           "label": "Media Pipeline / Video Production",
-          "sharedItems": 3320,
-          "evidenceCount": 5558
-        }
-      ]
-    },
-    {
-      "label": "leadership and strategy",
-      "items": 6594,
-      "words": 33150324,
-      "skills": [
-        {
-          "label": "Hapa Ecosystem Architecture",
-          "sharedItems": 0,
-          "evidenceCount": 1907
+          "sharedItems": 3335
         },
         {
-          "label": "Protocol Design / Governance Loops",
-          "sharedItems": 0,
-          "evidenceCount": 1715
-        },
-        {
-          "label": "Local Runtime / DevOps",
-          "sharedItems": 0,
-          "evidenceCount": 1501
-        }
-      ]
-    },
-    {
-      "label": "technology",
-      "items": 5113,
-      "words": 31581318,
-      "skills": [
-        {
-          "label": "Media Pipeline / Video Production",
-          "sharedItems": 441,
-          "evidenceCount": 509
-        },
-        {
-          "label": "Media Studies / Cultural Pattern Analysis",
-          "sharedItems": 322,
-          "evidenceCount": 433
-        },
-        {
-          "label": "Game / Simulation Systems",
-          "sharedItems": 270,
-          "evidenceCount": 416
-        }
-      ]
-    },
-    {
-      "label": "economics and society",
-      "items": 5228,
-      "words": 30726827,
-      "skills": [
-        {
-          "label": "AI Conversation Mining",
-          "sharedItems": 0,
-          "evidenceCount": 702
-        },
-        {
-          "label": "Hapa Ecosystem Architecture",
-          "sharedItems": 0,
-          "evidenceCount": 508
-        },
-        {
-          "label": "Protocol Design / Governance Loops",
-          "sharedItems": 0,
-          "evidenceCount": 487
-        }
-      ]
-    },
-    {
-      "label": "spirituality and philosophy",
-      "items": 5165,
-      "words": 30111145,
-      "skills": [
-        {
-          "label": "AI Conversation Mining",
-          "sharedItems": 0,
-          "evidenceCount": 1071
-        },
-        {
-          "label": "Protocol Design / Governance Loops",
-          "sharedItems": 0,
-          "evidenceCount": 705
-        },
-        {
-          "label": "Context Engineering / Memory Packing",
-          "sharedItems": 0,
-          "evidenceCount": 704
-        }
-      ]
-    },
-    {
-      "label": "fantasy",
-      "items": 6190,
-      "words": 29836729,
-      "skills": [
-        {
-          "label": "AI Conversation Mining",
-          "sharedItems": 0,
-          "evidenceCount": 1226
-        },
-        {
-          "label": "Media Pipeline / Video Production",
-          "sharedItems": 1546,
-          "evidenceCount": 2429
-        },
-        {
+          "evidenceCount": 1651,
           "label": "Asset / Attachment Management",
-          "sharedItems": 1507,
-          "evidenceCount": 1834
+          "sharedItems": 1651
+        },
+        {
+          "evidenceCount": 1171,
+          "label": "Music Generation / Stem Workflow",
+          "sharedItems": 1171
         }
-      ]
+      ],
+      "transcriptItems": 8386,
+      "words": 51644163
+    },
+    {
+      "items": 10664,
+      "label": "design and aesthetics",
+      "skills": [
+        {
+          "evidenceCount": 979,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 979
+        },
+        {
+          "evidenceCount": 697,
+          "label": "Asset / Attachment Management",
+          "sharedItems": 697
+        },
+        {
+          "evidenceCount": 636,
+          "label": "Music Generation / Stem Workflow",
+          "sharedItems": 636
+        }
+      ],
+      "transcriptItems": 9234,
+      "words": 54148117
+    },
+    {
+      "items": 10122,
+      "label": "geopolitics",
+      "skills": [
+        {
+          "evidenceCount": 1185,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 1185
+        },
+        {
+          "evidenceCount": 699,
+          "label": "Media Studies / Cultural Pattern Analysis",
+          "sharedItems": 699
+        },
+        {
+          "evidenceCount": 650,
+          "label": "Asset / Attachment Management",
+          "sharedItems": 650
+        }
+      ],
+      "transcriptItems": 8700,
+      "words": 53218643
+    },
+    {
+      "items": 8128,
+      "label": "software engineering",
+      "skills": [
+        {
+          "evidenceCount": 892,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 892
+        },
+        {
+          "evidenceCount": 513,
+          "label": "Music Generation / Stem Workflow",
+          "sharedItems": 513
+        },
+        {
+          "evidenceCount": 459,
+          "label": "Game / Simulation Systems",
+          "sharedItems": 459
+        }
+      ],
+      "transcriptItems": 7604,
+      "words": 50049632
+    },
+    {
+      "items": 7464,
+      "label": "music and performance",
+      "skills": [
+        {
+          "evidenceCount": 1335,
+          "label": "Music Generation / Stem Workflow",
+          "sharedItems": 1335
+        },
+        {
+          "evidenceCount": 1097,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 1097
+        },
+        {
+          "evidenceCount": 863,
+          "label": "Asset / Attachment Management",
+          "sharedItems": 863
+        }
+      ],
+      "transcriptItems": 6673,
+      "words": 42271919
+    },
+    {
+      "items": 6739,
+      "label": "games and simulation",
+      "skills": [
+        {
+          "evidenceCount": 875,
+          "label": "Game / Simulation Systems",
+          "sharedItems": 875
+        },
+        {
+          "evidenceCount": 575,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 575
+        },
+        {
+          "evidenceCount": 363,
+          "label": "Asset / Attachment Management",
+          "sharedItems": 363
+        }
+      ],
+      "transcriptItems": 6054,
+      "words": 43921279
+    },
+    {
+      "items": 6604,
+      "label": "health and body",
+      "skills": [
+        {
+          "evidenceCount": 540,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 540
+        },
+        {
+          "evidenceCount": 365,
+          "label": "Game / Simulation Systems",
+          "sharedItems": 365
+        },
+        {
+          "evidenceCount": 348,
+          "label": "Music Generation / Stem Workflow",
+          "sharedItems": 348
+        }
+      ],
+      "transcriptItems": 6490,
+      "words": 45923252
+    },
+    {
+      "items": 6495,
+      "label": "history and civilization",
+      "skills": [
+        {
+          "evidenceCount": 762,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 762
+        },
+        {
+          "evidenceCount": 534,
+          "label": "Music Generation / Stem Workflow",
+          "sharedItems": 534
+        },
+        {
+          "evidenceCount": 369,
+          "label": "Game / Simulation Systems",
+          "sharedItems": 369
+        }
+      ],
+      "transcriptItems": 5895,
+      "words": 40741284
+    },
+    {
+      "items": 6456,
+      "label": "science fiction",
+      "skills": [
+        {
+          "evidenceCount": 608,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 608
+        },
+        {
+          "evidenceCount": 433,
+          "label": "Media Studies / Cultural Pattern Analysis",
+          "sharedItems": 433
+        },
+        {
+          "evidenceCount": 392,
+          "label": "Asset / Attachment Management",
+          "sharedItems": 392
+        }
+      ],
+      "transcriptItems": 6079,
+      "words": 43073747
+    },
+    {
+      "items": 6108,
+      "label": "business and startups",
+      "skills": [
+        {
+          "evidenceCount": 499,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 499
+        },
+        {
+          "evidenceCount": 328,
+          "label": "Game / Simulation Systems",
+          "sharedItems": 328
+        },
+        {
+          "evidenceCount": 324,
+          "label": "Media Studies / Cultural Pattern Analysis",
+          "sharedItems": 324
+        }
+      ],
+      "transcriptItems": 5943,
+      "words": 42495892
+    },
+    {
+      "items": 5743,
+      "label": "knowledge systems",
+      "skills": [
+        {
+          "evidenceCount": 466,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 466
+        },
+        {
+          "evidenceCount": 320,
+          "label": "Game / Simulation Systems",
+          "sharedItems": 320
+        },
+        {
+          "evidenceCount": 309,
+          "label": "Music Generation / Stem Workflow",
+          "sharedItems": 309
+        }
+      ],
+      "transcriptItems": 5686,
+      "words": 41921308
+    },
+    {
+      "items": 5099,
+      "label": "technology",
+      "skills": [
+        {
+          "evidenceCount": 430,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 430
+        },
+        {
+          "evidenceCount": 314,
+          "label": "Media Studies / Cultural Pattern Analysis",
+          "sharedItems": 314
+        },
+        {
+          "evidenceCount": 265,
+          "label": "Game / Simulation Systems",
+          "sharedItems": 265
+        }
+      ],
+      "transcriptItems": 4802,
+      "words": 30678824
+    },
+    {
+      "items": 4823,
+      "label": "leadership and strategy",
+      "skills": [
+        {
+          "evidenceCount": 323,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 323
+        },
+        {
+          "evidenceCount": 289,
+          "label": "Game / Simulation Systems",
+          "sharedItems": 289
+        },
+        {
+          "evidenceCount": 215,
+          "label": "Media Studies / Cultural Pattern Analysis",
+          "sharedItems": 215
+        }
+      ],
+      "transcriptItems": 4741,
+      "words": 35496829
+    },
+    {
+      "items": 4666,
+      "label": "economics and society",
+      "skills": [
+        {
+          "evidenceCount": 348,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 348
+        },
+        {
+          "evidenceCount": 220,
+          "label": "Media Studies / Cultural Pattern Analysis",
+          "sharedItems": 220
+        },
+        {
+          "evidenceCount": 208,
+          "label": "Game / Simulation Systems",
+          "sharedItems": 208
+        }
+      ],
+      "transcriptItems": 4595,
+      "words": 33964412
+    },
+    {
+      "items": 4605,
+      "label": "fantasy",
+      "skills": [
+        {
+          "evidenceCount": 474,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 474
+        },
+        {
+          "evidenceCount": 396,
+          "label": "Game / Simulation Systems",
+          "sharedItems": 396
+        },
+        {
+          "evidenceCount": 345,
+          "label": "Asset / Attachment Management",
+          "sharedItems": 345
+        }
+      ],
+      "transcriptItems": 4072,
+      "words": 31697994
+    },
+    {
+      "items": 4115,
+      "label": "spirituality and philosophy",
+      "skills": [
+        {
+          "evidenceCount": 354,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 354
+        },
+        {
+          "evidenceCount": 222,
+          "label": "Game / Simulation Systems",
+          "sharedItems": 222
+        },
+        {
+          "evidenceCount": 211,
+          "label": "Media Studies / Cultural Pattern Analysis",
+          "sharedItems": 211
+        }
+      ],
+      "transcriptItems": 4037,
+      "words": 32918250
+    },
+    {
+      "items": 2202,
+      "label": "hapa and worldbuilding",
+      "skills": [
+        {
+          "evidenceCount": 197,
+          "label": "Media Pipeline / Video Production",
+          "sharedItems": 197
+        },
+        {
+          "evidenceCount": 153,
+          "label": "Music Generation / Stem Workflow",
+          "sharedItems": 153
+        },
+        {
+          "evidenceCount": 138,
+          "label": "Asset / Attachment Management",
+          "sharedItems": 138
+        }
+      ],
+      "transcriptItems": 2154,
+      "words": 17065310
     }
   ],
-  "skillLinkMethod": "Top skills are existing Second Brain topic-to-skill links, ranked by shared source evidence; they are retrieval connections, not proficiency ratings."
+  "catalogEdition": {
+    "generatedAt": "2026-08-08T19:11:47.432305+00:00",
+    "totals": {
+      "items": 25809,
+      "modeledWords": 280377176,
+      "modeledMinutes": 1415578,
+      "transcriptItems": 9798
+    },
+    "media": [
+      {
+        "label": "Books",
+        "items": 1238,
+        "words": 170101200,
+        "minutes": 680405,
+        "note": "Modeled from the audiobook catalog mean: 916 reported minutes per title × 150 spoken words/minute, then 250 reading words/minute. Page metadata is not populated."
+      },
+      {
+        "label": "Audiobooks",
+        "items": 230,
+        "words": 31587150,
+        "minutes": 210581,
+        "note": "Reported catalog duration × 150 spoken words/minute. Duration fields may say remaining time, so this is a modeled content volume—not confirmed listening time."
+      },
+      {
+        "label": "Amazon / Prime watch history",
+        "items": 2084,
+        "words": 32479500,
+        "minutes": 216530,
+        "note": "Modeled by record type: movie 110m, movie/show 100m, episode-or-season 45m, TV show 360m; converted at 150 spoken words/minute. No title-level runtimes are indexed."
+      },
+      {
+        "label": "YouTube videos and transcripts",
+        "items": 22257,
+        "words": 46209326,
+        "minutes": 308062,
+        "note": "Stored transcript word estimate ÷ 150 spoken words/minute. Raw transcripts remain private and are not displayed."
+      },
+      {
+        "label": "IMDb watch list",
+        "items": 0,
+        "words": 0,
+        "minutes": 0,
+        "note": "No IMDb-specific import is currently indexed."
+      }
+    ],
+    "topics": [
+      {
+        "label": "geopolitics",
+        "items": 18689,
+        "words": 115055075,
+        "skills": [
+          {
+            "label": "Media Pipeline / Video Production",
+            "sharedItems": 8414,
+            "evidenceCount": 15915
+          },
+          {
+            "label": "Asset / Attachment Management",
+            "sharedItems": 8040,
+            "evidenceCount": 12270
+          },
+          {
+            "label": "Hapa Wiki Curation",
+            "sharedItems": 7434,
+            "evidenceCount": 14600
+          }
+        ]
+      },
+      {
+        "label": "artificial intelligence",
+        "items": 34432,
+        "words": 82985792,
+        "skills": [
+          {
+            "label": "Media Pipeline / Video Production",
+            "sharedItems": 20020,
+            "evidenceCount": 37815
+          },
+          {
+            "label": "Hapa Wiki Curation",
+            "sharedItems": 21379,
+            "evidenceCount": 41413
+          },
+          {
+            "label": "Asset / Attachment Management",
+            "sharedItems": 20682,
+            "evidenceCount": 26334
+          }
+        ]
+      },
+      {
+        "label": "design and aesthetics",
+        "items": 41481,
+        "words": 80498280,
+        "skills": [
+          {
+            "label": "Hapa Wiki Curation",
+            "sharedItems": 28764,
+            "evidenceCount": 55690
+          },
+          {
+            "label": "Worldbuilding / Lore Taxonomy",
+            "sharedItems": 26995,
+            "evidenceCount": 48182
+          },
+          {
+            "label": "Asset / Attachment Management",
+            "sharedItems": 26881,
+            "evidenceCount": 37841
+          }
+        ]
+      },
+      {
+        "label": "media pipelines",
+        "items": 50882,
+        "words": 74889890,
+        "skills": [
+          {
+            "label": "Media Pipeline / Video Production",
+            "sharedItems": 43237,
+            "evidenceCount": 80643
+          },
+          {
+            "label": "Asset / Attachment Management",
+            "sharedItems": 40875,
+            "evidenceCount": 54866
+          },
+          {
+            "label": "Transcript Analysis / Source Distillation",
+            "sharedItems": 36208,
+            "evidenceCount": 71949
+          }
+        ]
+      },
+      {
+        "label": "software engineering",
+        "items": 23745,
+        "words": 63642907,
+        "skills": [
+          {
+            "label": "Media Pipeline / Video Production",
+            "sharedItems": 15297,
+            "evidenceCount": 29483
+          },
+          {
+            "label": "Hapa Wiki Curation",
+            "sharedItems": 15208,
+            "evidenceCount": 30193
+          },
+          {
+            "label": "Transcript Analysis / Source Distillation",
+            "sharedItems": 14391,
+            "evidenceCount": 28404
+          }
+        ]
+      },
+      {
+        "label": "history and civilization",
+        "items": 16992,
+        "words": 50558007,
+        "skills": [
+          {
+            "label": "Media Pipeline / Video Production",
+            "sharedItems": 10231,
+            "evidenceCount": 19373
+          },
+          {
+            "label": "Hapa Wiki Curation",
+            "sharedItems": 10126,
+            "evidenceCount": 19889
+          },
+          {
+            "label": "Semantic Enrichment / Metadata Mining",
+            "sharedItems": 10274,
+            "evidenceCount": 18484
+          }
+        ]
+      },
+      {
+        "label": "knowledge systems",
+        "items": 21263,
+        "words": 48451676,
+        "skills": [
+          {
+            "label": "Hapa Wiki Curation",
+            "sharedItems": 14773,
+            "evidenceCount": 26103
+          },
+          {
+            "label": "Worldbuilding / Lore Taxonomy",
+            "sharedItems": 13861,
+            "evidenceCount": 21862
+          },
+          {
+            "label": "Multi-Platform Export Parsing",
+            "sharedItems": 12633,
+            "evidenceCount": 18460
+          }
+        ]
+      },
+      {
+        "label": "hapa and worldbuilding",
+        "items": 32568,
+        "words": 44093075,
+        "skills": [
+          {
+            "label": "Worldbuilding / Lore Taxonomy",
+            "sharedItems": 30391,
+            "evidenceCount": 52643
+          },
+          {
+            "label": "Hapa Wiki Curation",
+            "sharedItems": 27740,
+            "evidenceCount": 51869
+          },
+          {
+            "label": "Asset / Attachment Management",
+            "sharedItems": 26044,
+            "evidenceCount": 38131
+          }
+        ]
+      },
+      {
+        "label": "games and simulation",
+        "items": 9617,
+        "words": 44084471,
+        "skills": [
+          {
+            "label": "Game / Simulation Systems",
+            "sharedItems": 3753,
+            "evidenceCount": 5948
+          },
+          {
+            "label": "Narrative Systems / Game Mechanics",
+            "sharedItems": 3198,
+            "evidenceCount": 3801
+          },
+          {
+            "label": "Media Pipeline / Video Production",
+            "sharedItems": 2776,
+            "evidenceCount": 4830
+          }
+        ]
+      },
+      {
+        "label": "science fiction",
+        "items": 8732,
+        "words": 41340618,
+        "skills": [
+          {
+            "label": "Media Pipeline / Video Production",
+            "sharedItems": 1985,
+            "evidenceCount": 3345
+          },
+          {
+            "label": "Hapa Wiki Curation",
+            "sharedItems": 1859,
+            "evidenceCount": 3600
+          },
+          {
+            "label": "AI Conversation Mining",
+            "sharedItems": 0,
+            "evidenceCount": 1485
+          }
+        ]
+      },
+      {
+        "label": "health and body",
+        "items": 7521,
+        "words": 40717853,
+        "skills": [
+          {
+            "label": "Local Runtime / DevOps",
+            "sharedItems": 0,
+            "evidenceCount": 1050
+          },
+          {
+            "label": "API Contract / Payload Design",
+            "sharedItems": 0,
+            "evidenceCount": 964
+          },
+          {
+            "label": "Hapa Ecosystem Architecture",
+            "sharedItems": 0,
+            "evidenceCount": 927
+          }
+        ]
+      },
+      {
+        "label": "business and startups",
+        "items": 7464,
+        "words": 38746510,
+        "skills": [
+          {
+            "label": "Agent Orchestration",
+            "sharedItems": 0,
+            "evidenceCount": 1035
+          },
+          {
+            "label": "Local Runtime / DevOps",
+            "sharedItems": 0,
+            "evidenceCount": 984
+          },
+          {
+            "label": "API Contract / Payload Design",
+            "sharedItems": 0,
+            "evidenceCount": 960
+          }
+        ]
+      },
+      {
+        "label": "music and performance",
+        "items": 10708,
+        "words": 38370963,
+        "skills": [
+          {
+            "label": "Music Generation / Stem Workflow",
+            "sharedItems": 4579,
+            "evidenceCount": 7003
+          },
+          {
+            "label": "SQLite Performance / Index Tuning",
+            "sharedItems": 3381,
+            "evidenceCount": 3911
+          },
+          {
+            "label": "Media Pipeline / Video Production",
+            "sharedItems": 3320,
+            "evidenceCount": 5558
+          }
+        ]
+      },
+      {
+        "label": "leadership and strategy",
+        "items": 6594,
+        "words": 33150324,
+        "skills": [
+          {
+            "label": "Hapa Ecosystem Architecture",
+            "sharedItems": 0,
+            "evidenceCount": 1907
+          },
+          {
+            "label": "Protocol Design / Governance Loops",
+            "sharedItems": 0,
+            "evidenceCount": 1715
+          },
+          {
+            "label": "Local Runtime / DevOps",
+            "sharedItems": 0,
+            "evidenceCount": 1501
+          }
+        ]
+      },
+      {
+        "label": "technology",
+        "items": 5113,
+        "words": 31581318,
+        "skills": [
+          {
+            "label": "Media Pipeline / Video Production",
+            "sharedItems": 441,
+            "evidenceCount": 509
+          },
+          {
+            "label": "Media Studies / Cultural Pattern Analysis",
+            "sharedItems": 322,
+            "evidenceCount": 433
+          },
+          {
+            "label": "Game / Simulation Systems",
+            "sharedItems": 270,
+            "evidenceCount": 416
+          }
+        ]
+      },
+      {
+        "label": "economics and society",
+        "items": 5228,
+        "words": 30726827,
+        "skills": [
+          {
+            "label": "AI Conversation Mining",
+            "sharedItems": 0,
+            "evidenceCount": 702
+          },
+          {
+            "label": "Hapa Ecosystem Architecture",
+            "sharedItems": 0,
+            "evidenceCount": 508
+          },
+          {
+            "label": "Protocol Design / Governance Loops",
+            "sharedItems": 0,
+            "evidenceCount": 487
+          }
+        ]
+      },
+      {
+        "label": "spirituality and philosophy",
+        "items": 5165,
+        "words": 30111145,
+        "skills": [
+          {
+            "label": "AI Conversation Mining",
+            "sharedItems": 0,
+            "evidenceCount": 1071
+          },
+          {
+            "label": "Protocol Design / Governance Loops",
+            "sharedItems": 0,
+            "evidenceCount": 705
+          },
+          {
+            "label": "Context Engineering / Memory Packing",
+            "sharedItems": 0,
+            "evidenceCount": 704
+          }
+        ]
+      },
+      {
+        "label": "fantasy",
+        "items": 6190,
+        "words": 29836729,
+        "skills": [
+          {
+            "label": "AI Conversation Mining",
+            "sharedItems": 0,
+            "evidenceCount": 1226
+          },
+          {
+            "label": "Media Pipeline / Video Production",
+            "sharedItems": 1546,
+            "evidenceCount": 2429
+          },
+          {
+            "label": "Asset / Attachment Management",
+            "sharedItems": 1507,
+            "evidenceCount": 1834
+          }
+        ]
+      }
+    ],
+    "wordCountMethod": "Topic totals are whitespace-token estimates over stored Second Brain text. Media totals use explicit category models: 150 spoken words/minute, 250 silent-reading words/minute, and stated Prime runtime defaults. These are comparative estimates, not verified time spent or title-level word counts. Topics overlap, so topic totals must not be added together.",
+    "skillLinkMethod": "Top skills are existing Second Brain topic-to-skill links, ranked by shared source evidence; they are retrieval connections, not proficiency ratings."
+  }
 }

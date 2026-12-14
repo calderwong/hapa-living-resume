@@ -1,739 +1,1479 @@
 {
-  "title": "Live Hapa GitHub portfolio inventory",
-  "asOf": "2026-12-06",
-  "boundary": "Dated Hapa Awesome public registry plus separately verified portfolio additions. Source presence does not establish maturity, adoption, or runtime availability.",
+  "title": "Hapa public projects and their source history",
+  "asOf": "2026-12-13",
+  "boundary": "One entry per public project. The dates mark repository creation and the observed source revision. Each release has its own date. An earlier conversation or local build may predate the repository.",
+  "registry": {
+    "asOf": "2026-12-11",
+    "count": 58,
+    "blob": "a64965e314bcadca3c9bce115ae718a2c4e9a696",
+    "url": "https://github.com/calderwong/hapa-awesome/blob/main/data/nodes.json"
+  },
   "projects": [
     {
       "id": "hapa-protocol",
-      "name": "Hapa Protocol",
+      "name": "Hapa Node Space",
       "type": "Protocol foundation",
       "stage": "Public GitHub repository",
-      "desc": "Public foundation repository for the Hapa protocol and ecosystem-level operating concepts.",
       "source": "https://github.com/calderwong/hapa",
       "demo": "https://github.com/calderwong/hapa",
       "lenses": [
         "agent-platform",
         "safety"
-      ]
+      ],
+      "repoId": 1258875643,
+      "family": "front-door",
+      "classification": "Node",
+      "desc": "A map and workbench for people connecting the Hapa tools on their computer.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "543a9565592047f77be5176e8e7ff4eed12afc44",
+      "proof": "https://github.com/calderwong/hapa/commit/543a9565592047f77be5176e8e7ff4eed12afc44",
+      "chapters": [],
+      "releases": []
     },
     {
       "id": "hapa-awesome",
       "name": "Hapa Awesome",
       "type": "Ecosystem guide",
       "stage": "Public GitHub repository",
-      "desc": "First-entry Hapa ecosystem guide with a node map, protocols, and verified GitHub links.",
       "source": "https://github.com/calderwong/hapa-awesome",
       "demo": "https://github.com/calderwong/hapa-awesome",
       "lenses": [
         "agent-platform",
         "devtools"
-      ]
-    },
-    {
-      "id": "hapa-node-atlas",
-      "name": "hapa-node-atlas",
-      "type": "Front Door",
-      "stage": "Public repository · prototype unless otherwise stated",
-      "desc": "Public visual atlas and GitHub Pages brochure for Hapa nodes and app surfaces.",
-      "source": "https://github.com/calderwong/hapa-node-atlas",
-      "demo": "https://github.com/calderwong/hapa-node-atlas",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "graphify",
-      "name": "Hapa Graphify",
-      "type": "Ecosystem graph explorer",
-      "stage": "Published prototype",
-      "desc": "Local-first Hapa ecosystem graph compiler and explorer.",
-      "source": "https://github.com/calderwong/hapa-graphify",
-      "demo": "https://calderwong.github.io/hapa-graphify/",
-      "lenses": [
-        "agent-platform",
-        "devtools",
-        "evals"
-      ]
-    },
-    {
-      "id": "scroll-site",
-      "name": "Hapa Scroll Site",
-      "type": "Cinematic explainer",
-      "stage": "Public GitHub repository",
-      "desc": "Scroll-driven Hapa ecosystem brochure with connected cinematic video and explorable Cards.",
-      "source": "https://github.com/calderwong/hapa-scroll-site",
-      "demo": "https://github.com/calderwong/hapa-scroll-site",
-      "lenses": [
-        "enterprise-ai",
-        "commerce"
-      ]
-    },
-    {
-      "id": "overwatch",
-      "name": "Overwatch",
-      "type": "Coordination foundation",
-      "stage": "Public GitHub repository",
-      "desc": "Public Hapa coordination foundation repository.",
-      "source": "https://github.com/calderwong/overwatch",
-      "demo": "https://github.com/calderwong/overwatch",
-      "lenses": [
-        "agent-platform",
-        "devtools",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "worldbuilding-wiki",
-      "name": "Hapa Worldbuilding Wiki",
-      "type": "Canon and wiki",
-      "stage": "Public GitHub repository",
-      "desc": "Public Hapa worldbuilding and canon repository.",
-      "source": "https://github.com/calderwong/hapa-worldbuilding-wiki",
-      "demo": "https://github.com/calderwong/hapa-worldbuilding-wiki",
-      "lenses": [
-        "agent-platform",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "hapa-quest-keeper",
-      "name": "hapa-quest-keeper",
-      "type": "Operations",
-      "stage": "Public repository · prototype unless otherwise stated",
-      "desc": "Consolidated board overview and board coverage auditor.",
-      "source": "https://github.com/calderwong/hapa-quest-keeper",
-      "demo": "https://github.com/calderwong/hapa-quest-keeper",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "overwatch-kanban",
-      "name": "Hapa Overwatch Kanban",
-      "type": "Delivery coordination",
-      "stage": "Public GitHub repository",
-      "desc": "Public Hapa project coordination and Kanban surface.",
-      "source": "https://github.com/calderwong/hapa-overwatch-kanban",
-      "demo": "https://github.com/calderwong/hapa-overwatch-kanban",
-      "lenses": [
-        "agent-platform",
-        "devtools",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "hapa-telemetry-node",
-      "name": "hapa-telemetry-node",
-      "type": "Operations",
-      "stage": "Public repository · prototype unless otherwise stated",
-      "desc": "Discovery, health, launcher, and capability status surface.",
-      "source": "https://github.com/calderwong/hapa-telemetry-node",
-      "demo": "https://github.com/calderwong/hapa-telemetry-node",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "hapa-dev-proto",
-      "name": "hapa-dev-proto",
-      "type": "Primary App",
-      "stage": "Public repository · prototype unless otherwise stated",
-      "desc": "Main local-first Hapa AG app lineage.",
-      "source": "https://github.com/calderwong/hapa-dev-proto",
-      "demo": "https://github.com/calderwong/hapa-dev-proto",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "hapa-catalog-node",
-      "name": "hapa-catalog-node",
-      "type": "Primary App",
-      "stage": "Public repository · prototype unless otherwise stated",
-      "desc": "Agent-native retail and distribution node with Card Multiverse, Storefront, Operator Shells, and governed analytics.",
-      "source": "https://github.com/calderwong/hapa-catalog-node",
-      "demo": "https://github.com/calderwong/hapa-catalog-node",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "card-app-prototype",
-      "name": "CardAppPrototype",
-      "type": "AI-enabled product workflow",
-      "stage": "Public GitHub repository",
-      "desc": "Reference application demonstrating an AI-enabled product and coding workflow built in one workday.",
-      "source": "https://github.com/calderwong/CardAppPrototype",
-      "demo": "https://github.com/calderwong/CardAppPrototype",
-      "lenses": [
-        "devtools",
-        "fintech",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "space",
-      "name": "Hapa Space",
-      "type": "Repository visualization",
-      "stage": "Public GitHub repository",
-      "desc": "Public Hapa spatial and repository-visualization surface.",
-      "source": "https://github.com/calderwong/hapa-space",
-      "demo": "https://github.com/calderwong/hapa-space",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "hapa-character-sheet",
-      "name": "hapa-character-sheet",
-      "type": "Primary App",
-      "stage": "Public repository · prototype unless otherwise stated",
-      "desc": "Local-first professional character sheet, resume, skill codex, lineage dossier, and desktop/API app over Hapa Second Brain.",
-      "source": "https://github.com/calderwong/hapa-character-sheet",
-      "demo": "https://github.com/calderwong/hapa-character-sheet",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "chat-app",
-      "name": "Hapa Chat App",
-      "type": "Conversation app",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem application for chat and conversation.",
-      "source": "https://github.com/calderwong/hapa-chat-app",
-      "demo": "https://github.com/calderwong/hapa-chat-app",
-      "lenses": [
-        "agent-platform",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "wiki-viewer",
-      "name": "Hapa Wiki Viewer",
-      "type": "Knowledge navigation",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem application for browsing and navigating wiki material.",
-      "source": "https://github.com/calderwong/hapa-wiki-viewer",
-      "demo": "https://github.com/calderwong/hapa-wiki-viewer",
-      "lenses": [
-        "agent-platform",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "living-comic",
-      "name": "Hapa Living Comic",
-      "type": "Narrative app",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem application for living-comic storytelling.",
-      "source": "https://github.com/calderwong/hapa-living-comic",
-      "demo": "https://github.com/calderwong/hapa-living-comic",
-      "lenses": [
-        "enterprise-ai",
-        "commerce"
-      ]
-    },
-    {
-      "id": "spaceship-desktop",
-      "name": "Hapa Spaceship Desktop",
-      "type": "Spatial desktop app",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem application for a spatial desktop experience.",
-      "source": "https://github.com/calderwong/hapa-spaceship-desktop-hijack",
-      "demo": "https://github.com/calderwong/hapa-spaceship-desktop-hijack",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "hapa-wisdom-studio",
-      "name": "hapa-wisdom-studio",
-      "type": "Primary App",
-      "stage": "Public repository · prototype unless otherwise stated",
-      "desc": "Card-guided writing, source-labeled story evidence, and reversible revision workbench.",
-      "source": "https://github.com/calderwong/hapa-wisdom-studio",
-      "demo": "https://github.com/calderwong/hapa-wisdom-studio",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "hapa-avatar-builder",
-      "name": "hapa-avatar-builder",
-      "type": "Primary App",
-      "stage": "Public repository · prototype unless otherwise stated",
-      "desc": "Avatar Card, Tarot Library/Draw, and media embodiment workbench.",
-      "source": "https://github.com/calderwong/hapa-avatar-builder",
-      "demo": "https://github.com/calderwong/hapa-avatar-builder",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "roomlet",
-      "name": "Hapa Roomlet",
-      "type": "Participant client",
-      "stage": "Local prototype",
-      "desc": "Mac-first participant client for signed Avatar Builder Tarot-room invitations and bounded Webcam Card participation.",
-      "source": "https://github.com/calderwong/hapa-roomlet",
-      "demo": "https://github.com/calderwong/hapa-roomlet",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "subscriber-app",
-      "name": "Hapa Subscriber App",
-      "type": "Subscriber experience",
-      "stage": "Static UI concept",
-      "desc": "Static first-pass concept for a future Hapa subscriber experience, without a backend or subscription service.",
-      "source": "https://github.com/calderwong/hapa-subscriber-app",
-      "demo": "https://github.com/calderwong/hapa-subscriber-app",
-      "lenses": [
-        "enterprise-ai",
-        "commerce"
-      ]
-    },
-    {
-      "id": "hapa-language",
-      "name": "hapa-language",
-      "type": "Primary App",
-      "stage": "Public repository · prototype unless otherwise stated",
-      "desc": "Local-first multilingual learning world built around provenance-bearing Meaning Cards.",
-      "source": "https://github.com/calderwong/hapa-language",
-      "demo": "https://github.com/calderwong/hapa-language",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "second-brain",
-      "name": "Hapa Second Brain",
-      "type": "Knowledge and turn mining",
-      "stage": "Public GitHub repository",
-      "desc": "Public source surface for the Hapa Second Brain project.",
-      "source": "https://github.com/calderwong/hapa-second-brain",
-      "demo": "https://github.com/calderwong/hapa-second-brain",
-      "lenses": [
-        "agent-platform",
-        "evals",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "lore",
-      "name": "Hapa Lore Node",
-      "type": "Memory node",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem node for lore and memory.",
-      "source": "https://github.com/calderwong/hapa-lore-node",
-      "demo": "https://github.com/calderwong/hapa-lore-node",
-      "lenses": [
-        "agent-platform",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "lance",
-      "name": "Hapa Lance Node",
-      "type": "Memory node",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem node for memory capabilities.",
-      "source": "https://github.com/calderwong/hapa-lance-node",
-      "demo": "https://github.com/calderwong/hapa-lance-node",
-      "lenses": [
-        "agent-platform",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "wiki-growth-agent",
-      "name": "Hapa Wiki Growth Agent",
-      "type": "Knowledge cultivation",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem node for wiki and memory growth workflows.",
-      "source": "https://github.com/calderwong/hapa-wiki-growth-agent",
-      "demo": "https://github.com/calderwong/hapa-wiki-growth-agent",
-      "lenses": [
-        "agent-platform",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "hapa-second-brain-node",
-      "name": "Second Brain + Hapa Card Plane",
-      "type": "Hapa prototype evidence",
-      "stage": "Public prototype",
-      "desc": "The public Second Brain documentation separates custody of raw records from append-only Card publication and rebuildable retrieval indexes.",
-      "source": "https://github.com/calderwong/hapa-second-brain-node",
-      "demo": "https://github.com/calderwong/hapa-second-brain-node",
-      "lenses": [
-        "agent-platform",
-        "devtools",
-        "evals"
-      ]
-    },
-    {
-      "id": "mlx-station",
-      "name": "Hapa MLX Station",
-      "type": "Local inference station",
-      "stage": "Public GitHub repository",
-      "desc": "Public Hapa local-compute and inference station.",
-      "source": "https://github.com/calderwong/hapa-mlx-station",
-      "demo": "https://github.com/calderwong/hapa-mlx-station",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "llada",
-      "name": "Hapa Llada Node",
-      "type": "Generation node",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem generation node.",
-      "source": "https://github.com/calderwong/hapa-llada-node",
-      "demo": "https://github.com/calderwong/hapa-llada-node",
-      "lenses": [
-        "agent-platform",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "mtplx",
-      "name": "mtplx",
-      "type": "Media",
-      "stage": "Public repository · prototype unless otherwise stated",
-      "desc": "Apple Silicon native MTP speculative decoding experiments.",
-      "source": "https://github.com/calderwong/mtplx",
-      "demo": "https://github.com/calderwong/mtplx",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "drama",
-      "name": "Hapa Drama",
-      "type": "Generation node",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem generation node.",
-      "source": "https://github.com/calderwong/hapa-drama",
-      "demo": "https://github.com/calderwong/hapa-drama",
-      "lenses": [
-        "agent-platform",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "lito",
-      "name": "Hapa Lito",
-      "type": "Generation node",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem generation node.",
-      "source": "https://github.com/calderwong/hapa-lito",
-      "demo": "https://github.com/calderwong/hapa-lito",
-      "lenses": [
-        "agent-platform",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "avatar-node",
-      "name": "Hapa Avatar Node",
-      "type": "Generation node",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem node for avatar generation and media.",
-      "source": "https://github.com/calderwong/hapa-avatar-node",
-      "demo": "https://github.com/calderwong/hapa-avatar-node",
-      "lenses": [
-        "agent-platform",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "song-registry",
-      "name": "Hapa Song Registry",
-      "type": "Media coordination node",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem node for song and media registry coordination.",
-      "source": "https://github.com/calderwong/hapa-song-registry",
-      "demo": "https://github.com/calderwong/hapa-song-registry",
-      "lenses": [
-        "agent-platform",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "luminastem",
-      "name": "Hapa LuminaStem Station",
-      "type": "Generation node",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem generation station node.",
-      "source": "https://github.com/calderwong/hapa-luminastem-station",
-      "demo": "https://github.com/calderwong/hapa-luminastem-station",
-      "lenses": [
-        "agent-platform",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "trellis",
-      "name": "Hapa Trellis",
-      "type": "Image-to-3D generation",
-      "stage": "Public GitHub repository",
-      "desc": "Image-to-3D queue, provenance, Card, UI, API, CLI, and adapter layer around separately owned Trellis engines.",
-      "source": "https://github.com/calderwong/hapa-trellis",
-      "demo": "https://github.com/calderwong/hapa-trellis",
-      "lenses": [
-        "agent-platform",
-        "devtools",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "agent-registry",
-      "name": "Hapa Agent Registry Node",
-      "type": "Agent coordination",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem node for agent registry and coordination.",
-      "source": "https://github.com/calderwong/hapa-agent-registry-node",
-      "demo": "https://github.com/calderwong/hapa-agent-registry-node",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "keys",
-      "name": "Hapa Keys Node",
-      "type": "Trust node",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem node for trust and key-management concepts.",
-      "source": "https://github.com/calderwong/hapa-keys-node",
-      "demo": "https://github.com/calderwong/hapa-keys-node",
-      "lenses": [
-        "agent-platform",
-        "safety"
-      ]
-    },
-    {
-      "id": "crypto",
-      "name": "Hapa Crypto Node",
-      "type": "Trust node",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem node for cryptographic and trust concepts.",
-      "source": "https://github.com/calderwong/hapa-crypto-node",
-      "demo": "https://github.com/calderwong/hapa-crypto-node",
-      "lenses": [
-        "agent-platform",
-        "safety"
-      ]
-    },
-    {
-      "id": "janus-world",
-      "name": "Hapa Janus World Node",
-      "type": "World node",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem node for world and spatial concepts.",
-      "source": "https://github.com/calderwong/hapa-janus-world-node",
-      "demo": "https://github.com/calderwong/hapa-janus-world-node",
-      "lenses": [
-        "agent-platform",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "cultivation-suite",
-      "name": "Hapa Cultivation Suite",
-      "type": "Protocol suite",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem protocol and cultivation suite.",
-      "source": "https://github.com/calderwong/hapa-cultivation-suite",
-      "demo": "https://github.com/calderwong/hapa-cultivation-suite",
-      "lenses": [
-        "agent-platform",
-        "devtools",
-        "safety"
-      ]
-    },
-    {
-      "id": "spec-scaffold",
-      "name": "Hapa Spec Scaffold",
-      "type": "Protocol scaffold",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem protocol and specification scaffold.",
-      "source": "https://github.com/calderwong/hapa-spec-scaffold",
-      "demo": "https://github.com/calderwong/hapa-spec-scaffold",
-      "lenses": [
-        "agent-platform",
-        "devtools",
-        "safety"
-      ]
-    },
-    {
-      "id": "hapa-overcard",
-      "name": "hapa-overcard",
-      "type": "Agents Trust",
-      "stage": "Public repository · prototype unless otherwise stated",
-      "desc": "Shared Hand, Deck, Placement, Formation, attachment, and bounded-responsibility capability.",
-      "source": "https://github.com/calderwong/hapa-overcard",
-      "demo": "https://github.com/calderwong/hapa-overcard",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "hapa-overwind-node",
-      "name": "hapa-overwind-node",
-      "type": "Agents Trust",
-      "stage": "Public repository · prototype unless otherwise stated",
-      "desc": "Acknowledged append-only Card subscriber history and rebuildable serving projections.",
-      "source": "https://github.com/calderwong/hapa-overwind-node",
-      "demo": "https://github.com/calderwong/hapa-overwind-node",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "hapa-red-team",
-      "name": "hapa-red-team",
-      "type": "Agents Trust",
-      "stage": "Public repository · prototype unless otherwise stated",
-      "desc": "Authorized defensive observation, evidence, Findings, and repair memory workbench.",
-      "source": "https://github.com/calderwong/hapa-red-team",
-      "demo": "https://github.com/calderwong/hapa-red-team",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "open-tasks",
-      "name": "Hapa Open Tasks Node",
-      "type": "Task coordination node",
-      "stage": "Public GitHub repository",
-      "desc": "Hapa ecosystem node for open-task coordination.",
-      "source": "https://github.com/calderwong/hapa-open-tasks-node",
-      "demo": "https://github.com/calderwong/hapa-open-tasks-node",
-      "lenses": [
-        "agent-platform",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "proto-visualizer",
-      "name": "Hapa Proto Visualizer",
-      "type": "Visualization prototype",
-      "stage": "Public GitHub repository",
-      "desc": "Public Hapa visualization prototype.",
-      "source": "https://github.com/calderwong/hapa-proto0.00.00.7-visualizer",
-      "demo": "https://github.com/calderwong/hapa-proto0.00.00.7-visualizer",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
-    },
-    {
-      "id": "scratchpad",
-      "name": "Hapa Scratchpad",
-      "type": "Experiment surface",
-      "stage": "Public GitHub repository",
-      "desc": "Public Hapa scratchpad and experimentation repository.",
-      "source": "https://github.com/calderwong/hapa-scratchpad",
-      "demo": "https://github.com/calderwong/hapa-scratchpad",
-      "lenses": [
-        "devtools"
-      ]
-    },
-    {
-      "id": "hapa-ecosystem-explorer",
-      "name": "Hapa Ecosystem Explorer",
-      "type": "Hapa prototype evidence",
-      "stage": "Public prototype",
-      "desc": "An interactive directory makes published Hapa components and relationships explorable, with local-only Flowcraft JSON import.",
-      "source": "https://github.com/calderwong/hapa-ecosystem-explorer",
-      "demo": "https://calderwong.github.io/hapa-ecosystem-explorer/",
-      "lenses": [
-        "agent-platform",
-        "devtools",
-        "evals"
-      ]
-    },
-    {
-      "id": "living-resume",
-      "name": "Hapa Living Resume",
-      "type": "Agent-readable professional context",
-      "stage": "Published GitHub Pages prototype",
-      "desc": "Living resume, portfolio, Skill Codex, Proof Map, and evidence-aware agent discovery surface.",
-      "source": "https://github.com/calderwong/hapa-living-resume",
-      "demo": "https://calderwong.github.io/hapa-living-resume/",
-      "lenses": [
-        "agent-platform",
-        "devtools",
-        "enterprise-ai"
-      ]
-    },
-    {
-      "id": "hapa-verseus-prototype",
-      "name": "Hapa Versus",
-      "type": "Hapa prototype evidence",
-      "stage": "Public prototype",
-      "desc": "A playable tactical Card prototype pairs a public browser demo with documented desktop release candidates and a replay-verifying competition workflow.",
-      "source": "https://github.com/calderwong/hapa-verseUs-prototype",
-      "demo": "https://calderwong.github.io/hapa-verseUs-prototype/",
-      "lenses": [
-        "agent-platform",
-        "devtools",
-        "evals"
-      ]
-    },
-    {
-      "id": "wutw-public-hapa-proto",
-      "name": "wutw-public-hapa-proto",
-      "type": "Experiments Archives",
-      "stage": "Public repository · prototype unless otherwise stated",
-      "desc": "Hapa experiment fork of the CC0 Worlds Upon The Wind game, with upstream attribution.",
-      "source": "https://github.com/calderwong/wutw-public-hapa-proto",
-      "demo": "https://github.com/calderwong/wutw-public-hapa-proto",
-      "lenses": [
-        "agent-platform",
-        "devtools"
-      ]
+      ],
+      "repoId": 1259696885,
+      "family": "front-door",
+      "classification": "Reference",
+      "desc": "A public directory that groups Hapa projects by purpose and points to their source.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "fb401d90cc6f0b8be29a8485617ae0482149d627",
+      "proof": "https://github.com/calderwong/hapa-awesome/commit/fb401d90cc6f0b8be29a8485617ae0482149d627",
+      "chapters": [],
+      "releases": []
     },
     {
       "id": "hapa-prototype-demos",
-      "name": "Five original prototype front ends",
+      "name": "Prototype Gallery",
       "type": "Hapa prototype evidence",
       "stage": "Public prototype",
-      "desc": "The public gallery runs the original front ends for Dreamer, Harness, Writers’ Room, Language, and Wisdom Studio with live data connections removed.",
       "source": "https://github.com/calderwong/hapa-prototype-demos",
       "demo": "https://calderwong.github.io/hapa-prototype-demos/",
       "lenses": [
         "agent-platform",
         "devtools",
         "evals"
+      ],
+      "repoId": 1486526665,
+      "family": "front-door",
+      "classification": "Reference",
+      "desc": "Open the original front ends of five apps and explore them with example data in a browser.",
+      "repositoryCreated": "2026-12-07",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "ff6f3bf026f83c4d741bed3a7cd98367bfb96659",
+      "proof": "https://github.com/calderwong/hapa-prototype-demos/commit/ff6f3bf026f83c4d741bed3a7cd98367bfb96659",
+      "chapters": [
+        22
+      ],
+      "releases": []
+    },
+    {
+      "id": "hapa-node-atlas",
+      "name": "Hapa Node Atlas",
+      "type": "Front Door",
+      "stage": "Public repository · prototype unless otherwise stated",
+      "source": "https://github.com/calderwong/hapa-node-atlas",
+      "demo": "https://github.com/calderwong/hapa-node-atlas",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1259981916,
+      "family": "front-door",
+      "classification": "Node",
+      "desc": "A visual introduction to Hapa apps for visitors deciding what to explore first.",
+      "repositoryCreated": "2026-06-05",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "a4613bba3338b214ec3060561ca621ec16fd9e90",
+      "proof": "https://github.com/calderwong/hapa-node-atlas/commit/a4613bba3338b214ec3060561ca621ec16fd9e90",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "graphify",
+      "name": "Hapa Graphify",
+      "type": "Ecosystem graph explorer",
+      "stage": "Published prototype",
+      "source": "https://github.com/calderwong/hapa-graphify",
+      "demo": "https://calderwong.github.io/hapa-graphify/",
+      "lenses": [
+        "agent-platform",
+        "devtools",
+        "evals"
+      ],
+      "repoId": 1261633200,
+      "family": "front-door",
+      "classification": "Node",
+      "desc": "An interactive map for tracing links among documents, tasks and memories.",
+      "repositoryCreated": "2026-06-07",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "3e49653aadf59e569b6c9f76d3eb7e9816539ff8",
+      "proof": "https://github.com/calderwong/hapa-graphify/commit/3e49653aadf59e569b6c9f76d3eb7e9816539ff8",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "scroll-site",
+      "name": "Hapa Scroll Site",
+      "type": "Cinematic explainer",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-scroll-site",
+      "demo": "https://github.com/calderwong/hapa-scroll-site",
+      "lenses": [
+        "enterprise-ai",
+        "commerce"
+      ],
+      "repoId": 1299804295,
+      "family": "front-door",
+      "classification": "Node",
+      "desc": "A tour of Hapa that uses scrolling to guide you through connected video scenes.",
+      "repositoryCreated": "2026-07-13",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "b7d68e9b8bede380ab7673eaf3807baf19037afe",
+      "proof": "https://github.com/calderwong/hapa-scroll-site/commit/b7d68e9b8bede380ab7673eaf3807baf19037afe",
+      "chapters": [
+        15
+      ],
+      "releases": []
+    },
+    {
+      "id": "overwatch",
+      "name": "Overwatch · operations",
+      "type": "Coordination foundation",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/overwatch",
+      "demo": "https://github.com/calderwong/overwatch",
+      "lenses": [
+        "agent-platform",
+        "devtools",
+        "enterprise-ai"
+      ],
+      "repoId": 1258875603,
+      "family": "operations",
+      "classification": "Reference",
+      "desc": "An operations guide, task inbox and index of instructions for coordinating Hapa projects.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "1c6827dd5c6a8a88e27605615c10137163ef1f96",
+      "proof": "https://github.com/calderwong/overwatch/commit/1c6827dd5c6a8a88e27605615c10137163ef1f96",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "worldbuilding-wiki",
+      "name": "Hapa Worldbuilding Wiki",
+      "type": "Canon and wiki",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-worldbuilding-wiki",
+      "demo": "https://github.com/calderwong/hapa-worldbuilding-wiki",
+      "lenses": [
+        "agent-platform",
+        "enterprise-ai"
+      ],
+      "repoId": 1258891345,
+      "family": "canon",
+      "classification": "Shared resource",
+      "desc": "Interlinked Markdown pages that define characters, places, rules and their sources.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "85a8e6f1e17a40bc3fbdafb2504a485e870bafe9",
+      "proof": "https://github.com/calderwong/hapa-worldbuilding-wiki/commit/85a8e6f1e17a40bc3fbdafb2504a485e870bafe9",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "hapa-quest-keeper",
+      "name": "Hapa Quest Keeper",
+      "type": "Operations",
+      "stage": "Public repository · prototype unless otherwise stated",
+      "source": "https://github.com/calderwong/hapa-quest-keeper",
+      "demo": "https://github.com/calderwong/hapa-quest-keeper",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1258876053,
+      "family": "operations",
+      "classification": "Node",
+      "desc": "A dashboard for people and AI agents working across projects. Find the boards that need attention.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "359d8cd7c5e8483f43215db97c4fbe32ec4b6293",
+      "proof": "https://github.com/calderwong/hapa-quest-keeper/commit/359d8cd7c5e8483f43215db97c4fbe32ec4b6293",
+      "chapters": [
+        9
+      ],
+      "releases": []
+    },
+    {
+      "id": "overwatch-kanban",
+      "name": "Hapa Overwatch Kanban",
+      "type": "Delivery coordination",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-overwatch-kanban",
+      "demo": "https://github.com/calderwong/hapa-overwatch-kanban",
+      "lenses": [
+        "agent-platform",
+        "devtools",
+        "enterprise-ai"
+      ],
+      "repoId": 1258876018,
+      "family": "operations",
+      "classification": "Node",
+      "desc": "The board behind one project. It keeps the sequence of changes to each task so a team can retrace a decision.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "f661eaedb79e04e8e07764f70d2472bcdb9e56a3",
+      "proof": "https://github.com/calderwong/hapa-overwatch-kanban/commit/f661eaedb79e04e8e07764f70d2472bcdb9e56a3",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "hapa-harness",
+      "name": "Hapa Harness",
+      "type": "Avatar execution",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "stage": "Public source",
+      "source": "https://github.com/calderwong/hapa-harness",
+      "demo": "https://github.com/calderwong/hapa-harness",
+      "repoId": 1468501350,
+      "family": "operations",
+      "classification": "Node",
+      "desc": "Harness runs an AI character’s turn. It brings the chosen model, character and permitted memories together.",
+      "repositoryCreated": "2026-11-23",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "f73e4d63c3ac34f61868980d97f0843501996906",
+      "proof": "https://github.com/calderwong/hapa-harness/commit/f73e4d63c3ac34f61868980d97f0843501996906",
+      "chapters": [
+        22
+      ],
+      "releases": []
+    },
+    {
+      "id": "hapa-telemetry-node",
+      "name": "Hapa Telemetry",
+      "type": "Operations",
+      "stage": "Public repository · prototype unless otherwise stated",
+      "source": "https://github.com/calderwong/hapa-telemetry-node",
+      "demo": "https://github.com/calderwong/hapa-telemetry-node",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1258892911,
+      "family": "operations",
+      "classification": "Node",
+      "desc": "A local service that collects status reports from Hapa tools so operators can spot trouble.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "8762aa7dd6f913795a5a291977c020c4314d8153",
+      "proof": "https://github.com/calderwong/hapa-telemetry-node/commit/8762aa7dd6f913795a5a291977c020c4314d8153",
+      "chapters": [
+        3
+      ],
+      "releases": []
+    },
+    {
+      "id": "hapa-dev-proto",
+      "name": "Hapa Dev Proto",
+      "type": "Primary App",
+      "stage": "Public repository · prototype unless otherwise stated",
+      "source": "https://github.com/calderwong/hapa-dev-proto",
+      "demo": "https://github.com/calderwong/hapa-dev-proto",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1123181480,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "A workspace for chatting with AI models and collecting useful answers as reusable Hapa Cards.",
+      "repositoryCreated": "2025-12-26",
+      "branch": "master",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "87b788970c8f38363980e67368a70b8932aa3d80",
+      "proof": "https://github.com/calderwong/hapa-dev-proto/commit/87b788970c8f38363980e67368a70b8932aa3d80",
+      "chapters": [
+        2
+      ],
+      "releases": [
+        {
+          "url": "https://github.com/calderwong/hapa-dev-proto/releases/tag/%3C%3E",
+          "at": "2026-03-08",
+          "tag": "<>",
+          "prerelease": false,
+          "commit": "3efba17fe8760115e21826881f196c14082f9b2f"
+        }
       ]
+    },
+    {
+      "id": "hapa-catalog-node",
+      "name": "Hapa Catalog",
+      "type": "Primary App",
+      "stage": "Public repository · prototype unless otherwise stated",
+      "source": "https://github.com/calderwong/hapa-catalog-node",
+      "demo": "https://github.com/calderwong/hapa-catalog-node",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1260924564,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "A catalog editor for people deciding which Hapa Cards belong in a collection or shop.",
+      "repositoryCreated": "2026-06-06",
+      "branch": "main",
+      "sourceDate": "2026-12-13",
+      "sourceCommit": "55b4d52253295e9d5c33c32f62c03d6f17adea7b",
+      "proof": "https://github.com/calderwong/hapa-catalog-node/commit/55b4d52253295e9d5c33c32f62c03d6f17adea7b",
+      "chapters": [
+        5
+      ],
+      "releases": []
+    },
+    {
+      "id": "card-app-prototype",
+      "name": "CardAppPrototype",
+      "type": "AI-enabled product workflow",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/CardAppPrototype",
+      "demo": "https://github.com/calderwong/CardAppPrototype",
+      "lenses": [
+        "devtools",
+        "fintech",
+        "enterprise-ai"
+      ],
+      "repoId": 964335778,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "A web prototype for exploring how a banking app could organize credit, debit and virtual cards.",
+      "repositoryCreated": "2025-04-11",
+      "branch": "master",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "e21094e30c9801fdfc308b9c11bd980208d49fee",
+      "proof": "https://github.com/calderwong/CardAppPrototype/commit/e21094e30c9801fdfc308b9c11bd980208d49fee",
+      "chapters": [
+        1
+      ],
+      "releases": []
+    },
+    {
+      "id": "space",
+      "name": "Hapa Space",
+      "type": "Repository visualization",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-space",
+      "demo": "https://github.com/calderwong/hapa-space",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1253747514,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "A game prototype that turns software projects into ships and their development activity into a fleet.",
+      "repositoryCreated": "2026-05-29",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "83411eedf4aa21e498849d007602fd3d941db073",
+      "proof": "https://github.com/calderwong/hapa-space/commit/83411eedf4aa21e498849d007602fd3d941db073",
+      "chapters": [
+        14
+      ],
+      "releases": []
+    },
+    {
+      "id": "hapa-character-sheet",
+      "name": "Hapa Character Sheet",
+      "type": "Primary App",
+      "stage": "Public repository · prototype unless otherwise stated",
+      "source": "https://github.com/calderwong/hapa-character-sheet",
+      "demo": "https://github.com/calderwong/hapa-character-sheet",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1259943811,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "A professional profile that connects your skills to the work that demonstrates them.",
+      "repositoryCreated": "2026-06-05",
+      "branch": "main",
+      "sourceDate": "2026-06-05",
+      "sourceCommit": "b583c1fff18b51b95b6cc2620747d7799202e264",
+      "proof": "https://github.com/calderwong/hapa-character-sheet/commit/b583c1fff18b51b95b6cc2620747d7799202e264",
+      "chapters": [
+        16
+      ],
+      "releases": []
+    },
+    {
+      "id": "chat-app",
+      "name": "Hapa Chat App",
+      "type": "Conversation app",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-chat-app",
+      "demo": "https://github.com/calderwong/hapa-chat-app",
+      "lenses": [
+        "agent-platform",
+        "enterprise-ai"
+      ],
+      "repoId": 1258891665,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "A local chat room where people and AI assistants can take part in the same discussion.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "569bd66b1e3e90228111c08a03e1d3eaa088166c",
+      "proof": "https://github.com/calderwong/hapa-chat-app/commit/569bd66b1e3e90228111c08a03e1d3eaa088166c",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "wiki-viewer",
+      "name": "Hapa Wiki Viewer",
+      "type": "Knowledge navigation",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-wiki-viewer",
+      "demo": "https://github.com/calderwong/hapa-wiki-viewer",
+      "lenses": [
+        "agent-platform",
+        "enterprise-ai"
+      ],
+      "repoId": 1258893055,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "Read linked wiki pages and flag a source for review before you change the story.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "16af7d4672da7980bf04adf5949ba47891d26078",
+      "proof": "https://github.com/calderwong/hapa-wiki-viewer/commit/16af7d4672da7980bf04adf5949ba47891d26078",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "living-comic",
+      "name": "Hapa Living Comic",
+      "type": "Narrative app",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-living-comic",
+      "demo": "https://github.com/calderwong/hapa-living-comic",
+      "lenses": [
+        "enterprise-ai",
+        "commerce"
+      ],
+      "repoId": 1258892255,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "A desktop comic prototype for combining illustrated panels with supporting media.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "e76997207da0b43779fc29e88440ce9491bf13d4",
+      "proof": "https://github.com/calderwong/hapa-living-comic/commit/e76997207da0b43779fc29e88440ce9491bf13d4",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "spaceship-desktop",
+      "name": "Hapa Spaceship Desktop",
+      "type": "Spatial desktop app",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-spaceship-desktop-hijack",
+      "demo": "https://github.com/calderwong/hapa-spaceship-desktop-hijack",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1258892784,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "A desktop experiment that makes your computer’s workspace look like the interior of a spaceship.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "a8d12a1b2407c1f683dc41e789548adcab753b0a",
+      "proof": "https://github.com/calderwong/hapa-spaceship-desktop-hijack/commit/a8d12a1b2407c1f683dc41e789548adcab753b0a",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "hapa-dreamer",
+      "name": "Hapa Dreamer",
+      "type": "Memory review",
+      "lenses": [
+        "agent-platform",
+        "evals"
+      ],
+      "stage": "Public source",
+      "source": "https://github.com/calderwong/hapa-dreamer",
+      "demo": "https://github.com/calderwong/hapa-dreamer",
+      "repoId": 1477656036,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "A review tool that looks across past conversations and activity for lessons worth remembering.",
+      "repositoryCreated": "2026-11-30",
+      "branch": "main",
+      "sourceDate": "2026-12-07",
+      "sourceCommit": "5c64efbfc94e3265bad805baa261f0f9a8b6e6da",
+      "proof": "https://github.com/calderwong/hapa-dreamer/commit/5c64efbfc94e3265bad805baa261f0f9a8b6e6da",
+      "chapters": [
+        22
+      ],
+      "releases": []
+    },
+    {
+      "id": "hapa-writers-room",
+      "name": "Hapa Writers’ Room",
+      "type": "Writing studio",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "stage": "Public source",
+      "source": "https://github.com/calderwong/hapa-writers-room",
+      "demo": "https://github.com/calderwong/hapa-writers-room",
+      "repoId": 1486522117,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "A writing workspace for developing scenes, dialogue and lyrics with AI collaborators.",
+      "repositoryCreated": "2026-12-07",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "cc9f755bea2f2f1287cb1a500408c9d2c46d83f7",
+      "proof": "https://github.com/calderwong/hapa-writers-room/commit/cc9f755bea2f2f1287cb1a500408c9d2c46d83f7",
+      "chapters": [
+        22
+      ],
+      "releases": []
+    },
+    {
+      "id": "hapa-wisdom-studio",
+      "name": "Hapa Wisdom Studio",
+      "type": "Primary App",
+      "stage": "Public repository · prototype unless otherwise stated",
+      "source": "https://github.com/calderwong/hapa-wisdom-studio",
+      "demo": "https://github.com/calderwong/hapa-wisdom-studio",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1305251074,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "A revision desk where writers can try a storytelling principle on a specific line of prose.",
+      "repositoryCreated": "2026-07-18",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "4080727564056afd4a7cb06fd37f43420e2f8b37",
+      "proof": "https://github.com/calderwong/hapa-wisdom-studio/commit/4080727564056afd4a7cb06fd37f43420e2f8b37",
+      "chapters": [
+        11,
+        22
+      ],
+      "releases": []
+    },
+    {
+      "id": "hapa-avatar-builder",
+      "name": "Hapa Avatar Builder",
+      "type": "Primary App",
+      "stage": "Public repository · prototype unless otherwise stated",
+      "source": "https://github.com/calderwong/hapa-avatar-builder",
+      "demo": "https://github.com/calderwong/hapa-avatar-builder",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1305251097,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "A studio for designing a recurring AI character, from its portrait and personality to its music and skills.",
+      "repositoryCreated": "2026-07-18",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "987a552c4aba7b2c82c0a984fad6ac2f9b8728de",
+      "proof": "https://github.com/calderwong/hapa-avatar-builder/commit/987a552c4aba7b2c82c0a984fad6ac2f9b8728de",
+      "chapters": [
+        6
+      ],
+      "releases": []
+    },
+    {
+      "id": "roomlet",
+      "name": "Hapa Roomlet",
+      "type": "Participant client",
+      "stage": "Local prototype",
+      "source": "https://github.com/calderwong/hapa-roomlet",
+      "demo": "https://github.com/calderwong/hapa-roomlet",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1305251195,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "A companion for joining an invited Tarot table from another device or window.",
+      "repositoryCreated": "2026-07-18",
+      "branch": "main",
+      "sourceDate": "2026-11-30",
+      "sourceCommit": "a1d518f285e31656e5db5545554c3d20ce58faa9",
+      "proof": "https://github.com/calderwong/hapa-roomlet/commit/a1d518f285e31656e5db5545554c3d20ce58faa9",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "subscriber-app",
+      "name": "Hapa Subscriber App",
+      "type": "Subscriber experience",
+      "stage": "Static UI concept",
+      "source": "https://github.com/calderwong/hapa-subscriber-app",
+      "demo": "https://github.com/calderwong/hapa-subscriber-app",
+      "lenses": [
+        "enterprise-ai",
+        "commerce"
+      ],
+      "repoId": 1305251223,
+      "family": "primary-app",
+      "classification": "Related edition",
+      "desc": "An early sketch of what a subscriber would see. It has no account service behind it.",
+      "repositoryCreated": "2026-07-18",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "4cc44b47a99dc99587ad1e1ceb0ea60ba27be5d2",
+      "proof": "https://github.com/calderwong/hapa-subscriber-app/commit/4cc44b47a99dc99587ad1e1ceb0ea60ba27be5d2",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "hapa-language",
+      "name": "Hapa Language",
+      "type": "Primary App",
+      "stage": "Public repository · prototype unless otherwise stated",
+      "source": "https://github.com/calderwong/hapa-language",
+      "demo": "https://github.com/calderwong/hapa-language",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1305223888,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "A language-learning world where you practice expressions in scenes and save what they mean on Cards.",
+      "repositoryCreated": "2026-07-18",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "e720c6f6c869fe303d9dfb9dc72ef4c8853b4bf4",
+      "proof": "https://github.com/calderwong/hapa-language/commit/e720c6f6c869fe303d9dfb9dc72ef4c8853b4bf4",
+      "chapters": [
+        12,
+        22
+      ],
+      "releases": []
+    },
+    {
+      "id": "second-brain",
+      "name": "Second Brain · earlier interface",
+      "type": "Knowledge and turn mining",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-second-brain",
+      "demo": "https://github.com/calderwong/hapa-second-brain",
+      "lenses": [
+        "agent-platform",
+        "evals",
+        "enterprise-ai"
+      ],
+      "repoId": 1258875967,
+      "family": "memory",
+      "classification": "Related edition",
+      "desc": "An earlier local interface for the same memory system. The current Second Brain node holds the active implementation.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "fa881febeb16bd13bb65c49f66aa7f592ff9ac91",
+      "proof": "https://github.com/calderwong/hapa-second-brain/commit/fa881febeb16bd13bb65c49f66aa7f592ff9ac91",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "lore",
+      "name": "Hapa Lore Node",
+      "type": "Memory node",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-lore-node",
+      "demo": "https://github.com/calderwong/hapa-lore-node",
+      "lenses": [
+        "agent-platform",
+        "enterprise-ai"
+      ],
+      "repoId": 1258892400,
+      "family": "memory",
+      "classification": "Node",
+      "desc": "A story search service for writers and apps looking for passages about a person, place or event.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "f9657dcccf88cc0be7a733050c3160ce52d2734a",
+      "proof": "https://github.com/calderwong/hapa-lore-node/commit/f9657dcccf88cc0be7a733050c3160ce52d2734a",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "lance",
+      "name": "Hapa Lance Node",
+      "type": "Memory node",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-lance-node",
+      "demo": "https://github.com/calderwong/hapa-lance-node",
+      "lenses": [
+        "agent-platform",
+        "enterprise-ai"
+      ],
+      "repoId": 1258892087,
+      "family": "memory",
+      "classification": "Node",
+      "desc": "A search tool that helps apps find related passages, Cards and media even when the wording differs.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "929be6db5b23b5dd72fb444ba4ee807ce83a9121",
+      "proof": "https://github.com/calderwong/hapa-lance-node/commit/929be6db5b23b5dd72fb444ba4ee807ce83a9121",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "wiki-growth-agent",
+      "name": "Hapa Wiki Growth Agent",
+      "type": "Knowledge cultivation",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-wiki-growth-agent",
+      "demo": "https://github.com/calderwong/hapa-wiki-growth-agent",
+      "lenses": [
+        "agent-platform",
+        "enterprise-ai"
+      ],
+      "repoId": 1258892991,
+      "family": "memory",
+      "classification": "Node",
+      "desc": "A writing assistant that turns gaps in the worldbuilding wiki into draft articles with sources.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "442442fb2a22ce1b6759c2d2c3d22db0ffd48aa1",
+      "proof": "https://github.com/calderwong/hapa-wiki-growth-agent/commit/442442fb2a22ce1b6759c2d2c3d22db0ffd48aa1",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "hapa-second-brain-node",
+      "name": "Hapa Second Brain",
+      "type": "Hapa prototype evidence",
+      "stage": "Public prototype",
+      "source": "https://github.com/calderwong/hapa-second-brain-node",
+      "demo": "https://github.com/calderwong/hapa-second-brain-node",
+      "lenses": [
+        "agent-platform",
+        "devtools",
+        "evals"
+      ],
+      "repoId": 1305251138,
+      "family": "memory",
+      "classification": "Node",
+      "desc": "A private memory library for people and AI characters. Return to an experience and see where it came from.",
+      "repositoryCreated": "2026-07-18",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "ecff28af2bc69a89b70c142d4ca3b040be2b5916",
+      "proof": "https://github.com/calderwong/hapa-second-brain-node/commit/ecff28af2bc69a89b70c142d4ca3b040be2b5916",
+      "chapters": [
+        4,
+        20
+      ],
+      "releases": []
+    },
+    {
+      "id": "mlx-station",
+      "name": "Hapa MLX Station",
+      "type": "Local inference station",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-mlx-station",
+      "demo": "https://github.com/calderwong/hapa-mlx-station",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1258875770,
+      "family": "media",
+      "classification": "Node",
+      "desc": "Prepare media jobs on a Mac. In the H3 editor you can use a saved video to guide motion in your next shot.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "a3c4b004ba897ac7592882b16a4ee1ac99b2529e",
+      "proof": "https://github.com/calderwong/hapa-mlx-station/commit/a3c4b004ba897ac7592882b16a4ee1ac99b2529e",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "llada",
+      "name": "Hapa Llada Node",
+      "type": "Generation node",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-llada-node",
+      "demo": "https://github.com/calderwong/hapa-llada-node",
+      "lenses": [
+        "agent-platform",
+        "enterprise-ai"
+      ],
+      "repoId": 1258892330,
+      "family": "media",
+      "classification": "Experiment",
+      "desc": "An experiment with generating text locally on a Mac using LLaDA and MLX.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "8d062debcb04fc3b7443665803d8bbf8dd1c0efb",
+      "proof": "https://github.com/calderwong/hapa-llada-node/commit/8d062debcb04fc3b7443665803d8bbf8dd1c0efb",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "mtplx",
+      "name": "MTPLX",
+      "type": "Media",
+      "stage": "Public repository · prototype unless otherwise stated",
+      "source": "https://github.com/calderwong/mtplx",
+      "demo": "https://github.com/calderwong/mtplx",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1258893407,
+      "family": "media",
+      "classification": "Experiment",
+      "desc": "Experiments on Apple Silicon with predicting several next tokens at a time to speed up text generation.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "66900659dd5569e02db31b65984ea4d579cf45f5",
+      "proof": "https://github.com/calderwong/mtplx/commit/66900659dd5569e02db31b65984ea4d579cf45f5",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "drama",
+      "name": "Hapa Drama",
+      "type": "Generation node",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-drama",
+      "demo": "https://github.com/calderwong/hapa-drama",
+      "lenses": [
+        "agent-platform",
+        "enterprise-ai"
+      ],
+      "repoId": 1258891832,
+      "family": "media",
+      "classification": "Node",
+      "desc": "A narration studio for turning a written scene into an expressive spoken take on a Mac.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "8b6e75b95b2f471a05aa6bf8f74fdd91488301d3",
+      "proof": "https://github.com/calderwong/hapa-drama/commit/8b6e75b95b2f471a05aa6bf8f74fdd91488301d3",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "lito",
+      "name": "Hapa Lito",
+      "type": "Generation node",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-lito",
+      "demo": "https://github.com/calderwong/hapa-lito",
+      "lenses": [
+        "agent-platform",
+        "enterprise-ai"
+      ],
+      "repoId": 1258892177,
+      "family": "media",
+      "classification": "Experiment",
+      "desc": "An experiment in connecting a 3D asset to the picture used to produce it.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "c49e77fdaee29b9a4167bd7d61bbce073173bcdd",
+      "proof": "https://github.com/calderwong/hapa-lito/commit/c49e77fdaee29b9a4167bd7d61bbce073173bcdd",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "avatar-node",
+      "name": "Hapa Avatar Node",
+      "type": "Generation node",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-avatar-node",
+      "demo": "https://github.com/calderwong/hapa-avatar-node",
+      "lenses": [
+        "agent-platform",
+        "enterprise-ai"
+      ],
+      "repoId": 1258891602,
+      "family": "media",
+      "classification": "Node",
+      "desc": "An image workshop that develops a starting portrait into related looks and poses for an Avatar or companion.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "53501dc9ea658bb3dd371d2a6d2ab483be5a7f3d",
+      "proof": "https://github.com/calderwong/hapa-avatar-node/commit/53501dc9ea658bb3dd371d2a6d2ab483be5a7f3d",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "song-registry",
+      "name": "Hapa Song Registry",
+      "type": "Media coordination node",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-song-registry",
+      "demo": "https://github.com/calderwong/hapa-song-registry",
+      "lenses": [
+        "agent-platform",
+        "enterprise-ai"
+      ],
+      "repoId": 1258892699,
+      "family": "media",
+      "classification": "Node",
+      "desc": "A local catalog that matches each recording to its own lyrics and timing notes.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "1d4c20ec7591848aab5da0d02091540938aa0a7e",
+      "proof": "https://github.com/calderwong/hapa-song-registry/commit/1d4c20ec7591848aab5da0d02091540938aa0a7e",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "luminastem",
+      "name": "Hapa LuminaStem Station",
+      "type": "Generation node",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-luminastem-station",
+      "demo": "https://github.com/calderwong/hapa-luminastem-station",
+      "lenses": [
+        "agent-platform",
+        "enterprise-ai"
+      ],
+      "repoId": 1258892472,
+      "family": "media",
+      "classification": "Node",
+      "desc": "A 3D listening room for exploring the separate recordings inside a song, called stems.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "950dfd8957116f4a0098c08b10656bc91b6f41d7",
+      "proof": "https://github.com/calderwong/hapa-luminastem-station/commit/950dfd8957116f4a0098c08b10656bc91b6f41d7",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "trellis",
+      "name": "Hapa Trellis",
+      "type": "Image-to-3D generation",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-trellis",
+      "demo": "https://github.com/calderwong/hapa-trellis",
+      "lenses": [
+        "agent-platform",
+        "devtools",
+        "enterprise-ai"
+      ],
+      "repoId": 1305251244,
+      "family": "media",
+      "classification": "Node",
+      "desc": "A workspace for requesting a 3D model from a picture and keeping both linked on an Asset Card.",
+      "repositoryCreated": "2026-07-18",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "858a2bc94a4da83cd94abf8a10b8e7efac9e819e",
+      "proof": "https://github.com/calderwong/hapa-trellis/commit/858a2bc94a4da83cd94abf8a10b8e7efac9e819e",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "agent-registry",
+      "name": "Hapa Agent Registry Node",
+      "type": "Agent coordination",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-agent-registry-node",
+      "demo": "https://github.com/calderwong/hapa-agent-registry-node",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1258891439,
+      "family": "agents-trust",
+      "classification": "Node",
+      "desc": "A directory that helps apps address work to the right AI assistant.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "069948165d31e1fc0027fbfb0865e908da694a5b",
+      "proof": "https://github.com/calderwong/hapa-agent-registry-node/commit/069948165d31e1fc0027fbfb0865e908da694a5b",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "keys",
+      "name": "Hapa Keys Node",
+      "type": "Trust node",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-keys-node",
+      "demo": "https://github.com/calderwong/hapa-keys-node",
+      "lenses": [
+        "agent-platform",
+        "safety"
+      ],
+      "repoId": 1258891999,
+      "family": "agents-trust",
+      "classification": "Node",
+      "desc": "A local key store for apps that need permission to use a service.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "25517e2b8f312ebba3524507ec9db181f3ae1e33",
+      "proof": "https://github.com/calderwong/hapa-keys-node/commit/25517e2b8f312ebba3524507ec9db181f3ae1e33",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "crypto",
+      "name": "Hapa Crypto Node",
+      "type": "Trust node",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-crypto-node",
+      "demo": "https://github.com/calderwong/hapa-crypto-node",
+      "lenses": [
+        "agent-platform",
+        "safety"
+      ],
+      "repoId": 1258891728,
+      "family": "agents-trust",
+      "classification": "Node",
+      "desc": "A signing and encryption service for apps exchanging messages or files.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "5d49f7d0de4f5d2cd12ff4b4569c967189b0cd46",
+      "proof": "https://github.com/calderwong/hapa-crypto-node/commit/5d49f7d0de4f5d2cd12ff4b4569c967189b0cd46",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "janus-world",
+      "name": "Hapa Janus World Node",
+      "type": "World node",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-janus-world-node",
+      "demo": "https://github.com/calderwong/hapa-janus-world-node",
+      "lenses": [
+        "agent-platform",
+        "enterprise-ai"
+      ],
+      "repoId": 1258891924,
+      "family": "agents-trust",
+      "classification": "Node",
+      "desc": "A record of changes to a game world that lets a developer reconstruct an earlier moment.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "fef654b7e2ab31da07cf00b2a80d1dd9af277c0e",
+      "proof": "https://github.com/calderwong/hapa-janus-world-node/commit/fef654b7e2ab31da07cf00b2a80d1dd9af277c0e",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "cultivation-suite",
+      "name": "Hapa Cultivation Suite",
+      "type": "Protocol suite",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-cultivation-suite",
+      "demo": "https://github.com/calderwong/hapa-cultivation-suite",
+      "lenses": [
+        "agent-platform",
+        "devtools",
+        "safety"
+      ],
+      "repoId": 1258893479,
+      "family": "agents-trust",
+      "classification": "Node",
+      "desc": "A developer workspace for experiments with small apps and the rules that govern growth over time.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "4a26799e98b6ca404dead408bc679497547fb4fc",
+      "proof": "https://github.com/calderwong/hapa-cultivation-suite/commit/4a26799e98b6ca404dead408bc679497547fb4fc",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "spec-scaffold",
+      "name": "Hapa Spec Scaffold",
+      "type": "Protocol scaffold",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-spec-scaffold",
+      "demo": "https://github.com/calderwong/hapa-spec-scaffold",
+      "lenses": [
+        "agent-platform",
+        "devtools",
+        "safety"
+      ],
+      "repoId": 1258892848,
+      "family": "agents-trust",
+      "classification": "Reference",
+      "desc": "A starter layout for keeping a technical specification, its protocol and its tests together.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "956911361896d1b1eff5b436bc95093f0ceee260",
+      "proof": "https://github.com/calderwong/hapa-spec-scaffold/commit/956911361896d1b1eff5b436bc95093f0ceee260",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "hapa-overcard",
+      "name": "Hapa Overcard",
+      "type": "Agents Trust",
+      "stage": "Public repository · prototype unless otherwise stated",
+      "source": "https://github.com/calderwong/hapa-overcard",
+      "demo": "https://github.com/calderwong/hapa-overcard",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1305251116,
+      "family": "agents-trust",
+      "classification": "Reference",
+      "desc": "Shared rules for representing a hand, a deck and the placement of Cards across different games.",
+      "repositoryCreated": "2026-07-18",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "a88f9375a53609cbf3e40f2b66ee4a1305c182c6",
+      "proof": "https://github.com/calderwong/hapa-overcard/commit/a88f9375a53609cbf3e40f2b66ee4a1305c182c6",
+      "chapters": [
+        7
+      ],
+      "releases": []
+    },
+    {
+      "id": "hapa-overwind-node",
+      "name": "Hapa Overwind",
+      "type": "Agents Trust",
+      "stage": "Public repository · prototype unless otherwise stated",
+      "source": "https://github.com/calderwong/hapa-overwind-node",
+      "demo": "https://github.com/calderwong/hapa-overwind-node",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1305251161,
+      "family": "agents-trust",
+      "classification": "Node",
+      "desc": "A delivery service that tracks revisions of shared Hapa Cards and which apps received them.",
+      "repositoryCreated": "2026-07-18",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "43e48334aa0323953bb39cc67164cd71625f2b33",
+      "proof": "https://github.com/calderwong/hapa-overwind-node/commit/43e48334aa0323953bb39cc67164cd71625f2b33",
+      "chapters": [
+        8
+      ],
+      "releases": []
+    },
+    {
+      "id": "hapa-red-team",
+      "name": "Hapa Red Team",
+      "type": "Agents Trust",
+      "stage": "Public repository · prototype unless otherwise stated",
+      "source": "https://github.com/calderwong/hapa-red-team",
+      "demo": "https://github.com/calderwong/hapa-red-team",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1305251178,
+      "family": "agents-trust",
+      "classification": "Node",
+      "desc": "A defensive review tool for teams checking their own approved Hapa services.",
+      "repositoryCreated": "2026-07-18",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "68c9db0596c9a522a48ad2938c159fe5d2dd023b",
+      "proof": "https://github.com/calderwong/hapa-red-team/commit/68c9db0596c9a522a48ad2938c159fe5d2dd023b",
+      "chapters": [
+        10
+      ],
+      "releases": []
+    },
+    {
+      "id": "open-tasks",
+      "name": "Hapa Open Tasks Node",
+      "type": "Task coordination node",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-open-tasks-node",
+      "demo": "https://github.com/calderwong/hapa-open-tasks-node",
+      "lenses": [
+        "agent-platform",
+        "enterprise-ai"
+      ],
+      "repoId": 1258892540,
+      "family": "tasks-archives",
+      "classification": "Node",
+      "desc": "A shared list for people looking for unfinished jobs and the person coordinating each one.",
+      "repositoryCreated": "2026-06-04",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "f5fd8fed16de97372b4505356a33b25d568ee20e",
+      "proof": "https://github.com/calderwong/hapa-open-tasks-node/commit/f5fd8fed16de97372b4505356a33b25d568ee20e",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "proto-visualizer",
+      "name": "Hapa Proto Visualizer",
+      "type": "Visualization prototype",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-proto0.00.00.7-visualizer",
+      "demo": "https://github.com/calderwong/hapa-proto0.00.00.7-visualizer",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 971209274,
+      "family": "experiments-archives",
+      "classification": "Reference",
+      "desc": "An early visualization prototype kept so later versions can be compared with the original experiment.",
+      "repositoryCreated": "2025-04-23",
+      "branch": "master",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "b18c131f5d65f1150af71622b89ffaf1ffc5a19d",
+      "proof": "https://github.com/calderwong/hapa-proto0.00.00.7-visualizer/commit/b18c131f5d65f1150af71622b89ffaf1ffc5a19d",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "scratchpad",
+      "name": "Hapa Scratchpad",
+      "type": "Experiment surface",
+      "stage": "Public GitHub repository",
+      "source": "https://github.com/calderwong/hapa-scratchpad",
+      "demo": "https://github.com/calderwong/hapa-scratchpad",
+      "lenses": [
+        "devtools"
+      ],
+      "repoId": 959430859,
+      "family": "experiments-archives",
+      "classification": "Reference",
+      "desc": "A collection of small experiments kept separately from the apps they might inform.",
+      "repositoryCreated": "2025-04-02",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "4cbb4b9de2bc270ab2fef554a7632bfe14da141f",
+      "proof": "https://github.com/calderwong/hapa-scratchpad/commit/4cbb4b9de2bc270ab2fef554a7632bfe14da141f",
+      "chapters": [],
+      "releases": []
+    },
+    {
+      "id": "hapa-ecosystem-explorer",
+      "name": "Hapa Ecosystem Explorer",
+      "type": "Hapa prototype evidence",
+      "stage": "Public prototype",
+      "source": "https://github.com/calderwong/hapa-ecosystem-explorer",
+      "demo": "https://calderwong.github.io/hapa-ecosystem-explorer/",
+      "lenses": [
+        "agent-platform",
+        "devtools",
+        "evals"
+      ],
+      "repoId": 1477377862,
+      "family": "front-door",
+      "classification": "Node",
+      "desc": "A public directory that lets you inspect Hapa workflow diagrams in your browser.",
+      "repositoryCreated": "2026-11-30",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "abe9da90360d2b8bb940f2769a19979f048270eb",
+      "proof": "https://github.com/calderwong/hapa-ecosystem-explorer/commit/abe9da90360d2b8bb940f2769a19979f048270eb",
+      "chapters": [
+        21
+      ],
+      "releases": []
+    },
+    {
+      "id": "living-resume",
+      "name": "Hapa Living Résumé",
+      "type": "Agent-readable professional context",
+      "stage": "Published GitHub Pages prototype",
+      "source": "https://github.com/calderwong/hapa-living-resume",
+      "demo": "https://calderwong.github.io/hapa-living-resume/",
+      "lenses": [
+        "agent-platform",
+        "devtools",
+        "enterprise-ai"
+      ],
+      "repoId": 1328170781,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "Explore Calder Wong’s work history, the skills he developed and the Hapa projects where you can inspect the results.",
+      "repositoryCreated": "2026-08-08",
+      "branch": "main",
+      "sourceDate": "2026-12-13",
+      "sourceCommit": "b279675dcaaed0cef0f377494ec888db7194be7e",
+      "proof": "https://github.com/calderwong/hapa-living-resume/commit/b279675dcaaed0cef0f377494ec888db7194be7e",
+      "chapters": [
+        17
+      ],
+      "releases": []
+    },
+    {
+      "id": "hapa-verseus-prototype",
+      "name": "Hapa Versus",
+      "type": "Hapa prototype evidence",
+      "stage": "Public prototype",
+      "source": "https://github.com/calderwong/hapa-verseUs-prototype",
+      "demo": "https://calderwong.github.io/hapa-verseUs-prototype/",
+      "lenses": [
+        "agent-platform",
+        "devtools",
+        "evals"
+      ],
+      "repoId": 1468000013,
+      "family": "primary-app",
+      "classification": "Node",
+      "desc": "A strategy game where you direct groups on a board and replay what happened after a move.",
+      "repositoryCreated": "2026-11-22",
+      "branch": "main",
+      "sourceDate": "2026-12-07",
+      "sourceCommit": "d7c7a6feed53cf96b64c6fade0ba09c2e4e18c29",
+      "proof": "https://github.com/calderwong/hapa-verseUs-prototype/commit/d7c7a6feed53cf96b64c6fade0ba09c2e4e18c29",
+      "chapters": [
+        18,
+        19
+      ],
+      "releases": [
+        {
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/releases/tag/v0.1.0-friend.9",
+          "at": "2026-11-28",
+          "tag": "v0.1.0-friend.9",
+          "prerelease": true,
+          "commit": "977f14944cdb978a0ab456fc9878ddae4e72f78e"
+        },
+        {
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/releases/tag/v0.1.0-friend.8",
+          "at": "2026-11-28",
+          "tag": "v0.1.0-friend.8",
+          "prerelease": true,
+          "commit": "73a74eec05f0f39b46b6a4bba5e1358d33bcade3"
+        },
+        {
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/releases/tag/v0.1.0-friend.7",
+          "at": "2026-11-28",
+          "tag": "v0.1.0-friend.7",
+          "prerelease": true,
+          "commit": "7efa3b9050cc4061e521c1e202da14b65ab35e9c"
+        },
+        {
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/releases/tag/v0.1.0-friend.6",
+          "at": "2026-11-28",
+          "tag": "v0.1.0-friend.6",
+          "prerelease": true,
+          "commit": "fe6584ae29d51809c87b128767d11b49f1818da4"
+        },
+        {
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/releases/tag/v0.1.0-friend.5",
+          "at": "2026-11-27",
+          "tag": "v0.1.0-friend.5",
+          "prerelease": true,
+          "commit": "aabb62a0a99b541b5bad41f54a827cbedbf102b6"
+        },
+        {
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/releases/tag/v0.1.0-friend.4",
+          "at": "2026-11-27",
+          "tag": "v0.1.0-friend.4",
+          "prerelease": true,
+          "commit": "bd35cecb6dcefb67fcd47ecac7a9ad8eca07bcc1"
+        },
+        {
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/releases/tag/v0.1.0-friend.3",
+          "at": "2026-11-27",
+          "tag": "v0.1.0-friend.3",
+          "prerelease": true,
+          "commit": "a3140b76b6944f5c1f06393a30d269e39e16e673"
+        },
+        {
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/releases/tag/v0.1.0-friend.2",
+          "at": "2026-11-27",
+          "tag": "v0.1.0-friend.2",
+          "prerelease": true,
+          "commit": "fa51315b773e3d336991849a7d868bde0453163c"
+        },
+        {
+          "url": "https://github.com/calderwong/hapa-verseUs-prototype/releases/tag/v0.1.0-friend.1",
+          "at": "2026-11-27",
+          "tag": "v0.1.0-friend.1",
+          "prerelease": true,
+          "commit": "c7a00c1308321a79d9bba1bcacf68382cf6626df"
+        }
+      ]
+    },
+    {
+      "id": "wutw-public-hapa-proto",
+      "name": "Worlds Upon the Wind · Hapa fork",
+      "type": "Experiments Archives",
+      "stage": "Public repository · prototype unless otherwise stated",
+      "source": "https://github.com/calderwong/wutw-public-hapa-proto",
+      "demo": "https://github.com/calderwong/wutw-public-hapa-proto",
+      "lenses": [
+        "agent-platform",
+        "devtools"
+      ],
+      "repoId": 1367731083,
+      "family": "experiments-archives",
+      "classification": "Experiment",
+      "desc": "An exploratory Hapa fork of the CC0 game Worlds Upon the Wind. Its source identifies the upstream project.",
+      "repositoryCreated": "2026-09-12",
+      "branch": "main",
+      "sourceDate": "2026-12-12",
+      "sourceCommit": "5ea59f253c737cda4fe854a0ef2c8afb151c9198",
+      "proof": "https://github.com/calderwong/wutw-public-hapa-proto/commit/5ea59f253c737cda4fe854a0ef2c8afb151c9198",
+      "chapters": [],
+      "releases": []
     }
-  ],
-  "registry": {
-    "asOf": "2026-11-30",
-    "count": 54,
-    "url": "https://github.com/calderwong/hapa-awesome/blob/main/data/nodes.json"
-  }
+  ]
 }

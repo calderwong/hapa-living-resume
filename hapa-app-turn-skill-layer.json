@@ -1,33 +1,2736 @@
 {
-  "name": "Hapa App Turn, Skill, and Capability Layer",
-  "version": "2.0.0",
-  "updated": "2026-08-08",
-  "source": "Local Hapa Second Brain SQLite snapshot",
-  "scope": "A public-safe retrospective projection; raw turns and private text remain in Second Brain.",
+  "name": "Hapa applications, turns and work patterns",
+  "updated": "2026-12-13",
+  "version": "3.0.0",
+  "source": "Second Brain archive, matched within the primary exchange set.",
+  "scope": "All public projects plus the separately documented historical projects in the build stories.",
+  "interpretation": "A name can occur in more than one project. A repository can have source evidence without a name match. No count assigns authorship of a build.",
   "method": {
-    "reconciledAssociationTurns": "Distinct turns matched through canonical app names, documented aliases, repository-style names, and associated thread titles. The count is a de-duplicated union, not a sum of channels.",
-    "directMentionTurns": "Subset whose stored turn fields directly name the canonical app or a close display-name variant.",
-    "minedSkills": "Leading Second Brain turn-skill clusters attached to the reconciled turn set, ranked by distinct supporting turns."
+    "requests": "Distinct personal inputs matching a reviewed name or phrase.",
+    "replyOnly": "Exchange where only the reply used that name.",
+    "titleOnly": "Related title when neither message matched.",
+    "directMentionTurns": "Requests plus reply-only matches.",
+    "reconciledAssociationTurns": "Union of all three groups within this project.",
+    "minedSkills": "Leading patterns linked to requests that mention the project, by distinct turn count."
   },
-  "interpretation": "Association counts include implementation, planning, troubleshooting, review, reuse, and maintenance. They are not hours, provider billing tokens, implementation-only turns, production usage, or maturity scores. Alias coverage is intentionally shown so the projection can be audited and improved.",
   "entries": [
-    {"app":"CardAppPrototype","directMentionTurns":23,"reconciledAssociationTurns":23,"aliases":["CardAppPrototype","card app prototype"],"minedSkills":["Decision Intelligence / Tradeoff Analysis","Product Strategy / Requirements Writing","Technical Writing / Documentation"],"sourceCoverage":"canonical + display-name"},
-    {"app":"Hapa Dev Proto","directMentionTurns":139,"reconciledAssociationTurns":1167,"aliases":["Hapa Dev Proto","hapa-dev-proto"],"minedSkills":["API Contract / Payload Design","Knowledge Graph Modeling","Design"],"sourceCoverage":"canonical + repository-style name + thread-title association"},
-    {"app":"Hapa Telemetry","directMentionTurns":39,"reconciledAssociationTurns":133,"aliases":["Hapa Telemetry","hapa-telemetry-node"],"minedSkills":["Local Runtime / DevOps","Design System / Operator UX","Browser QA / Screenshot Verification"],"sourceCoverage":"canonical + repository-style name + thread-title association"},
-    {"app":"Hapa Second Brain","directMentionTurns":455,"reconciledAssociationTurns":1591,"aliases":["Hapa Second Brain","hapa_second_brain","Second Brain"],"minedSkills":["Technical Architecture","Design","Design System / Operator UX"],"sourceCoverage":"canonical + storage alias + thread-title association"},
-    {"app":"Hapa Catalog","directMentionTurns":18,"reconciledAssociationTurns":481,"aliases":["Hapa Catalog","hapaCatalog",".hapaCatalog"],"minedSkills":["Design","Product","Technical Architecture"],"sourceCoverage":"canonical + catalog alias + thread-title association"},
-    {"app":"Hapa Avatar Builder","directMentionTurns":2363,"reconciledAssociationTurns":2739,"aliases":["Hapa Avatar Builder","hapa-avatar-builder"],"minedSkills":["Music Media","Design","Code Debugging"],"sourceCoverage":"canonical + repository-style name + thread-title association"},
-    {"app":"Hapa Overcard","directMentionTurns":5,"reconciledAssociationTurns":44,"aliases":["Hapa Overcard","hapa-overcard"],"minedSkills":["Code Debugging","Design System / Operator UX","Local Runtime / DevOps"],"sourceCoverage":"canonical + repository-style name + thread-title association"},
-    {"app":"Hapa Overwind","directMentionTurns":34,"reconciledAssociationTurns":117,"aliases":["Hapa Overwind","hapa-overwind-node"],"minedSkills":["Technical Architecture","API Contract / Payload Design","Local Runtime / DevOps"],"sourceCoverage":"canonical + repository-style name + thread-title association"},
-    {"app":"Hapa Quest Keeper","directMentionTurns":7,"reconciledAssociationTurns":104,"aliases":["Hapa Quest Keeper","hapa-quest-keeper"],"minedSkills":["Technical Architecture","Design","Hapa Ecosystem Architecture"],"sourceCoverage":"canonical + repository-style name + thread-title association"},
-    {"app":"Hapa Red Team","directMentionTurns":27,"reconciledAssociationTurns":40,"aliases":["Hapa Red Team","hapa-red-team"],"minedSkills":["Design","Hapa Ecosystem Architecture","Responsive UI / Information Density"],"sourceCoverage":"canonical + repository-style name + thread-title association"},
-    {"app":"Hapa Wisdom Studio","directMentionTurns":136,"reconciledAssociationTurns":207,"aliases":["Hapa Wisdom Studio","hapa-wisdom-studio"],"minedSkills":["Creative Writing","Technical Architecture","Code Debugging"],"sourceCoverage":"canonical + repository-style name + thread-title association"},
-    {"app":"Hapa Language","directMentionTurns":514,"reconciledAssociationTurns":528,"aliases":["Hapa Language","hapaairtranslate","Hapa Air Translate"],"minedSkills":["Technical Architecture","Code Debugging","Hapa Ecosystem Architecture"],"sourceCoverage":"canonical + app alias + thread-title association"},
-    {"app":"NeonBlade Design System","directMentionTurns":258,"reconciledAssociationTurns":264,"aliases":["NeonBlade","Neon Blade"],"minedSkills":["Design System / Operator UX","Frontend Dashboard Composition","Browser QA / Screenshot Verification"],"sourceCoverage":"canonical + spaced alias + thread-title association"},
-    {"app":"Black Horizon Fleet","directMentionTurns":169,"reconciledAssociationTurns":253,"aliases":["Black Horizon","Hapa Space"],"minedSkills":["Hapa Wiki Curation","Technical Writing / Documentation","Design System / Operator UX"],"sourceCoverage":"canonical + world alias + thread-title association"},
-    {"app":"Sailing Duel","directMentionTurns":0,"reconciledAssociationTurns":0,"aliases":["Sailing Duel","sailing-duel","Spanish galleon"],"minedSkills":[],"sourceCoverage":"No matching text or linked lineage in this snapshot; import or map the project history before asserting a count."},
-    {"app":"Hapa Scroll Site","directMentionTurns":203,"reconciledAssociationTurns":681,"aliases":["Hapa Scroll Site","scroll site","scroll-site"],"minedSkills":["Research","Music Media","Design"],"sourceCoverage":"canonical + skill/repository-style name + thread-title association"},
-    {"app":"Hapa Character Sheet","directMentionTurns":66,"reconciledAssociationTurns":300,"aliases":["Hapa Character Sheet","character sheet"],"minedSkills":["Design System / Operator UX","Technical Architecture","Hapa Ecosystem Architecture"],"sourceCoverage":"canonical + display-name alias + thread-title association"},
-    {"app":"Living Resume + Build Journal","directMentionTurns":1,"reconciledAssociationTurns":1,"aliases":["Living Resume","Calder Wong Living Resume"],"minedSkills":["Design System / Operator UX","Frontend Dashboard Composition"],"sourceCoverage":"The stored snapshot predates most current work; run a future import and lineage refresh before representing its current turn volume."}
+    {
+      "app": "CardAppPrototype",
+      "aliases": [
+        "CardAppPrototype"
+      ],
+      "repoId": 964335778,
+      "directMentionTurns": 33,
+      "reconciledAssociationTurns": 33,
+      "minedSkills": [
+        "Build: API Contract / Payload Design",
+        "Build: Schema / Data Modeling",
+        "Build: Product Strategy / Requirements Writing",
+        "Build: Knowledge Graph Modeling",
+        "Build: API / CLI / UI Productization"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 4,
+      "replyOnly": 29,
+      "titleOnly": 0,
+      "threads": 3,
+      "firstRequest": "2025-04-20",
+      "lastRequest": "2026-08-07",
+      "firstReplyOnly": "2025-04-20",
+      "months": {
+        "2025-04": 2,
+        "2026-08": 2
+      },
+      "patterns": 8,
+      "leading": [
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 3
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 2
+        },
+        {
+          "label": "Build: Product Strategy / Requirements Writing",
+          "turns": 2
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 2
+        },
+        {
+          "label": "Build: API / CLI / UI Productization",
+          "turns": 2
+        }
+      ]
+    },
+    {
+      "app": "Hapa Dev Proto",
+      "aliases": [
+        "Hapa Dev Proto"
+      ],
+      "repoId": 1123181480,
+      "directMentionTurns": 357,
+      "reconciledAssociationTurns": 446,
+      "minedSkills": [
+        "Build: Local Runtime / DevOps",
+        "Build: Design System / Operator UX",
+        "Build: Browser QA / Screenshot Verification",
+        "Build: Test Automation / Smoke Validation",
+        "Build: Data Visualization / Sensemaking UI"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 95,
+      "replyOnly": 262,
+      "titleOnly": 89,
+      "threads": 61,
+      "firstRequest": "2026-05-21",
+      "lastRequest": "2026-11-07",
+      "firstReplyOnly": "2026-05-20",
+      "months": {
+        "2026-05": 32,
+        "2026-06": 23,
+        "2026-07": 25,
+        "2026-11": 1,
+        "undated": 14
+      },
+      "patterns": 41,
+      "leading": [
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 25
+        },
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 23
+        },
+        {
+          "label": "Build: Browser QA / Screenshot Verification",
+          "turns": 23
+        },
+        {
+          "label": "Build: Test Automation / Smoke Validation",
+          "turns": 22
+        },
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 22
+        }
+      ]
+    },
+    {
+      "app": "Hapa Telemetry",
+      "aliases": [
+        "Hapa Telemetry"
+      ],
+      "repoId": 1258892911,
+      "directMentionTurns": 107,
+      "reconciledAssociationTurns": 108,
+      "minedSkills": [
+        "Build: Design System / Operator UX",
+        "Build: Local Runtime / DevOps",
+        "Build: Test Automation / Smoke Validation",
+        "Build: Data Visualization / Sensemaking UI",
+        "Build: API / CLI / UI Productization"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 8,
+      "replyOnly": 99,
+      "titleOnly": 1,
+      "threads": 5,
+      "firstRequest": "2026-05-29",
+      "lastRequest": "2026-08-06",
+      "firstReplyOnly": "2026-05-21",
+      "months": {
+        "2026-05": 5,
+        "2026-08": 1,
+        "undated": 2
+      },
+      "patterns": 12,
+      "leading": [
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 3
+        },
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 3
+        },
+        {
+          "label": "Build: Test Automation / Smoke Validation",
+          "turns": 3
+        },
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 3
+        },
+        {
+          "label": "Build: API / CLI / UI Productization",
+          "turns": 3
+        }
+      ]
+    },
+    {
+      "app": "Hapa Second Brain",
+      "aliases": [
+        "Hapa Second Brain"
+      ],
+      "repoId": 1305251138,
+      "directMentionTurns": 577,
+      "reconciledAssociationTurns": 672,
+      "minedSkills": [
+        "Build: Knowledge Graph Modeling",
+        "Build: API Contract / Payload Design",
+        "Build: Schema / Data Modeling",
+        "Build: Hapa Ecosystem Architecture",
+        "Build: Agent Orchestration"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 160,
+      "replyOnly": 417,
+      "titleOnly": 95,
+      "threads": 87,
+      "firstRequest": "2026-05-26",
+      "lastRequest": "2026-12-13",
+      "firstReplyOnly": "2025-04-19",
+      "months": {
+        "2026-05": 42,
+        "2026-06": 50,
+        "2026-07": 12,
+        "2026-08": 5,
+        "2026-09": 20,
+        "2026-10": 9,
+        "2026-11": 12,
+        "2026-12": 10
+      },
+      "patterns": 52,
+      "leading": [
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 56
+        },
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 55
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 54
+        },
+        {
+          "label": "Build: Hapa Ecosystem Architecture",
+          "turns": 54
+        },
+        {
+          "label": "Build: Agent Orchestration",
+          "turns": 36
+        }
+      ]
+    },
+    {
+      "app": "Hapa Catalog",
+      "aliases": [
+        "Hapa Catalog"
+      ],
+      "repoId": 1260924564,
+      "directMentionTurns": 77,
+      "reconciledAssociationTurns": 77,
+      "minedSkills": [
+        "Build: Design System / Operator UX",
+        "Build: Data Visualization / Sensemaking UI",
+        "Build: Responsive UI / Information Density",
+        "Build: Frontend Dashboard Composition",
+        "Build: Local Runtime / DevOps"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 4,
+      "replyOnly": 73,
+      "titleOnly": 0,
+      "threads": 3,
+      "firstRequest": "2026-07-20",
+      "lastRequest": "2026-12-12",
+      "firstReplyOnly": "2026-06-05",
+      "months": {
+        "2026-07": 1,
+        "2026-08": 1,
+        "2026-11": 1,
+        "2026-12": 1
+      },
+      "patterns": 8,
+      "leading": [
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 3
+        },
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 3
+        },
+        {
+          "label": "Build: Responsive UI / Information Density",
+          "turns": 3
+        },
+        {
+          "label": "Build: Frontend Dashboard Composition",
+          "turns": 3
+        },
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Avatar Builder",
+      "aliases": [
+        "Hapa Avatar Builder"
+      ],
+      "repoId": 1305251097,
+      "directMentionTurns": 754,
+      "reconciledAssociationTurns": 898,
+      "minedSkills": [
+        "Build: Responsive UI / Information Density",
+        "Build: Frontend Dashboard Composition",
+        "Build: Design System / Operator UX",
+        "Build: Data Visualization / Sensemaking UI",
+        "Build: Local Runtime / DevOps"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 164,
+      "replyOnly": 590,
+      "titleOnly": 144,
+      "threads": 94,
+      "firstRequest": "2026-06-11",
+      "lastRequest": "2026-12-12",
+      "firstReplyOnly": "2026-06-11",
+      "months": {
+        "2026-06": 55,
+        "2026-07": 48,
+        "2026-08": 10,
+        "2026-09": 13,
+        "2026-10": 14,
+        "2026-11": 11,
+        "2026-12": 10,
+        "undated": 3
+      },
+      "patterns": 43,
+      "leading": [
+        {
+          "label": "Build: Responsive UI / Information Density",
+          "turns": 50
+        },
+        {
+          "label": "Build: Frontend Dashboard Composition",
+          "turns": 49
+        },
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 48
+        },
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 47
+        },
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 38
+        }
+      ]
+    },
+    {
+      "app": "Hapa Overcard",
+      "aliases": [
+        "Hapa Overcard"
+      ],
+      "repoId": 1305251116,
+      "directMentionTurns": 75,
+      "reconciledAssociationTurns": 75,
+      "minedSkills": [
+        "Build: Design System / Operator UX",
+        "Build: Agent Orchestration",
+        "Build: Multi-Platform Export Parsing",
+        "Build: API Contract / Payload Design",
+        "Build: ETL Backfill / Migration Engineering"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 4,
+      "replyOnly": 71,
+      "titleOnly": 0,
+      "threads": 3,
+      "firstRequest": "2026-07-10",
+      "lastRequest": "2026-08-06",
+      "firstReplyOnly": "2026-07-10",
+      "months": {
+        "2026-07": 3,
+        "2026-08": 1
+      },
+      "patterns": 13,
+      "leading": [
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 1
+        },
+        {
+          "label": "Build: Agent Orchestration",
+          "turns": 1
+        },
+        {
+          "label": "Build: Multi-Platform Export Parsing",
+          "turns": 1
+        },
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 1
+        },
+        {
+          "label": "Build: ETL Backfill / Migration Engineering",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Overwind",
+      "aliases": [
+        "Hapa Overwind"
+      ],
+      "repoId": 1305251161,
+      "directMentionTurns": 151,
+      "reconciledAssociationTurns": 151,
+      "minedSkills": [
+        "Build: API Contract / Payload Design",
+        "Build: Schema / Data Modeling",
+        "Build: Knowledge Graph Modeling",
+        "Build: Hapa Ecosystem Architecture",
+        "Build: API / CLI / UI Productization"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 25,
+      "replyOnly": 126,
+      "titleOnly": 0,
+      "threads": 16,
+      "firstRequest": "2026-06-13",
+      "lastRequest": "2026-11-23",
+      "firstReplyOnly": "2026-06-13",
+      "months": {
+        "2026-06": 13,
+        "2026-07": 5,
+        "2026-08": 1,
+        "2026-09": 4,
+        "2026-10": 1,
+        "2026-11": 1
+      },
+      "patterns": 25,
+      "leading": [
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 11
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 11
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 11
+        },
+        {
+          "label": "Build: Hapa Ecosystem Architecture",
+          "turns": 11
+        },
+        {
+          "label": "Build: API / CLI / UI Productization",
+          "turns": 5
+        }
+      ]
+    },
+    {
+      "app": "Hapa Quest Keeper",
+      "aliases": [
+        "Hapa Quest Keeper"
+      ],
+      "repoId": 1258876053,
+      "directMentionTurns": 155,
+      "reconciledAssociationTurns": 155,
+      "minedSkills": [
+        "Build: API Contract / Payload Design",
+        "Build: Schema / Data Modeling",
+        "Build: Knowledge Graph Modeling",
+        "Build: Hapa Ecosystem Architecture",
+        "Build: Agent Orchestration"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 19,
+      "replyOnly": 136,
+      "titleOnly": 0,
+      "threads": 14,
+      "firstRequest": "2026-05-31",
+      "lastRequest": "2026-12-12",
+      "firstReplyOnly": "2026-05-31",
+      "months": {
+        "2026-05": 1,
+        "2026-06": 2,
+        "2026-07": 2,
+        "2026-08": 1,
+        "2026-09": 4,
+        "2026-12": 9
+      },
+      "patterns": 19,
+      "leading": [
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 8
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 8
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 8
+        },
+        {
+          "label": "Build: Hapa Ecosystem Architecture",
+          "turns": 8
+        },
+        {
+          "label": "Build: Agent Orchestration",
+          "turns": 6
+        }
+      ]
+    },
+    {
+      "app": "Hapa Red Team",
+      "aliases": [
+        "Hapa Red Team"
+      ],
+      "repoId": 1305251178,
+      "directMentionTurns": 43,
+      "reconciledAssociationTurns": 43,
+      "minedSkills": [
+        "Build: Agent Orchestration",
+        "Build: Data Visualization / Sensemaking UI",
+        "Build: Knowledge Graph Modeling",
+        "Build: Frontend Dashboard Composition",
+        "Build: Technical Writing / Documentation"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 8,
+      "replyOnly": 35,
+      "titleOnly": 0,
+      "threads": 7,
+      "firstRequest": "2025-04-23",
+      "lastRequest": "2026-08-06",
+      "firstReplyOnly": "2025-04-20",
+      "months": {
+        "2025-04": 1,
+        "2025-10": 1,
+        "2025-11": 1,
+        "2026-06": 1,
+        "2026-07": 3,
+        "2026-08": 1
+      },
+      "patterns": 24,
+      "leading": [
+        {
+          "label": "Build: Agent Orchestration",
+          "turns": 2
+        },
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 2
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 2
+        },
+        {
+          "label": "Build: Frontend Dashboard Composition",
+          "turns": 2
+        },
+        {
+          "label": "Build: Technical Writing / Documentation",
+          "turns": 2
+        }
+      ]
+    },
+    {
+      "app": "Hapa Wisdom Studio",
+      "aliases": [
+        "Hapa Wisdom Studio"
+      ],
+      "repoId": 1305251074,
+      "directMentionTurns": 47,
+      "reconciledAssociationTurns": 47,
+      "minedSkills": [
+        "Build: Worldbuilding / Lore Taxonomy",
+        "Build: Agent Orchestration",
+        "Build: Hapa Card / Artifact System Design",
+        "Build: Narrative Systems / Game Mechanics",
+        "Build: Hapa Wiki Curation"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 8,
+      "replyOnly": 39,
+      "titleOnly": 0,
+      "threads": 7,
+      "firstRequest": "2026-07-18",
+      "lastRequest": "2026-12-12",
+      "firstReplyOnly": "2026-07-13",
+      "months": {
+        "2026-07": 2,
+        "2026-08": 1,
+        "2026-09": 2,
+        "2026-10": 2,
+        "2026-12": 1
+      },
+      "patterns": 16,
+      "leading": [
+        {
+          "label": "Build: Worldbuilding / Lore Taxonomy",
+          "turns": 3
+        },
+        {
+          "label": "Build: Agent Orchestration",
+          "turns": 3
+        },
+        {
+          "label": "Build: Hapa Card / Artifact System Design",
+          "turns": 3
+        },
+        {
+          "label": "Build: Narrative Systems / Game Mechanics",
+          "turns": 3
+        },
+        {
+          "label": "Build: Hapa Wiki Curation",
+          "turns": 2
+        }
+      ]
+    },
+    {
+      "app": "Hapa Language",
+      "aliases": [
+        "Hapa Language"
+      ],
+      "repoId": 1305223888,
+      "directMentionTurns": 45,
+      "reconciledAssociationTurns": 45,
+      "minedSkills": [
+        "Build: Search Quality / Relevance Evaluation",
+        "Build: Semantic Enrichment / Metadata Mining",
+        "Build: Technical Writing / Documentation",
+        "Build: Avatar / Agent Identity Design",
+        "Build: Agent Orchestration"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 5,
+      "replyOnly": 40,
+      "titleOnly": 0,
+      "threads": 5,
+      "firstRequest": "2026-07-15",
+      "lastRequest": "2026-09-20",
+      "firstReplyOnly": "2025-11-23",
+      "months": {
+        "2026-07": 3,
+        "2026-08": 1,
+        "2026-09": 1
+      },
+      "patterns": 14,
+      "leading": [
+        {
+          "label": "Build: Search Quality / Relevance Evaluation",
+          "turns": 2
+        },
+        {
+          "label": "Build: Semantic Enrichment / Metadata Mining",
+          "turns": 2
+        },
+        {
+          "label": "Build: Technical Writing / Documentation",
+          "turns": 2
+        },
+        {
+          "label": "Build: Avatar / Agent Identity Design",
+          "turns": 1
+        },
+        {
+          "label": "Build: Agent Orchestration",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "NeonBlade Design System",
+      "aliases": [
+        "NeonBlade Design System"
+      ],
+      "repoId": null,
+      "directMentionTurns": 29,
+      "reconciledAssociationTurns": 29,
+      "minedSkills": [
+        "Build: Local Runtime / DevOps",
+        "Build: Test Automation / Smoke Validation",
+        "Build: API / CLI / UI Productization",
+        "Build: Browser QA / Screenshot Verification"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 1,
+      "replyOnly": 28,
+      "titleOnly": 0,
+      "threads": 1,
+      "firstRequest": "2026-06-11",
+      "lastRequest": "2026-06-11",
+      "firstReplyOnly": "2026-06-11",
+      "months": {
+        "2026-06": 1
+      },
+      "patterns": 4,
+      "leading": [
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 1
+        },
+        {
+          "label": "Build: Test Automation / Smoke Validation",
+          "turns": 1
+        },
+        {
+          "label": "Build: API / CLI / UI Productization",
+          "turns": 1
+        },
+        {
+          "label": "Build: Browser QA / Screenshot Verification",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Black Horizon Fleet",
+      "aliases": [
+        "Black Horizon Fleet",
+        "Hapa Space"
+      ],
+      "repoId": 1253747514,
+      "directMentionTurns": 186,
+      "reconciledAssociationTurns": 186,
+      "minedSkills": [
+        "Build: Design System / Operator UX",
+        "Build: Data Visualization / Sensemaking UI",
+        "Build: Frontend Dashboard Composition",
+        "Build: Knowledge Graph Modeling",
+        "Build: Responsive UI / Information Density"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 28,
+      "replyOnly": 158,
+      "titleOnly": 0,
+      "threads": 12,
+      "firstRequest": "2026-05-29",
+      "lastRequest": "2026-12-06",
+      "firstReplyOnly": "2025-12-05",
+      "months": {
+        "2026-05": 18,
+        "2026-06": 6,
+        "2026-07": 2,
+        "2026-12": 2
+      },
+      "patterns": 27,
+      "leading": [
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 10
+        },
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 10
+        },
+        {
+          "label": "Build: Frontend Dashboard Composition",
+          "turns": 10
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 9
+        },
+        {
+          "label": "Build: Responsive UI / Information Density",
+          "turns": 9
+        }
+      ]
+    },
+    {
+      "app": "Sailing Duel",
+      "aliases": [
+        "Sailing Duel"
+      ],
+      "repoId": null,
+      "directMentionTurns": 7,
+      "reconciledAssociationTurns": 11,
+      "minedSkills": [
+        "Build: Data Hygiene / Staleness Detection",
+        "Build: Agent Orchestration",
+        "Build: ETL Backfill / Migration Engineering",
+        "Build: Local Server Operations"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 1,
+      "replyOnly": 6,
+      "titleOnly": 4,
+      "threads": 1,
+      "firstRequest": "2026-07-22",
+      "lastRequest": "2026-07-22",
+      "firstReplyOnly": "2026-07-22",
+      "months": {
+        "2026-07": 1
+      },
+      "patterns": 4,
+      "leading": [
+        {
+          "label": "Build: Data Hygiene / Staleness Detection",
+          "turns": 1
+        },
+        {
+          "label": "Build: Agent Orchestration",
+          "turns": 1
+        },
+        {
+          "label": "Build: ETL Backfill / Migration Engineering",
+          "turns": 1
+        },
+        {
+          "label": "Build: Local Server Operations",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Scroll Site",
+      "aliases": [
+        "Hapa Scroll Site"
+      ],
+      "repoId": 1299804295,
+      "directMentionTurns": 11,
+      "reconciledAssociationTurns": 11,
+      "minedSkills": [
+        "Build: Design System / Operator UX",
+        "Build: API Contract / Payload Design",
+        "Build: Schema / Data Modeling",
+        "Build: Data Visualization / Sensemaking UI",
+        "Build: Knowledge Graph Modeling"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 2,
+      "replyOnly": 9,
+      "titleOnly": 0,
+      "threads": 2,
+      "firstRequest": "2026-07-18",
+      "lastRequest": "2026-08-07",
+      "firstReplyOnly": "2026-07-12",
+      "months": {
+        "2026-07": 1,
+        "2026-08": 1
+      },
+      "patterns": 8,
+      "leading": [
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 1
+        },
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 1
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 1
+        },
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 1
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Character Sheet",
+      "aliases": [
+        "Hapa Character Sheet"
+      ],
+      "repoId": 1259943811,
+      "directMentionTurns": 51,
+      "reconciledAssociationTurns": 74,
+      "minedSkills": [
+        "Build: Design System / Operator UX",
+        "Build: Data Visualization / Sensemaking UI",
+        "Build: Responsive UI / Information Density",
+        "Build: Frontend Dashboard Composition",
+        "Build: Worldbuilding / Lore Taxonomy"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 9,
+      "replyOnly": 42,
+      "titleOnly": 23,
+      "threads": 8,
+      "firstRequest": "2026-06-01",
+      "lastRequest": "2026-11-17",
+      "firstReplyOnly": "2026-05-26",
+      "months": {
+        "2026-06": 6,
+        "2026-08": 1,
+        "2026-09": 1,
+        "2026-11": 1
+      },
+      "patterns": 20,
+      "leading": [
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 4
+        },
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 4
+        },
+        {
+          "label": "Build: Responsive UI / Information Density",
+          "turns": 4
+        },
+        {
+          "label": "Build: Frontend Dashboard Composition",
+          "turns": 4
+        },
+        {
+          "label": "Build: Worldbuilding / Lore Taxonomy",
+          "turns": 2
+        }
+      ]
+    },
+    {
+      "app": "Living Resume + Build Journal",
+      "aliases": [
+        "Living Resume + Build Journal",
+        "Hapa Living Résumé"
+      ],
+      "repoId": 1328170781,
+      "directMentionTurns": 103,
+      "reconciledAssociationTurns": 103,
+      "minedSkills": [
+        "Build: Data Visualization / Sensemaking UI",
+        "Build: Design System / Operator UX",
+        "Build: Responsive UI / Information Density",
+        "Build: Frontend Dashboard Composition",
+        "Build: Worldbuilding / Lore Taxonomy"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 7,
+      "replyOnly": 96,
+      "titleOnly": 0,
+      "threads": 3,
+      "firstRequest": "2026-08-06",
+      "lastRequest": "2026-12-13",
+      "firstReplyOnly": "2025-04-24",
+      "months": {
+        "2026-08": 1,
+        "2026-12": 2,
+        "undated": 4
+      },
+      "patterns": 16,
+      "leading": [
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 4
+        },
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 3
+        },
+        {
+          "label": "Build: Responsive UI / Information Density",
+          "turns": 3
+        },
+        {
+          "label": "Build: Frontend Dashboard Composition",
+          "turns": 3
+        },
+        {
+          "label": "Build: Worldbuilding / Lore Taxonomy",
+          "turns": 2
+        }
+      ]
+    },
+    {
+      "app": "Hapa Node Space",
+      "aliases": [
+        "Hapa Node Space"
+      ],
+      "repoId": 1258875643,
+      "directMentionTurns": 1628,
+      "reconciledAssociationTurns": 1783,
+      "minedSkills": [
+        "Build: Hapa Ecosystem Architecture",
+        "Build: API Contract / Payload Design",
+        "Build: Knowledge Graph Modeling",
+        "Build: Schema / Data Modeling",
+        "Build: Hapa Card / Artifact System Design"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 237,
+      "replyOnly": 1391,
+      "titleOnly": 155,
+      "threads": 100,
+      "firstRequest": "2025-04-20",
+      "lastRequest": "2026-12-13",
+      "firstReplyOnly": "2025-04-20",
+      "months": {
+        "2025-04": 30,
+        "2025-05": 1,
+        "2025-07": 4,
+        "2025-08": 1,
+        "2025-10": 18,
+        "2025-11": 5,
+        "2025-12": 8,
+        "2026-01": 7,
+        "2026-05": 36,
+        "2026-06": 18,
+        "2026-07": 3,
+        "2026-09": 1,
+        "2026-10": 1,
+        "2026-11": 6,
+        "2026-12": 3,
+        "undated": 95
+      },
+      "patterns": 72,
+      "leading": [
+        {
+          "label": "Build: Hapa Ecosystem Architecture",
+          "turns": 111
+        },
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 63
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 63
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 62
+        },
+        {
+          "label": "Build: Hapa Card / Artifact System Design",
+          "turns": 54
+        }
+      ]
+    },
+    {
+      "app": "Hapa Awesome",
+      "aliases": [
+        "Hapa Awesome"
+      ],
+      "repoId": 1259696885,
+      "directMentionTurns": 24,
+      "reconciledAssociationTurns": 24,
+      "minedSkills": [
+        "Build: Hapa Wiki Curation",
+        "Build: Hapa Ecosystem Architecture",
+        "Build: Worldbuilding / Lore Taxonomy",
+        "Build: Agent Orchestration",
+        "Build: Local Runtime / DevOps"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 5,
+      "replyOnly": 19,
+      "titleOnly": 0,
+      "threads": 5,
+      "firstRequest": "2026-06-04",
+      "lastRequest": "2026-09-06",
+      "firstReplyOnly": "2026-06-04",
+      "months": {
+        "2026-06": 1,
+        "2026-07": 1,
+        "2026-08": 2,
+        "2026-09": 1
+      },
+      "patterns": 18,
+      "leading": [
+        {
+          "label": "Build: Hapa Wiki Curation",
+          "turns": 2
+        },
+        {
+          "label": "Build: Hapa Ecosystem Architecture",
+          "turns": 2
+        },
+        {
+          "label": "Build: Worldbuilding / Lore Taxonomy",
+          "turns": 1
+        },
+        {
+          "label": "Build: Agent Orchestration",
+          "turns": 1
+        },
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Prototype Gallery",
+      "aliases": [
+        "Prototype Gallery"
+      ],
+      "repoId": 1486526665,
+      "directMentionTurns": 0,
+      "reconciledAssociationTurns": 0,
+      "minedSkills": [],
+      "sourceCoverage": "Project records",
+      "requests": 0,
+      "replyOnly": 0,
+      "titleOnly": 0,
+      "threads": 0,
+      "firstRequest": null,
+      "lastRequest": null,
+      "firstReplyOnly": null,
+      "months": {},
+      "patterns": 0,
+      "leading": []
+    },
+    {
+      "app": "Hapa Node Atlas",
+      "aliases": [
+        "Hapa Node Atlas"
+      ],
+      "repoId": 1259981916,
+      "directMentionTurns": 47,
+      "reconciledAssociationTurns": 47,
+      "minedSkills": [
+        "Build: API Contract / Payload Design",
+        "Build: Schema / Data Modeling",
+        "Build: Knowledge Graph Modeling",
+        "Build: Hapa Ecosystem Architecture",
+        "Build: Data Hygiene / Staleness Detection"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 4,
+      "replyOnly": 43,
+      "titleOnly": 0,
+      "threads": 4,
+      "firstRequest": "2026-06-05",
+      "lastRequest": "2026-08-06",
+      "firstReplyOnly": "2026-06-03",
+      "months": {
+        "2026-06": 3,
+        "2026-08": 1
+      },
+      "patterns": 12,
+      "leading": [
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 2
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 2
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 2
+        },
+        {
+          "label": "Build: Hapa Ecosystem Architecture",
+          "turns": 2
+        },
+        {
+          "label": "Build: Data Hygiene / Staleness Detection",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Graphify",
+      "aliases": [
+        "Hapa Graphify"
+      ],
+      "repoId": 1261633200,
+      "directMentionTurns": 24,
+      "reconciledAssociationTurns": 24,
+      "minedSkills": [
+        "Build: API Contract / Payload Design",
+        "Build: Schema / Data Modeling",
+        "Build: Knowledge Graph Modeling",
+        "Build: Hapa Ecosystem Architecture",
+        "Build: Hapa Wiki Curation"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 3,
+      "replyOnly": 21,
+      "titleOnly": 0,
+      "threads": 2,
+      "firstRequest": "2026-06-06",
+      "lastRequest": "2026-06-08",
+      "firstReplyOnly": "2026-06-06",
+      "months": {
+        "2026-06": 3
+      },
+      "patterns": 8,
+      "leading": [
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 2
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 2
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 2
+        },
+        {
+          "label": "Build: Hapa Ecosystem Architecture",
+          "turns": 2
+        },
+        {
+          "label": "Build: Hapa Wiki Curation",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Overwatch · operations",
+      "aliases": [
+        "Overwatch · operations"
+      ],
+      "repoId": 1258875603,
+      "directMentionTurns": 5,
+      "reconciledAssociationTurns": 5,
+      "minedSkills": [],
+      "sourceCoverage": "Replies",
+      "requests": 0,
+      "replyOnly": 5,
+      "titleOnly": 0,
+      "threads": 0,
+      "firstRequest": null,
+      "lastRequest": null,
+      "firstReplyOnly": "2026-06-22",
+      "months": {},
+      "patterns": 0,
+      "leading": []
+    },
+    {
+      "app": "Hapa Worldbuilding Wiki",
+      "aliases": [
+        "Hapa Worldbuilding Wiki"
+      ],
+      "repoId": 1258891345,
+      "directMentionTurns": 228,
+      "reconciledAssociationTurns": 299,
+      "minedSkills": [
+        "Build: Hapa Wiki Curation",
+        "Build: Hapa Ecosystem Architecture",
+        "Build: Worldbuilding / Lore Taxonomy",
+        "Build: Knowledge Compression / Wisdom Cards",
+        "Build: Hapa Card / Artifact System Design"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 29,
+      "replyOnly": 199,
+      "titleOnly": 71,
+      "threads": 18,
+      "firstRequest": "2026-05-20",
+      "lastRequest": "2026-06-15",
+      "firstReplyOnly": "2026-05-20",
+      "months": {
+        "2026-05": 5,
+        "2026-06": 3,
+        "undated": 21
+      },
+      "patterns": 32,
+      "leading": [
+        {
+          "label": "Build: Hapa Wiki Curation",
+          "turns": 7
+        },
+        {
+          "label": "Build: Hapa Ecosystem Architecture",
+          "turns": 7
+        },
+        {
+          "label": "Build: Worldbuilding / Lore Taxonomy",
+          "turns": 6
+        },
+        {
+          "label": "Build: Knowledge Compression / Wisdom Cards",
+          "turns": 6
+        },
+        {
+          "label": "Build: Hapa Card / Artifact System Design",
+          "turns": 5
+        }
+      ]
+    },
+    {
+      "app": "Hapa Overwatch Kanban",
+      "aliases": [
+        "Hapa Overwatch Kanban"
+      ],
+      "repoId": 1258876018,
+      "directMentionTurns": 194,
+      "reconciledAssociationTurns": 194,
+      "minedSkills": [
+        "Build: API Contract / Payload Design",
+        "Build: Schema / Data Modeling",
+        "Build: Knowledge Graph Modeling",
+        "Build: Hapa Ecosystem Architecture",
+        "Build: Design System / Operator UX"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 6,
+      "replyOnly": 188,
+      "titleOnly": 0,
+      "threads": 5,
+      "firstRequest": "2026-05-29",
+      "lastRequest": "2026-05-29",
+      "firstReplyOnly": "2026-05-21",
+      "months": {
+        "2026-05": 6
+      },
+      "patterns": 12,
+      "leading": [
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 3
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 3
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 3
+        },
+        {
+          "label": "Build: Hapa Ecosystem Architecture",
+          "turns": 3
+        },
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 2
+        }
+      ]
+    },
+    {
+      "app": "Hapa Harness",
+      "aliases": [
+        "Hapa Harness"
+      ],
+      "repoId": 1468501350,
+      "directMentionTurns": 60,
+      "reconciledAssociationTurns": 115,
+      "minedSkills": [
+        "Build: Agent Orchestration",
+        "Build: API Contract / Payload Design",
+        "Build: Schema / Data Modeling",
+        "Build: Knowledge Graph Modeling",
+        "Build: Hapa Ecosystem Architecture"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 16,
+      "replyOnly": 44,
+      "titleOnly": 55,
+      "threads": 8,
+      "firstRequest": "2026-06-13",
+      "lastRequest": "2026-12-12",
+      "firstReplyOnly": "2026-06-21",
+      "months": {
+        "2026-06": 1,
+        "2026-11": 4,
+        "2026-12": 11
+      },
+      "patterns": 18,
+      "leading": [
+        {
+          "label": "Build: Agent Orchestration",
+          "turns": 6
+        },
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 5
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 5
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 5
+        },
+        {
+          "label": "Build: Hapa Ecosystem Architecture",
+          "turns": 5
+        }
+      ]
+    },
+    {
+      "app": "Hapa Chat App",
+      "aliases": [
+        "Hapa Chat App"
+      ],
+      "repoId": 1258891665,
+      "directMentionTurns": 50,
+      "reconciledAssociationTurns": 54,
+      "minedSkills": [
+        "Build: Local Runtime / DevOps",
+        "Build: Test Automation / Smoke Validation",
+        "Build: API / CLI / UI Productization",
+        "Build: Browser QA / Screenshot Verification"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 2,
+      "replyOnly": 48,
+      "titleOnly": 4,
+      "threads": 2,
+      "firstRequest": "2026-05-21",
+      "lastRequest": "2026-05-29",
+      "firstReplyOnly": "2025-04-20",
+      "months": {
+        "2026-05": 2
+      },
+      "patterns": 4,
+      "leading": [
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 2
+        },
+        {
+          "label": "Build: Test Automation / Smoke Validation",
+          "turns": 2
+        },
+        {
+          "label": "Build: API / CLI / UI Productization",
+          "turns": 2
+        },
+        {
+          "label": "Build: Browser QA / Screenshot Verification",
+          "turns": 2
+        }
+      ]
+    },
+    {
+      "app": "Hapa Wiki Viewer",
+      "aliases": [
+        "Hapa Wiki Viewer"
+      ],
+      "repoId": 1258893055,
+      "directMentionTurns": 78,
+      "reconciledAssociationTurns": 78,
+      "minedSkills": [
+        "Build: Hapa Wiki Curation",
+        "Build: Knowledge Compression / Wisdom Cards",
+        "Build: Technical Writing / Documentation",
+        "Build: Worldbuilding / Lore Taxonomy",
+        "Build: Design System / Operator UX"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 6,
+      "replyOnly": 72,
+      "titleOnly": 0,
+      "threads": 4,
+      "firstRequest": "2026-05-20",
+      "lastRequest": "2026-06-05",
+      "firstReplyOnly": "2026-05-20",
+      "months": {
+        "2026-05": 5,
+        "2026-06": 1
+      },
+      "patterns": 13,
+      "leading": [
+        {
+          "label": "Build: Hapa Wiki Curation",
+          "turns": 4
+        },
+        {
+          "label": "Build: Knowledge Compression / Wisdom Cards",
+          "turns": 3
+        },
+        {
+          "label": "Build: Technical Writing / Documentation",
+          "turns": 3
+        },
+        {
+          "label": "Build: Worldbuilding / Lore Taxonomy",
+          "turns": 2
+        },
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Living Comic",
+      "aliases": [
+        "Hapa Living Comic"
+      ],
+      "repoId": 1258892255,
+      "directMentionTurns": 27,
+      "reconciledAssociationTurns": 27,
+      "minedSkills": [
+        "Build: Asset / Attachment Management",
+        "Build: Design System / Operator UX",
+        "Build: Data Visualization / Sensemaking UI",
+        "Build: Frontend Dashboard Composition"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 1,
+      "replyOnly": 26,
+      "titleOnly": 0,
+      "threads": 1,
+      "firstRequest": "2026-05-21",
+      "lastRequest": "2026-05-21",
+      "firstReplyOnly": "2026-05-21",
+      "months": {
+        "2026-05": 1
+      },
+      "patterns": 4,
+      "leading": [
+        {
+          "label": "Build: Asset / Attachment Management",
+          "turns": 1
+        },
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 1
+        },
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 1
+        },
+        {
+          "label": "Build: Frontend Dashboard Composition",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Spaceship Desktop",
+      "aliases": [
+        "Hapa Spaceship Desktop"
+      ],
+      "repoId": 1258892784,
+      "directMentionTurns": 26,
+      "reconciledAssociationTurns": 26,
+      "minedSkills": [
+        "Build: Strategic Technology Leadership",
+        "Build: Product Strategy / Requirements Writing",
+        "Build: API / CLI / UI Productization",
+        "Build: Decision Intelligence / Tradeoff Analysis"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 1,
+      "replyOnly": 25,
+      "titleOnly": 0,
+      "threads": 1,
+      "firstRequest": null,
+      "lastRequest": null,
+      "firstReplyOnly": "2026-05-21",
+      "months": {
+        "undated": 1
+      },
+      "patterns": 4,
+      "leading": [
+        {
+          "label": "Build: Strategic Technology Leadership",
+          "turns": 1
+        },
+        {
+          "label": "Build: Product Strategy / Requirements Writing",
+          "turns": 1
+        },
+        {
+          "label": "Build: API / CLI / UI Productization",
+          "turns": 1
+        },
+        {
+          "label": "Build: Decision Intelligence / Tradeoff Analysis",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Dreamer",
+      "aliases": [
+        "Hapa Dreamer"
+      ],
+      "repoId": 1477656036,
+      "directMentionTurns": 68,
+      "reconciledAssociationTurns": 68,
+      "minedSkills": [
+        "Build: Design System / Operator UX",
+        "Build: Data Visualization / Sensemaking UI",
+        "Build: Responsive UI / Information Density",
+        "Build: Frontend Dashboard Composition",
+        "Build: Technical Writing / Documentation"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 12,
+      "replyOnly": 56,
+      "titleOnly": 0,
+      "threads": 3,
+      "firstRequest": "2026-11-04",
+      "lastRequest": "2026-12-12",
+      "firstReplyOnly": "2026-10-04",
+      "months": {
+        "2026-11": 8,
+        "2026-12": 4
+      },
+      "patterns": 22,
+      "leading": [
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 6
+        },
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 6
+        },
+        {
+          "label": "Build: Responsive UI / Information Density",
+          "turns": 6
+        },
+        {
+          "label": "Build: Frontend Dashboard Composition",
+          "turns": 6
+        },
+        {
+          "label": "Build: Technical Writing / Documentation",
+          "turns": 3
+        }
+      ]
+    },
+    {
+      "app": "Hapa Writers’ Room",
+      "aliases": [
+        "Hapa Writers’ Room"
+      ],
+      "repoId": 1486522117,
+      "directMentionTurns": 43,
+      "reconciledAssociationTurns": 43,
+      "minedSkills": [
+        "Build: Worldbuilding / Lore Taxonomy",
+        "Build: Hapa Card / Artifact System Design",
+        "Build: Narrative Systems / Game Mechanics",
+        "Build: Agent Orchestration",
+        "Build: Data Hygiene / Staleness Detection"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 8,
+      "replyOnly": 35,
+      "titleOnly": 0,
+      "threads": 5,
+      "firstRequest": "2026-10-04",
+      "lastRequest": "2026-12-12",
+      "firstReplyOnly": "2026-09-19",
+      "months": {
+        "2026-10": 7,
+        "2026-12": 1
+      },
+      "patterns": 21,
+      "leading": [
+        {
+          "label": "Build: Worldbuilding / Lore Taxonomy",
+          "turns": 4
+        },
+        {
+          "label": "Build: Hapa Card / Artifact System Design",
+          "turns": 4
+        },
+        {
+          "label": "Build: Narrative Systems / Game Mechanics",
+          "turns": 4
+        },
+        {
+          "label": "Build: Agent Orchestration",
+          "turns": 3
+        },
+        {
+          "label": "Build: Data Hygiene / Staleness Detection",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Roomlet",
+      "aliases": [
+        "Hapa Roomlet"
+      ],
+      "repoId": 1305251195,
+      "directMentionTurns": 38,
+      "reconciledAssociationTurns": 38,
+      "minedSkills": [
+        "Build: Local Runtime / DevOps",
+        "Build: Test Automation / Smoke Validation",
+        "Build: Browser QA / Screenshot Verification",
+        "Build: Local Server Operations",
+        "Build: Multi-Platform Export Parsing"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 7,
+      "replyOnly": 31,
+      "titleOnly": 0,
+      "threads": 2,
+      "firstRequest": "2026-06-29",
+      "lastRequest": "2026-07-18",
+      "firstReplyOnly": "2026-06-29",
+      "months": {
+        "2026-06": 6,
+        "2026-07": 1
+      },
+      "patterns": 10,
+      "leading": [
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 6
+        },
+        {
+          "label": "Build: Test Automation / Smoke Validation",
+          "turns": 5
+        },
+        {
+          "label": "Build: Browser QA / Screenshot Verification",
+          "turns": 5
+        },
+        {
+          "label": "Build: Local Server Operations",
+          "turns": 3
+        },
+        {
+          "label": "Build: Multi-Platform Export Parsing",
+          "turns": 2
+        }
+      ]
+    },
+    {
+      "app": "Hapa Subscriber App",
+      "aliases": [
+        "Hapa Subscriber App"
+      ],
+      "repoId": 1305251223,
+      "directMentionTurns": 4,
+      "reconciledAssociationTurns": 4,
+      "minedSkills": [
+        "Build: Agent Orchestration",
+        "Build: Multi-Platform Export Parsing",
+        "Build: ETL Backfill / Migration Engineering",
+        "Build: Transcript / Data Ingestion Pipelines"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 1,
+      "replyOnly": 3,
+      "titleOnly": 0,
+      "threads": 1,
+      "firstRequest": "2026-07-18",
+      "lastRequest": "2026-07-18",
+      "firstReplyOnly": "2026-07-18",
+      "months": {
+        "2026-07": 1
+      },
+      "patterns": 4,
+      "leading": [
+        {
+          "label": "Build: Agent Orchestration",
+          "turns": 1
+        },
+        {
+          "label": "Build: Multi-Platform Export Parsing",
+          "turns": 1
+        },
+        {
+          "label": "Build: ETL Backfill / Migration Engineering",
+          "turns": 1
+        },
+        {
+          "label": "Build: Transcript / Data Ingestion Pipelines",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Second Brain · earlier interface",
+      "aliases": [
+        "Second Brain · earlier interface"
+      ],
+      "repoId": 1258875967,
+      "directMentionTurns": 8,
+      "reconciledAssociationTurns": 8,
+      "minedSkills": [],
+      "sourceCoverage": "Replies",
+      "requests": 0,
+      "replyOnly": 8,
+      "titleOnly": 0,
+      "threads": 0,
+      "firstRequest": null,
+      "lastRequest": null,
+      "firstReplyOnly": "2026-06-05",
+      "months": {},
+      "patterns": 0,
+      "leading": []
+    },
+    {
+      "app": "Hapa Lore Node",
+      "aliases": [
+        "Hapa Lore Node"
+      ],
+      "repoId": 1258892400,
+      "directMentionTurns": 81,
+      "reconciledAssociationTurns": 84,
+      "minedSkills": [
+        "Build: Worldbuilding / Lore Taxonomy",
+        "Build: Hapa Wiki Curation",
+        "Build: Hapa Card / Artifact System Design",
+        "Build: Narrative Systems / Game Mechanics",
+        "Build: Design System / Operator UX"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 8,
+      "replyOnly": 73,
+      "titleOnly": 3,
+      "threads": 8,
+      "firstRequest": "2025-11-01",
+      "lastRequest": "2026-11-04",
+      "firstReplyOnly": "2025-04-20",
+      "months": {
+        "2025-11": 1,
+        "2026-01": 1,
+        "2026-05": 2,
+        "2026-06": 3,
+        "2026-11": 1
+      },
+      "patterns": 13,
+      "leading": [
+        {
+          "label": "Build: Worldbuilding / Lore Taxonomy",
+          "turns": 4
+        },
+        {
+          "label": "Build: Hapa Wiki Curation",
+          "turns": 4
+        },
+        {
+          "label": "Build: Hapa Card / Artifact System Design",
+          "turns": 4
+        },
+        {
+          "label": "Build: Narrative Systems / Game Mechanics",
+          "turns": 4
+        },
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 2
+        }
+      ]
+    },
+    {
+      "app": "Hapa Lance Node",
+      "aliases": [
+        "Hapa Lance Node"
+      ],
+      "repoId": 1258892087,
+      "directMentionTurns": 37,
+      "reconciledAssociationTurns": 41,
+      "minedSkills": [
+        "Build: Design System / Operator UX",
+        "Build: Local Runtime / DevOps",
+        "Build: Test Automation / Smoke Validation",
+        "Build: Data Visualization / Sensemaking UI",
+        "Build: API / CLI / UI Productization"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 3,
+      "replyOnly": 34,
+      "titleOnly": 4,
+      "threads": 3,
+      "firstRequest": "2026-05-29",
+      "lastRequest": "2026-07-10",
+      "firstReplyOnly": "2026-05-20",
+      "months": {
+        "2026-05": 2,
+        "2026-07": 1
+      },
+      "patterns": 9,
+      "leading": [
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 1
+        },
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 1
+        },
+        {
+          "label": "Build: Test Automation / Smoke Validation",
+          "turns": 1
+        },
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 1
+        },
+        {
+          "label": "Build: API / CLI / UI Productization",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Wiki Growth Agent",
+      "aliases": [
+        "Hapa Wiki Growth Agent"
+      ],
+      "repoId": 1258892991,
+      "directMentionTurns": 35,
+      "reconciledAssociationTurns": 35,
+      "minedSkills": [],
+      "sourceCoverage": "Replies",
+      "requests": 0,
+      "replyOnly": 35,
+      "titleOnly": 0,
+      "threads": 0,
+      "firstRequest": null,
+      "lastRequest": null,
+      "firstReplyOnly": "2026-05-22",
+      "months": {},
+      "patterns": 0,
+      "leading": []
+    },
+    {
+      "app": "Hapa MLX Station",
+      "aliases": [
+        "Hapa MLX Station"
+      ],
+      "repoId": 1258875770,
+      "directMentionTurns": 108,
+      "reconciledAssociationTurns": 112,
+      "minedSkills": [
+        "Build: Local Runtime / DevOps",
+        "Build: Test Automation / Smoke Validation",
+        "Build: API / CLI / UI Productization",
+        "Build: Browser QA / Screenshot Verification"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 1,
+      "replyOnly": 107,
+      "titleOnly": 4,
+      "threads": 1,
+      "firstRequest": "2026-05-29",
+      "lastRequest": "2026-05-29",
+      "firstReplyOnly": "2026-05-21",
+      "months": {
+        "2026-05": 1
+      },
+      "patterns": 4,
+      "leading": [
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 1
+        },
+        {
+          "label": "Build: Test Automation / Smoke Validation",
+          "turns": 1
+        },
+        {
+          "label": "Build: API / CLI / UI Productization",
+          "turns": 1
+        },
+        {
+          "label": "Build: Browser QA / Screenshot Verification",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Llada Node",
+      "aliases": [
+        "Hapa Llada Node"
+      ],
+      "repoId": 1258892330,
+      "directMentionTurns": 36,
+      "reconciledAssociationTurns": 36,
+      "minedSkills": [],
+      "sourceCoverage": "Replies",
+      "requests": 0,
+      "replyOnly": 36,
+      "titleOnly": 0,
+      "threads": 0,
+      "firstRequest": null,
+      "lastRequest": null,
+      "firstReplyOnly": "2026-05-21",
+      "months": {},
+      "patterns": 0,
+      "leading": []
+    },
+    {
+      "app": "MTPLX",
+      "aliases": [
+        "MTPLX"
+      ],
+      "repoId": 1258893407,
+      "directMentionTurns": 3,
+      "reconciledAssociationTurns": 3,
+      "minedSkills": [],
+      "sourceCoverage": "Replies",
+      "requests": 0,
+      "replyOnly": 3,
+      "titleOnly": 0,
+      "threads": 0,
+      "firstRequest": null,
+      "lastRequest": null,
+      "firstReplyOnly": "2026-06-04",
+      "months": {},
+      "patterns": 0,
+      "leading": []
+    },
+    {
+      "app": "Hapa Drama",
+      "aliases": [
+        "Hapa Drama"
+      ],
+      "repoId": 1258891832,
+      "directMentionTurns": 57,
+      "reconciledAssociationTurns": 59,
+      "minedSkills": [
+        "Build: Local Runtime / DevOps",
+        "Build: API Contract / Payload Design",
+        "Build: Schema / Data Modeling",
+        "Build: Test Automation / Smoke Validation",
+        "Build: Knowledge Graph Modeling"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 4,
+      "replyOnly": 53,
+      "titleOnly": 2,
+      "threads": 2,
+      "firstRequest": "2026-05-26",
+      "lastRequest": "2026-05-26",
+      "firstReplyOnly": "2026-05-24",
+      "months": {
+        "2026-05": 2,
+        "undated": 2
+      },
+      "patterns": 9,
+      "leading": [
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 2
+        },
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 2
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 2
+        },
+        {
+          "label": "Build: Test Automation / Smoke Validation",
+          "turns": 2
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 2
+        }
+      ]
+    },
+    {
+      "app": "Hapa Lito",
+      "aliases": [
+        "Hapa Lito"
+      ],
+      "repoId": 1258892177,
+      "directMentionTurns": 13,
+      "reconciledAssociationTurns": 13,
+      "minedSkills": [
+        "Build: Timeline / Provenance Modeling",
+        "Build: Knowledge Graph Modeling"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 1,
+      "replyOnly": 12,
+      "titleOnly": 0,
+      "threads": 1,
+      "firstRequest": "2026-05-27",
+      "lastRequest": "2026-05-27",
+      "firstReplyOnly": "2026-05-27",
+      "months": {
+        "2026-05": 1
+      },
+      "patterns": 2,
+      "leading": [
+        {
+          "label": "Build: Timeline / Provenance Modeling",
+          "turns": 1
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Avatar Node",
+      "aliases": [
+        "Hapa Avatar Node"
+      ],
+      "repoId": 1258891602,
+      "directMentionTurns": 91,
+      "reconciledAssociationTurns": 91,
+      "minedSkills": [
+        "Build: Design System / Operator UX",
+        "Build: Data Visualization / Sensemaking UI",
+        "Build: Responsive UI / Information Density",
+        "Build: Frontend Dashboard Composition",
+        "Build: Product Strategy / Requirements Writing"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 3,
+      "replyOnly": 88,
+      "titleOnly": 0,
+      "threads": 3,
+      "firstRequest": "2025-12-05",
+      "lastRequest": "2025-12-05",
+      "firstReplyOnly": "2026-05-21",
+      "months": {
+        "2025-12": 1,
+        "undated": 2
+      },
+      "patterns": 8,
+      "leading": [
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 2
+        },
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 2
+        },
+        {
+          "label": "Build: Responsive UI / Information Density",
+          "turns": 2
+        },
+        {
+          "label": "Build: Frontend Dashboard Composition",
+          "turns": 2
+        },
+        {
+          "label": "Build: Product Strategy / Requirements Writing",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Song Registry",
+      "aliases": [
+        "Hapa Song Registry"
+      ],
+      "repoId": 1258892699,
+      "directMentionTurns": 133,
+      "reconciledAssociationTurns": 133,
+      "minedSkills": [
+        "Build: Local Runtime / DevOps",
+        "Build: Test Automation / Smoke Validation",
+        "Build: Browser QA / Screenshot Verification",
+        "Build: Music Generation / Stem Workflow",
+        "Build: Design System / Operator UX"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 10,
+      "replyOnly": 123,
+      "titleOnly": 0,
+      "threads": 3,
+      "firstRequest": "2026-05-20",
+      "lastRequest": "2026-09-05",
+      "firstReplyOnly": "2026-05-20",
+      "months": {
+        "2026-05": 9,
+        "2026-09": 1
+      },
+      "patterns": 16,
+      "leading": [
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 7
+        },
+        {
+          "label": "Build: Test Automation / Smoke Validation",
+          "turns": 6
+        },
+        {
+          "label": "Build: Browser QA / Screenshot Verification",
+          "turns": 6
+        },
+        {
+          "label": "Build: Music Generation / Stem Workflow",
+          "turns": 5
+        },
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 2
+        }
+      ]
+    },
+    {
+      "app": "Hapa LuminaStem Station",
+      "aliases": [
+        "Hapa LuminaStem Station"
+      ],
+      "repoId": 1258892472,
+      "directMentionTurns": 64,
+      "reconciledAssociationTurns": 64,
+      "minedSkills": [
+        "Build: Local Runtime / DevOps",
+        "Build: Test Automation / Smoke Validation",
+        "Build: Browser QA / Screenshot Verification",
+        "Build: AI Conversation Mining",
+        "Build: API Contract / Payload Design"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 6,
+      "replyOnly": 58,
+      "titleOnly": 0,
+      "threads": 5,
+      "firstRequest": null,
+      "lastRequest": null,
+      "firstReplyOnly": "2026-01-02",
+      "months": {
+        "undated": 6
+      },
+      "patterns": 11,
+      "leading": [
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 5
+        },
+        {
+          "label": "Build: Test Automation / Smoke Validation",
+          "turns": 5
+        },
+        {
+          "label": "Build: Browser QA / Screenshot Verification",
+          "turns": 5
+        },
+        {
+          "label": "Build: AI Conversation Mining",
+          "turns": 2
+        },
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Trellis",
+      "aliases": [
+        "Hapa Trellis"
+      ],
+      "repoId": 1305251244,
+      "directMentionTurns": 30,
+      "reconciledAssociationTurns": 31,
+      "minedSkills": [
+        "Build: Design System / Operator UX",
+        "Build: API Contract / Payload Design",
+        "Build: Schema / Data Modeling",
+        "Build: Data Visualization / Sensemaking UI",
+        "Build: Knowledge Graph Modeling"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 6,
+      "replyOnly": 24,
+      "titleOnly": 1,
+      "threads": 5,
+      "firstRequest": "2026-05-26",
+      "lastRequest": "2026-07-18",
+      "firstReplyOnly": "2026-05-26",
+      "months": {
+        "2026-05": 2,
+        "2026-07": 1,
+        "undated": 3
+      },
+      "patterns": 17,
+      "leading": [
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 2
+        },
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 2
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 2
+        },
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 2
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 2
+        }
+      ]
+    },
+    {
+      "app": "Hapa Agent Registry Node",
+      "aliases": [
+        "Hapa Agent Registry Node"
+      ],
+      "repoId": 1258891439,
+      "directMentionTurns": 32,
+      "reconciledAssociationTurns": 32,
+      "minedSkills": [],
+      "sourceCoverage": "Replies",
+      "requests": 0,
+      "replyOnly": 32,
+      "titleOnly": 0,
+      "threads": 0,
+      "firstRequest": null,
+      "lastRequest": null,
+      "firstReplyOnly": "2026-05-21",
+      "months": {},
+      "patterns": 0,
+      "leading": []
+    },
+    {
+      "app": "Hapa Keys Node",
+      "aliases": [
+        "Hapa Keys Node"
+      ],
+      "repoId": 1258891999,
+      "directMentionTurns": 42,
+      "reconciledAssociationTurns": 46,
+      "minedSkills": [
+        "Build: Design System / Operator UX",
+        "Build: Data Visualization / Sensemaking UI",
+        "Build: Responsive UI / Information Density",
+        "Build: Frontend Dashboard Composition",
+        "Build: Local Runtime / DevOps"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 3,
+      "replyOnly": 39,
+      "titleOnly": 4,
+      "threads": 3,
+      "firstRequest": "2026-05-24",
+      "lastRequest": "2026-05-29",
+      "firstReplyOnly": "2026-05-21",
+      "months": {
+        "2026-05": 3
+      },
+      "patterns": 8,
+      "leading": [
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 2
+        },
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 2
+        },
+        {
+          "label": "Build: Responsive UI / Information Density",
+          "turns": 2
+        },
+        {
+          "label": "Build: Frontend Dashboard Composition",
+          "turns": 2
+        },
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Crypto Node",
+      "aliases": [
+        "Hapa Crypto Node"
+      ],
+      "repoId": 1258891728,
+      "directMentionTurns": 24,
+      "reconciledAssociationTurns": 26,
+      "minedSkills": [],
+      "sourceCoverage": "Replies",
+      "requests": 0,
+      "replyOnly": 24,
+      "titleOnly": 2,
+      "threads": 0,
+      "firstRequest": null,
+      "lastRequest": null,
+      "firstReplyOnly": "2025-07-13",
+      "months": {},
+      "patterns": 0,
+      "leading": []
+    },
+    {
+      "app": "Hapa Janus World Node",
+      "aliases": [
+        "Hapa Janus World Node"
+      ],
+      "repoId": 1258891924,
+      "directMentionTurns": 46,
+      "reconciledAssociationTurns": 54,
+      "minedSkills": [
+        "Build: Local Runtime / DevOps",
+        "Build: API Contract / Payload Design",
+        "Build: Schema / Data Modeling",
+        "Build: Test Automation / Smoke Validation",
+        "Build: Knowledge Graph Modeling"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 2,
+      "replyOnly": 44,
+      "titleOnly": 8,
+      "threads": 2,
+      "firstRequest": "2026-05-29",
+      "lastRequest": "2026-10-07",
+      "firstReplyOnly": "2026-05-21",
+      "months": {
+        "2026-05": 1,
+        "2026-10": 1
+      },
+      "patterns": 8,
+      "leading": [
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 1
+        },
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 1
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 1
+        },
+        {
+          "label": "Build: Test Automation / Smoke Validation",
+          "turns": 1
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Cultivation Suite",
+      "aliases": [
+        "Hapa Cultivation Suite"
+      ],
+      "repoId": 1258893479,
+      "directMentionTurns": 32,
+      "reconciledAssociationTurns": 32,
+      "minedSkills": [
+        "Build: API Contract / Payload Design",
+        "Build: Schema / Data Modeling",
+        "Build: Knowledge Graph Modeling",
+        "Build: Hapa Ecosystem Architecture"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 2,
+      "replyOnly": 30,
+      "titleOnly": 0,
+      "threads": 2,
+      "firstRequest": null,
+      "lastRequest": null,
+      "firstReplyOnly": "2025-12-31",
+      "months": {
+        "undated": 2
+      },
+      "patterns": 4,
+      "leading": [
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 2
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 2
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 2
+        },
+        {
+          "label": "Build: Hapa Ecosystem Architecture",
+          "turns": 2
+        }
+      ]
+    },
+    {
+      "app": "Hapa Spec Scaffold",
+      "aliases": [
+        "Hapa Spec Scaffold"
+      ],
+      "repoId": 1258892848,
+      "directMentionTurns": 15,
+      "reconciledAssociationTurns": 15,
+      "minedSkills": [],
+      "sourceCoverage": "Replies",
+      "requests": 0,
+      "replyOnly": 15,
+      "titleOnly": 0,
+      "threads": 0,
+      "firstRequest": null,
+      "lastRequest": null,
+      "firstReplyOnly": "2026-01-03",
+      "months": {},
+      "patterns": 0,
+      "leading": []
+    },
+    {
+      "app": "Hapa Open Tasks Node",
+      "aliases": [
+        "Hapa Open Tasks Node"
+      ],
+      "repoId": 1258892540,
+      "directMentionTurns": 41,
+      "reconciledAssociationTurns": 45,
+      "minedSkills": [
+        "Build: Local Runtime / DevOps",
+        "Build: API Contract / Payload Design",
+        "Build: Schema / Data Modeling",
+        "Build: Test Automation / Smoke Validation",
+        "Build: Knowledge Graph Modeling"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 2,
+      "replyOnly": 39,
+      "titleOnly": 4,
+      "threads": 2,
+      "firstRequest": "2026-05-29",
+      "lastRequest": "2026-05-29",
+      "firstReplyOnly": "2026-05-21",
+      "months": {
+        "2026-05": 1,
+        "undated": 1
+      },
+      "patterns": 8,
+      "leading": [
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 1
+        },
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 1
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 1
+        },
+        {
+          "label": "Build: Test Automation / Smoke Validation",
+          "turns": 1
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Proto Visualizer",
+      "aliases": [
+        "Hapa Proto Visualizer"
+      ],
+      "repoId": 971209274,
+      "directMentionTurns": 4,
+      "reconciledAssociationTurns": 4,
+      "minedSkills": [
+        "Build: Local Runtime / DevOps",
+        "Build: API Contract / Payload Design",
+        "Build: Schema / Data Modeling",
+        "Build: Test Automation / Smoke Validation",
+        "Build: Knowledge Graph Modeling"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 2,
+      "replyOnly": 2,
+      "titleOnly": 0,
+      "threads": 1,
+      "firstRequest": "2025-04-23",
+      "lastRequest": "2025-04-23",
+      "firstReplyOnly": "2025-04-23",
+      "months": {
+        "2025-04": 2
+      },
+      "patterns": 8,
+      "leading": [
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 1
+        },
+        {
+          "label": "Build: API Contract / Payload Design",
+          "turns": 1
+        },
+        {
+          "label": "Build: Schema / Data Modeling",
+          "turns": 1
+        },
+        {
+          "label": "Build: Test Automation / Smoke Validation",
+          "turns": 1
+        },
+        {
+          "label": "Build: Knowledge Graph Modeling",
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "app": "Hapa Scratchpad",
+      "aliases": [
+        "Hapa Scratchpad"
+      ],
+      "repoId": 959430859,
+      "directMentionTurns": 1,
+      "reconciledAssociationTurns": 1,
+      "minedSkills": [],
+      "sourceCoverage": "Replies",
+      "requests": 0,
+      "replyOnly": 1,
+      "titleOnly": 0,
+      "threads": 0,
+      "firstRequest": null,
+      "lastRequest": null,
+      "firstReplyOnly": "2026-07-17",
+      "months": {},
+      "patterns": 0,
+      "leading": []
+    },
+    {
+      "app": "Hapa Ecosystem Explorer",
+      "aliases": [
+        "Hapa Ecosystem Explorer"
+      ],
+      "repoId": 1477377862,
+      "directMentionTurns": 5,
+      "reconciledAssociationTurns": 5,
+      "minedSkills": [],
+      "sourceCoverage": "Replies",
+      "requests": 0,
+      "replyOnly": 5,
+      "titleOnly": 0,
+      "threads": 0,
+      "firstRequest": null,
+      "lastRequest": null,
+      "firstReplyOnly": "2026-11-30",
+      "months": {},
+      "patterns": 0,
+      "leading": []
+    },
+    {
+      "app": "Hapa Versus",
+      "aliases": [
+        "Hapa Versus"
+      ],
+      "repoId": 1468000013,
+      "directMentionTurns": 84,
+      "reconciledAssociationTurns": 93,
+      "minedSkills": [
+        "Build: Design System / Operator UX",
+        "Build: Data Visualization / Sensemaking UI",
+        "Build: Responsive UI / Information Density",
+        "Build: Frontend Dashboard Composition",
+        "Build: Agent Orchestration"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 20,
+      "replyOnly": 64,
+      "titleOnly": 9,
+      "threads": 10,
+      "firstRequest": "2026-11-22",
+      "lastRequest": "2026-12-12",
+      "firstReplyOnly": "2026-10-04",
+      "months": {
+        "2026-11": 9,
+        "2026-12": 11
+      },
+      "patterns": 29,
+      "leading": [
+        {
+          "label": "Build: Design System / Operator UX",
+          "turns": 10
+        },
+        {
+          "label": "Build: Data Visualization / Sensemaking UI",
+          "turns": 10
+        },
+        {
+          "label": "Build: Responsive UI / Information Density",
+          "turns": 10
+        },
+        {
+          "label": "Build: Frontend Dashboard Composition",
+          "turns": 10
+        },
+        {
+          "label": "Build: Agent Orchestration",
+          "turns": 4
+        }
+      ]
+    },
+    {
+      "app": "Worlds Upon the Wind · Hapa fork",
+      "aliases": [
+        "Worlds Upon the Wind · Hapa fork"
+      ],
+      "repoId": 1367731083,
+      "directMentionTurns": 2,
+      "reconciledAssociationTurns": 2,
+      "minedSkills": [
+        "Build: Local Runtime / DevOps",
+        "Build: Test Automation / Smoke Validation",
+        "Build: Search / Retrieval Engineering",
+        "Build: Browser QA / Screenshot Verification"
+      ],
+      "sourceCoverage": "Requests",
+      "requests": 1,
+      "replyOnly": 1,
+      "titleOnly": 0,
+      "threads": 1,
+      "firstRequest": "2026-09-12",
+      "lastRequest": "2026-09-12",
+      "firstReplyOnly": "2026-11-30",
+      "months": {
+        "2026-09": 1
+      },
+      "patterns": 4,
+      "leading": [
+        {
+          "label": "Build: Local Runtime / DevOps",
+          "turns": 1
+        },
+        {
+          "label": "Build: Test Automation / Smoke Validation",
+          "turns": 1
+        },
+        {
+          "label": "Build: Search / Retrieval Engineering",
+          "turns": 1
+        },
+        {
+          "label": "Build: Browser QA / Screenshot Verification",
+          "turns": 1
+        }
+      ]
+    }
   ]
 }
