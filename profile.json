@@ -7,7 +7,7 @@
       "CJ Wong",
       "Calder C.J. Wong"
     ],
-    "headline": "AI-Native Platform & Technical Product Leader",
+    "headline": "Building Hapa with AI agents",
     "location": "Seattle, Washington, United States",
     "contact": {
       "email": "cjwong25@gmail.com",
@@ -16,7 +16,7 @@
     }
   },
   "positioning": {
-    "summary": "Product leader connecting agent capabilities, APIs, data, governance, vendor integrations, and operational workflows. Production background includes Amazon, BECU, startups, commerce, digital banking, Open Banking, supply chain, and consumer experiences. Recent Hapa work explores reusable human-agent memory, context, modular capability, observability, evaluation, provenance, and approval patterns.",
+    "summary": "Calder Wong works with AI agents on Hapa, a collection of tools for making games, writing and keeping a shared record of what people learn. His work includes defining what to build, designing how the tools fit together and checking results against the original request.",
     "engagements": [
       "leadership role",
       "consulting",
@@ -71,5 +71,219 @@
     "record": "./contributions.json",
     "projects": "./github-portfolio.json",
     "counting": "./docs/COUNTS.md"
+  },
+  "practice": {
+    "basis": "The examples pair dated requests in Second Brain with project revisions. A pattern summarizes requests across a project. Each reading question is an editorial link by subject between a book and a decision. The source record doesn’t tell us what inspired the decision.",
+    "keys": "Join contributions.decisionTrail by date and repoId, github-portfolio.projects and hapa-app-turn-skill-layer.entries by repoId, hapa-skill-codex.skills by exact label and public-media-catalog.items by book.id.",
+    "examples": [
+      {
+        "date": "2025-04-20",
+        "repoId": 1258875643,
+        "skill": "Information architecture",
+        "pattern": "Build: Hapa Ecosystem Architecture",
+        "title": "Give different tools a common starting point",
+        "example": "When each app explains itself differently, a newcomer has to learn where to start all over again. Calder asked for a shared protocol. Node Space puts the tools and their instructions in one directory.",
+        "book": {
+          "id": "reading:580",
+          "title": "Information Architecture for the World Wide Web: Designing Large-Scale Web Sites",
+          "creator": "Morville",
+          "short": "Information Architecture for the World Wide Web"
+        },
+        "question": "How should a directory group tools so someone can find the right one without knowing its name?",
+        "shelf": "Design"
+      },
+      {
+        "date": "2025-05-15",
+        "repoId": 1305251097,
+        "skill": "Character design",
+        "pattern": "Build: Responsive UI / Information Density",
+        "title": "Keep a character recognizable when the model changes",
+        "example": "Calder wanted different AI models to speak for the same character. In Avatar Builder, the portrait, voice and personality belong to the character record. A model can change without a new character design.",
+        "book": {
+          "id": "reading:347",
+          "title": "Getting Into Character: Seven Secrets A Novelist Can Learn From Actors",
+          "creator": "Collins",
+          "short": "Getting Into Character"
+        },
+        "question": "Which traits make a character recognizable across performances?",
+        "shelf": "Story and language"
+      },
+      {
+        "date": "2026-05-21",
+        "repoId": 1123181480,
+        "skill": "Interface design",
+        "pattern": "Build: Design System / Operator UX",
+        "title": "Follow one Card across two screens",
+        "example": "Calder noticed that the same Hapa Card looked different in the wiki and in the app. He asked for the Card to carry its presentation with it. Dev Proto shows how a useful reply becomes a Card. Matching the two displays was the design goal.",
+        "book": {
+          "id": "reading:526",
+          "title": "Implementing Responsive Design: Building sites for an anywhere, everywhere web",
+          "creator": "Kadlec",
+          "short": "Implementing Responsive Design"
+        },
+        "question": "What should stay recognizable when content moves between screens?",
+        "shelf": "Design"
+      },
+      {
+        "date": "2026-05-26",
+        "repoId": 1305251138,
+        "skill": "Data modeling",
+        "pattern": "Build: Schema / Data Modeling",
+        "title": "Separate what went in from what came out",
+        "example": "Calder asked Second Brain to distinguish learning from creation. One exchange can include a pasted document, a question and several replies. Counting all those words as writing would overstate his contribution. The chart separates what he supplied from what the AI returned.",
+        "book": {
+          "id": "reading:410",
+          "title": "Data Science for Business: What You Need to Know about Data Mining and Data-Analytic Thinking",
+          "creator": "Provost",
+          "short": "Data Science for Business"
+        },
+        "question": "What does a word count measure when people and software both contribute text?",
+        "shelf": "Decisions and data"
+      },
+      {
+        "date": "2026-05-31",
+        "repoId": 1258876053,
+        "skill": "Workflow design",
+        "pattern": "Build: API Contract / Payload Design",
+        "title": "See several projects without copying their task lists",
+        "example": "Calder wanted a single view of work across projects. Quest Keeper brings boards together while each project keeps its own task history. A reviewer can follow a status back to the project that recorded it.",
+        "book": {
+          "id": "reading:724",
+          "title": "The Art of Product Management: Lessons from a Silicon Valley Innovator",
+          "creator": "Mironov",
+          "short": "The Art of Product Management"
+        },
+        "question": "Which decisions need a view across projects, and which belong on one team’s board?",
+        "shelf": "Decisions and data"
+      },
+      {
+        "date": "2026-06-11",
+        "repoId": 1305251097,
+        "skill": "Visual organization",
+        "pattern": "Build: Frontend Dashboard Composition",
+        "title": "Bring a character’s media into one workspace",
+        "example": "A portrait alone leaves out how a character sounds and behaves. Calder asked for a place to assemble those parts. Avatar Builder groups the portrait, music, voice and behavior around the same character.",
+        "book": {
+          "id": "reading:466",
+          "title": "slide:ology: The Art and Science of Presentation Design",
+          "creator": "Duarte",
+          "short": "slide:ology"
+        },
+        "question": "What should viewers see together when comparing several parts of a design?",
+        "shelf": "Design"
+      },
+      {
+        "date": "2026-06-29",
+        "repoId": 1305251195,
+        "skill": "Test design",
+        "pattern": "Build: Test Automation / Smoke Validation",
+        "title": "Check a room invitation from the guest’s side",
+        "example": "Calder asked how to test whether someone could join a table. Roomlet gives the guest a separate way in. The useful check is whether the guest can join the invited Tarot table without running the host’s authoring tools.",
+        "book": {
+          "id": "reading:438",
+          "title": "The Lean Startup",
+          "creator": "Ries",
+          "short": "The Lean Startup"
+        },
+        "question": "What is the smallest test that shows a guest can take part?",
+        "shelf": "Decisions and data"
+      },
+      {
+        "date": "2026-07-15",
+        "repoId": 1305223888,
+        "skill": "Language and context",
+        "pattern": "Build: Semantic Enrichment / Metadata Mining",
+        "title": "Keep an expression with the scene that gives it meaning",
+        "example": "Calder asked how Hapa Language could connect to the other tools. Its Meaning Cards keep an expression, its interpretation and the scene together. A learner can revisit who used the expression and when it made sense.",
+        "book": {
+          "id": "reading:284",
+          "title": "Living Language Korean, Complete Edition: Beginner through advanced course, including 3 coursebooks, 9 audio CDs, Korean reading & writing guide, and free online learning",
+          "creator": "Living Language",
+          "short": "Living Language Korean"
+        },
+        "question": "What would a learner lose if a phrase were saved with only one translation?",
+        "shelf": "Story and language"
+      },
+      {
+        "date": "2026-08-06",
+        "repoId": 1328170781,
+        "skill": "Evidence design",
+        "pattern": "Build: Data Visualization / Sensemaking UI",
+        "title": "Make a claim traceable to the work",
+        "example": "Calder asked for an interactive résumé. On this page a reader can choose a skill, see how often it appears in requests and open the source for a related project. The request explains the problem. The revision shows what was built.",
+        "book": {
+          "id": "reading:471",
+          "title": "Show Your Work!: 10 Ways to Share Your Creativity and Get Discovered",
+          "creator": "Kleon",
+          "short": "Show Your Work!"
+        },
+        "question": "What can a reader learn from a work in progress that a finished description leaves out?",
+        "shelf": "Design"
+      },
+      {
+        "date": "2026-10-04",
+        "repoId": 1486522117,
+        "skill": "Editing and continuity",
+        "pattern": "Build: Worldbuilding / Lore Taxonomy",
+        "title": "Compare a rewrite without losing the original scene",
+        "example": "Calder brought Writers’ Room and Wisdom Studio into one editing process. Writers’ Room holds the draft. Wisdom Studio helps compare changes against the passage they affect, leaving the author to choose what to keep.",
+        "book": {
+          "id": "reading:134",
+          "title": "A Game of Thrones (A Song of Ice and Fire, #1)",
+          "creator": "Martin",
+          "short": "A Game of Thrones"
+        },
+        "question": "When a story follows several characters, which details must survive a change of viewpoint?",
+        "shelf": "Story and language"
+      },
+      {
+        "date": "2026-11-26",
+        "repoId": 1468000013,
+        "skill": "Interaction design",
+        "pattern": "Build: Design System / Operator UX",
+        "title": "Distinguish finding a game from playing one",
+        "example": "Calder asked how players could find each other for a match. Hapa Versus shows a playable board and a record of the moves. Finding a second player is a separate interaction that the board alone cannot demonstrate.",
+        "book": {
+          "id": "reading:319",
+          "title": "Ready Player One (Ready Player One, #1)",
+          "creator": "Cline",
+          "short": "Ready Player One"
+        },
+        "question": "How would someone enter a shared world and find another player?",
+        "shelf": "Story and language"
+      },
+      {
+        "date": "2026-12-12",
+        "repoId": 1468501350,
+        "skill": "System boundaries",
+        "pattern": "Build: Agent Orchestration",
+        "title": "Decide what a character remembers between matches",
+        "example": "Calder asked how two game characters could remember each other. That question divides the work among three tools. Avatar Builder defines the character, Harness runs a turn, and Second Brain keeps the memories that can carry into another game.",
+        "book": {
+          "id": "reading:142",
+          "title": "Mother of Learning: ARC 1",
+          "creator": "Kurmaic",
+          "short": "Mother of Learning"
+        },
+        "question": "If the same scene plays out again, which experiences should change the character’s next decision?",
+        "shelf": "Story and language"
+      },
+      {
+        "date": "2026-12-13",
+        "repoId": 1328170781,
+        "skill": "Measurement",
+        "pattern": "Build: Data Visualization / Sensemaking UI",
+        "title": "Record a baseline before a second person joins",
+        "example": "Calder asked how much work he and the AI agents had done together. A count of every message would include automated jobs. This edition counts paired personal exchanges separately and keeps the larger archive available for comparison.",
+        "book": {
+          "id": "reading:8",
+          "title": "Mining the Social Web: Data Mining Facebook, Twitter, LinkedIn, Google+, GitHub, and More",
+          "creator": "Russell",
+          "short": "Mining the Social Web"
+        },
+        "question": "How do you distinguish one person’s activity from the activity of a whole network?",
+        "shelf": "Decisions and data"
+      }
+    ]
   }
 }

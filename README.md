@@ -2,32 +2,16 @@
 
 [Open the live GitHub Pages demo](https://calderwong.github.io/hapa-living-resume/)
 
-## How Calder built Hapa
+## Explore the work behind Hapa
 
-[Read the founding record](index.html#contribution) or [explore the project history](index.html#builds). The opening screen separates words supplied and returned, learning activity, Hapa Cards, skill patterns and distinct tools. Use the dates to trace a request to a project, then open the source revision or release. The original character sheet, career history and learning catalog follow.
+[Skills in practice](index.html#practice) starts with a decision Calder made while working with AI agents. Use the selector to follow a different example. Each one links a dated request in Second Brain to a project, its source revision, a repeated skill and a book on the same topic.
 
-For agents, start with [the contribution record](contributions.json) and [counting and refresh guide](docs/COUNTS.md). The [discovery index](agent-discovery.json) links the remaining resources.
+- [Activity](index.html#contribution) separates personal turns, words supplied, visible replies, learning history, Cards and nodes.
+- [Projects](index.html#builds) keeps the same search, filters and page when you switch between history and gallery.
+- [Skills](index.html#skills) starts with patterns in Calder’s own turns. [Reading and media](index.html#knowledge) connects titles to examples and includes the catalog.
+- [Character Sheet](index.html#character-sheet-top), [design stories](index.html#architecture-timeline) and [work history](index.html#career) retain the detailed background.
 
-## Professional profile
-
-Hapa Living Resume is a public prototype that combines a living résumé, portfolio, Skill Codex, Proof Map, Hapa ecosystem timeline, and an agent-readable discovery surface. The live demo is based on Calder Wong: his professional experience, public Hapa work, and the knowledge-to-practice loop behind them. It is designed for people—recruiters, collaborators, and hiring teams—while also giving search and recruiting agents structured, source-aware paths through the same story.
-
-The larger purpose is a reusable scaffold for agent-readable professional context. An agent should be able to understand not only what a person has done, but the knowledge that informed the work, the decisions and patterns that emerged, the evidence behind claims, and how those capabilities were applied in practice. Calder’s site is the first working example, not a claim that every person’s story can be inferred automatically.
-
-## Why it exists
-
-Traditional résumés flatten a person’s work into a short, static document. This project explores a more useful alternative: a navigable, evidence-aware profile that can show experience, the knowledge that informed it, the reusable patterns mined from it, and the prototypes that carry those patterns forward.
-
-It also demonstrates the Hapa method: capture human-agent work, attach it to knowledge and results, compress repeatable learning into Cards and skills, and reuse those capabilities in the next build. The site is therefore both Calder Wong’s professional portfolio and a working public example of a scaffold that could help agents reason responsibly about other people’s experience over time.
-
-## What’s included
-
-- An overview connecting knowledge, experience, and reusable wisdom in a compounding flywheel.
-- A character-sheet style dossier with linked skills, capabilities, evidence, and current work.
-- A complete, filterable Skill Codex and Hapa ecosystem inventory.
-- An architecture timeline, build journal, and public-safe evidence stories for nodes and skills.
-- A Second Brain knowledge dashboard and searchable public media catalog.
-- Structured discovery resources for conventional crawlers and agent-based research.
+The page is a public prototype for a living record of collaboration. Agents can follow the same examples in [profile.json](profile.json), use [contributions.json](contributions.json) for totals and dates, and consult the [counting guide](docs/COUNTS.md) for joins and refresh instructions.
 
 ## Evidence and privacy boundaries
 
@@ -35,7 +19,6 @@ This is a public-safe projection, not a data dump. It deliberately distinguishes
 
 ## Explore
 
-- [Live demo](https://calderwong.github.io/hapa-living-resume/)
 - [GitHub profile](https://github.com/calderwong)
 - [Hapa Node Atlas](https://calderwong.github.io/hapa-node-atlas/)
 

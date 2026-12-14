@@ -65,7 +65,13 @@ const checks = [
   ['retrieval taxonomy has bounded proof mappings', Array.isArray(retrievalTaxonomy.terms) && retrievalTaxonomy.terms.every((term) => term.labels?.length && term.proof?.length && term.caveat)],
   ['dense catalog has direct pagination', html.includes('id="media-catalog-page"') && html.includes('id="media-catalog-prev"') && html.includes('id="media-catalog-next"')],
   ['large catalog is deferred', html.includes("IntersectionObserver' in window") && html.includes("observer.observe($('#media-catalog'))")],
-  ['professional proof is clear in the first view', html.includes('Proof at a glance · production outcomes and prototypes are labeled separately below')],
+  ['practice before professional history', html.includes('id="practice"') && html.indexOf('id="practice"') < html.indexOf('id="career"') && html.includes('id="experience"')],
+  ['skills and reading have navigable evidence', JSON.parse(profile).practice.examples.every(x=>x.pattern && x.book.id && x.repoId) && html.includes('id="reading-paths"')],
+  ['current profile mirrors personal counts', ['aiTurns','minedSkills','nodes','publicReposMapped'].every(k=>{
+    const {profile:{snapshot}} = JSON.parse(html.split('id="calder-profile-data">')[1].split('</script>')[0]);
+    const c=JSON.parse(html.split('id="founder-record" type="application/json">')[1].split('</script>')[0])['contributions.json'];
+    return snapshot[k] === ({aiTurns:c.conversations.totals.exchanges,minedSkills:c.skills.personal,nodes:c.ecosystem.nodes,publicReposMapped:c.ecosystem.publicProjects})[k];
+  })],
   ['robots sitemap', robots.includes(`Sitemap: ${site}sitemap.xml`)],
   ['profile sitemap entry', sitemap.includes(`<loc>${site}</loc>`)],
   ['case-study sitemap entry', sitemap.includes(`<loc>${site}case-studies/cardapp-prototype/</loc>`)],

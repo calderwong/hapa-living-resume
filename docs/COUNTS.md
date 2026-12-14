@@ -35,6 +35,12 @@ The [learning records](../knowledge-dashboard.json) cover 31,804 recorded activi
 
 The latest accessible YouTube history reaches July 26, 2026. Audible, Prime Video and Goodreads reach May 26, 2026. The [earlier catalog](../public-media-catalog.json) has its own August publication scope and includes saved material. Keep its 25,809 entries and the older library-length model in `catalogEdition` distinct from recorded activity. Counts do not measure completion, comprehension or retention.
 
+## How the skills and reading examples work
+
+[Skills in practice](../index.html#practice) and [Books and decisions](../index.html#knowledge) use the same examples in [profile.json](../profile.json). A decision summarizes a dated request. Its project has a source revision and a pattern that recurs in the project’s requests. The project count covers the whole project. One decision need not account for every occurrence of that pattern.
+
+Each example pairs a book in the public catalog with a decision on a related subject. A reading question is editorial. It does not establish that Calder learned a particular skill from that book. The title catalog has broader coverage than the history of reading activity.
+
 ## How an agent can use this edition
 
 1. Start with [contributions.json](../contributions.json). Read `asOf`, `measuredUtc`, `scope`, `definitions` and `sources`. Group `calendar` by `month` or `platform` for paired words and turns. For distinct conversations use the provided total. A conversation can span years.
@@ -43,11 +49,15 @@ The latest accessible YouTube history reaches July 26, 2026. Audible, Prime Vide
 4. In the browser, use `CalderResume.readResource('profile://calder/contributions')`. The resources `decisions`, `project-mentions`, `portfolio` and `skill-patterns` at the same prefix return the matching lists. Earlier career and profile resources remain available.
 5. Source-counting conventions are in [the claim ledger](../CLAIMS.md). Named work history stays attributed to Calder. The June character sheet and August registry preserve what their authors could see then.
 
+To reproduce an example, join its date and numeric repository ID to the decision, its exact pattern to the skill label and its book ID to the title record. For example, [the decision on separating inputs from outputs](../index.html#practice-2026-05-26) links to Second Brain, a schema design pattern and *Data Science for Business*.
+
 ## Refresh the living record
 
 Start with the owner's current Second Brain. Ingest available new turns and run the skills, lineage, search and measurement flows before assembling an edition. Use the owner’s [collection procedure](https://github.com/calderwong/hapa-second-brain-node/blob/31262e1675ea4e93cfa9e764bfc27f98c24f225d/docs/CONTRIBUTION_REFRESH.md) for local checks. Keep the earlier contributor boundary and any later human contributions distinct.
 
 Refresh public repository metadata from the registered projects. Reconcile exact identities with the Constellations editor. Review the proposed public aggregates, dated decision summaries and project links before adopting the six data files in this repository. Names, original turns, local paths, private repository metadata and account histories from private sources require separate consideration. Publish only the permitted projections.
+
+Keep the character sheet’s current source window and family list aligned with personal patterns. Earlier totals belong only in its dated historical editions. Add an example and check its project, book and pattern when extending the decision trail. The assembler rejects unmatched records. It builds the page from the dated data and the founder and evidence scripts and styles. Update the in-page and machine-readable explanations together.
 
 From the checkout, run
 

@@ -1,14 +1,88 @@
 {
   "name": "Hapa Character Sheet — Calder Foundation Projection",
-  "status": "public-safe derived snapshot; not a live employer or production metric feed",
-  "sourceWindow": {"generatedAt": "2026-06-03", "turns": 6106, "skills": 126, "skillFamilies": 10, "hapaNodes": 109, "capabilities": 218},
+  "status": "Personal requests and mapped projects in the dated Second Brain record.",
+  "sourceWindow": {
+    "generatedAt": "2026-12-13",
+    "turns": 9609,
+    "skills": 424,
+    "skillFamilies": 15,
+    "hapaNodes": 138,
+    "publicProjects": 58,
+    "wikiCards": 11220,
+    "capabilityBridges": 14706
+  },
   "modes": [
-    {"name":"Public Resume","purpose":"Curated professional claims and proof links."},
-    {"name":"Skill Codex","purpose":"Skill cards connected to evidence and related tools."},
-    {"name":"Proof Map","purpose":"Lineage from source material through turns, skills, nodes, and results."},
-    {"name":"Agent Dossier","purpose":"Redaction-safe context for collaborators."}
+    {
+      "name": "Public Resume",
+      "purpose": "Curated professional claims and proof links."
+    },
+    {
+      "name": "Skill Codex",
+      "purpose": "Skill cards connected to evidence and related tools."
+    },
+    {
+      "name": "Proof Map",
+      "purpose": "Lineage from source material through turns, skills, nodes, and results."
+    },
+    {
+      "name": "Agent Dossier",
+      "purpose": "Redaction-safe context for collaborators."
+    }
   ],
-  "skillFamilies": ["Agent Systems","Knowledge Architecture","Data Engineering","Data Operations","Product Engineering","Integrity and Provenance","Search and Retrieval","Runtime and DevOps","Operator UX","Quality and Evaluation"],
-  "evidencePolicy":"The Character Sheet compiles private-source evidence into a curated projection. It does not expose private corpus contents, paths, credentials, or sensitive operational data. Retain its derived and dated status whenever using its counts or rankings.",
-  "publicSurface":"https://calderwong.github.io/hapa-node-atlas/nodes/character-sheet/index.html#presentation"
+  "skillFamilies": [
+    "agent systems",
+    "ai collaboration",
+    "data engineering",
+    "data operations",
+    "design system",
+    "hapa curation",
+    "integrity",
+    "knowledge architecture",
+    "media production",
+    "music production",
+    "product engineering",
+    "quality",
+    "retrieval",
+    "runtime",
+    "simulation"
+  ],
+  "evidencePolicy": "The Character Sheet compiles private-source evidence into a curated projection. It does not expose private corpus contents, paths, credentials, or sensitive operational data. Retain its derived and dated status whenever using its counts or rankings.",
+  "publicSurface": "https://calderwong.github.io/hapa-node-atlas/nodes/character-sheet/index.html#presentation",
+  "historicalEditions": [
+    {
+      "sourceWindow": {
+        "generatedAt": "2026-06-03",
+        "turns": 6106,
+        "skills": 126,
+        "skillFamilies": 10,
+        "hapaNodes": 109,
+        "capabilities": 218
+      },
+      "skillFamilies": [
+        "Agent Systems",
+        "Knowledge Architecture",
+        "Data Engineering",
+        "Data Operations",
+        "Product Engineering",
+        "Integrity and Provenance",
+        "Search and Retrieval",
+        "Runtime and DevOps",
+        "Operator UX",
+        "Quality and Evaluation"
+      ],
+      "profileSnapshot": {
+        "asOf": "2026-06-04",
+        "aiTurns": 6106,
+        "minedSkills": 126,
+        "nodes": 109,
+        "capabilityBridges": 11658,
+        "mediaJobs": 1055,
+        "boardTasks": 39,
+        "timelineEvents": 132784,
+        "publicReposMapped": 50,
+        "kanbanBoardsIndexed": 57,
+        "liveEmbeds": 4
+      }
+    }
+  ]
 }

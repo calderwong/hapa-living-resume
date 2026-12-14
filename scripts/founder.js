@@ -105,22 +105,18 @@
       +table('Imported learning activity',['Source','Recorded events','Distinct titles','Words estimated','Through'],Object.entries(learning.channels).map(([k,c])=>[name(k),n(c.events),n(c.uniqueItems),n(c.modeledWords),date(c.importThrough)]),['All sources',n(l.events),n(l.uniqueItems),n(l.modeledWords),''])
       +pair(large(l.events,'recorded events across '+n(l.uniqueItems)+' distinct titles. Repeat watches, reads or listens account for '+n(l.repeatEvents)+' events.'),large(l.modeledWords,'estimated words across '+n(l.estimatedItems)+' distinct titles. This overlaps the transcripts. '+n(l.uniqueItems-l.estimatedItems)+' titles have no length estimate.'))
       +note('A watch entry can cover only part of a video. Counts describe the material in the library. They cannot measure attention or retention. Dates mark each source’s latest available import.')
-      +links(link('#knowledge','Read the topic breakdown ↓'),link('#media-catalog','Browse the original title catalog ↓'),link('./knowledge-dashboard.json','Learning data'))
+      +links(link('#knowledge','Reading and media ↓'),link('#media-catalog','Browse the original title catalog ↓'),link('./knowledge-dashboard.json','Learning data'))
   }
   function memory() {
     return heading('How does Hapa keep a record?', 'A Hapa Card is a piece of information an app can read, display or pass to another app. Second Brain saves a conversation turn and its source together. The wiki keeps its own library of Cards that describe people, projects, methods and ideas.')
       +pair(large(cards.wikiCards,'current Hapa Cards in the wiki. The index also includes '+n(cards.skillCards)+' skill Cards, '+n(cards.protocolCards)+' protocol records and '+n(cards.retainedPaths)+' retained earlier paths. Together that makes '+n(cards.indexed)+' indexed records.'),large(cards.turnCards,'Turn Cards in Second Brain, one per recorded exchange. '+n(cards.personalTurnCards)+' of these belong to the personal count.'))
       +'<p class="cr-intro-text">'+n(cards.wisdomSelection)+' selected examples collect lessons for later use. A single exchange can inform a skill or a wiki Card, so adding all the libraries would double count work.</p>'
-      +links('<button data-insight="skills">How turns become skills ↗</button>',link('#proof','Explore the Proof Map ↓'),link(z.sources.secondBrain,'Second Brain source'))
+      +links('<button data-insight="skills">How turns become skills ↗</button>',link('#proof','Follow the evidence ↓'),link(z.sources.secondBrain,'Second Brain source'))
   }
   function practice() {
-    const personal=codex.filter(x=>x.personal).sort((x,y)=>y.personalThreads-x.personalThreads||y.personal-x.personal)
     return heading('What does a skill mean here?', 'The miner groups requests by what Calder wanted to do and what he worked on. It can recognize several skills in the same turn. A pattern repeated in different conversations helps show which kinds of work kept coming back.')
       +pair(large(skills.personal,'patterns linked to '+n(skills.personalExamples)+' examples in Calder’s exchanges. '+n(skills.repeatPersonal)+' appear in multiple turns and '+n(skills.crossConversation)+' recur across conversations.'),large(skills.archive,'patterns across the full archive. '+n(skills.repeatedAcrossArchive)+' recur in multiple turns. The '+n(skills.masterSkills)+' broader skill guides are maintained separately.'))
-      +'<div class="cr-margin"><h4>Most widely repeated work</h4></div>'
-      +table('Work repeated across conversations',['Action and subject','Conversations','Turns'],personal.slice(0,7).map(p=>['<button data-find-pattern="'+e(p.label)+'">'+e(p.label)+'</button>',n(p.personalThreads),n(p.personal)]))
-      +note('Open a row to find it in the Skill Codex. These counts show the work requested. They do not assign a proficiency level.')
-      +links(link('#complete-skill-codex','Browse all '+n(skills.archive)+' patterns ↓'),link('./hapa-skill-codex.json','Skill data'))
+      +links(link('#practice','Follow a decision ↓'),link('#complete-skill-codex','Explore the skill index ↓'),link('./hapa-skill-codex.json','Skill data'))
   }
   function nodes() {
     return heading('What did the work produce?', 'A node is an app or service that does a distinct job. The map groups the tools by what they do. A shared concept, a character or a second copy of an app can help explain the system without adding another node.')
@@ -135,8 +131,9 @@
       +links(link('./contributions.json','Contribution data'),link('./docs/COUNTS.md','Counting guide'),link(z.sources.secondBrain,'Collection tools'),link(z.sources.publicRegistry,'Directory source'))
   }
   const views={turns,learning:media,cards:memory,skills:practice,nodes,method:methods}
-  function move(target){ target.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'}) }
+  function move(target){ window.revealSection?.(target);target.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'}) }
   function panel(section,jump) {
+    element('cr-inspector').hidden=false
     currentPanel=section
     const dest=element('cr-explain')
     document.querySelectorAll('#cr-inspector button[data-insight],.cr-track button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.insight===section))
@@ -157,25 +154,41 @@
     }
   })
 
+  element('cr-close').onclick=()=>{
+    element('cr-inspector').hidden=true
+    const active=document.querySelector('.cr-track [aria-pressed=true]') || document.querySelector('.cr-spread [data-insight]')
+    active?.focus({preventScroll:true})
+    document.querySelectorAll('.cr-track button').forEach(b=>b.setAttribute('aria-pressed','false'))
+    move(document.querySelector('.cr-track'))
+  }
   const trail=z.decisionTrail
-  let step=0, page=0, pageSize=7
+  const examples=data('profile').practice.examples
+  const cases=trail.map(d=>examples.find(x=>d.date===x.date&&d.repoId===x.repoId))
+  const gallery=element('portfolio')
+  element('cr-gallery-slot').append(gallery)
+  let grid=false
+  let step=0, page=0, pageSize=6
   const search=element('cr-search'), filter=element('cr-evidence'), order=element('cr-sort')
   const hitLabel = x => x.requests ? n(x.requests)+(x.requests===1?' request':' requests') : x.replyOnly?'Replies only':x.titleOnly?'Title only':'Project records'
   function trailView(id,focus=false) {
     step=(id+trail.length)%trail.length
     const d=trail[step],p=projects.find(x=>x.repoId===d.repoId)
+    const c=cases[step]
+    const linked=work.get(d.repoId).leading.find(v=>v.label===c.pattern)
+    const pattern=codex.find(v=>v.label===c.pattern)
+    const b=c.book
     element('cr-trail').innerHTML =
-      '<div class="cr-stage"><div class="cr-left"><span class="cr-tag">Calder’s direction · '+date(d.date)+'</span><h3>'+e(d.title)+'</h3><p>'+e(d.detail)+'</p>'+
-      '<div class="cr-step"><button data-step="'+(step-1)+'" aria-label="Previous decision">← Back</button><span class="cr-caption">'+(step+1)+' / '+trail.length+'</span><button data-step="'+(step+1)+'" aria-label="Next decision">Next →</button></div></div>'+
-      '<div class="cr-right"><span class="cr-tag">Related project</span><h3>'+e(p.name)+'</h3><p>'+e(p.desc)+'</p>'+
-      links('<button data-project="'+p.repoId+'">See the record ↓</button>',link(p.proof,'View revision'))+
-      note('Source checked at '+e(p.sourceCommit.slice(0,8))+' · '+date(p.sourceDate))+'</div></div>'+
-      '<div class="cr-dates" role="group" aria-label="Choose a dated decision">'+trail.map((x,i)=>'<button aria-label="'+e(date(x.date)+' · '+x.title)+'" title="'+e(x.title)+'" aria-pressed="'+(i===step)+'" data-step="'+i+'">'+date(x.date,{month:'short',day:'numeric'})+'<span>'+x.date.slice(0,4)+'</span></button>').join('')+'</div>'+
-      note('These are summaries of dated requests in Second Brain. The linked revisions show the work at the time of this review.')
-    const pick=element('cr-trail').querySelector('button[aria-pressed="true"]')
-    const strip=pick.parentElement
-    strip.scrollLeft = pick.getBoundingClientRect().left-strip.getBoundingClientRect().left-strip.clientWidth/2+pick.offsetWidth/2
-    if(focus)element('cr-trail').querySelector(focus==='arrow'?'.cr-step [aria-label="Next decision"]':focus==='back'?'.cr-step [aria-label="Previous decision"]':'button[aria-pressed="true"]').focus({preventScroll:true})
+      '<div class="skill-pick"><label for="practice-picker">Explore a skill</label><select id="practice-picker">'+
+      cases.map((x,i)=>'<option value="'+i+'" '+(step===i?'selected':'')+'>'+e(x.skill)+'</option>').join('')+'</select>'+
+      '<div class="cr-step"><button data-step="'+(step-1)+'" aria-label="Previous decision">←</button><span class="cr-caption">'+(step+1)+' / '+trail.length+'</span><button data-step="'+(step+1)+'" aria-label="Next decision">→</button></div></div>'+
+      '<div class="cr-stage"><div class="cr-left" aria-live="polite" aria-atomic="true"><span class="cr-tag">'+e(p.name)+' · '+date(d.date)+'</span><h3>'+e(c.title)+'</h3><p>'+e(c.example)+'</p>'+
+      links('<button data-project="'+p.repoId+'">Project history</button>',link(p.proof,'View revision'))+'</div>'+
+      '<div class="cr-right"><span class="cr-tag">Related reading</span><h3>'+e(b.short)+'</h3><p>'+e(c.question)+'</p>'+
+      links('<button data-book="'+e(b.id)+'">Find the book ↓</button>')+'</div></div>'+
+      '<div class="cr-thread"><span>'+n(linked.turns)+' project requests match </span><button data-find-pattern="'+e(c.pattern)+'">'+e(pattern.topic)+'</button><span> · '+n(pattern.personalThreads)+' conversations include this pattern overall</span></div>'+
+      '<details class="cr-original"><summary>Decision and reading sources</summary><p><strong>'+e(d.title)+'</strong> · '+e(d.detail)+'</p><p>Request summarized from Second Brain. Linked revision '+link(p.proof,p.sourceCommit.slice(0,8))+' from '+date(p.sourceDate)+'.</p><p>'+e(b.title)+' · '+e(b.creator)+'. The reading question connects the topics. The record doesn’t establish what inspired the decision.</p><a href="#practice-'+e(d.date)+'">Link to this example</a></details>'
+    element('practice-picker').onchange=ev=>trailView(Number(ev.target.value),'menu')
+    if(focus)element('cr-trail').querySelector(focus==='arrow'?'.cr-step [aria-label="Next decision"]':focus==='back'?'.cr-step [aria-label="Previous decision"]':'#practice-picker').focus({preventScroll:true})
   }
   function story(i) {
     const story=chapters.find(c=>c.order===i)
@@ -195,15 +208,17 @@
     proof.push(['On GitHub','Repository created <time>'+date(p.repositoryCreated)+'</time>. Latest checked revision '+link(p.proof,p.sourceCommit.slice(0,10))+' on <time>'+date(p.sourceDate)+'</time>.'])
     if(p.releases.length)proof.push(['Recorded releases',p.releases.map(r=>'<div><time>'+date(r.at)+'</time> · '+(r.prerelease?'Prerelease ':'Release ')+link(r.url,r.tag)+'</div>').join('')])
     if(x.leading.length)proof.push(['Skills in requests',n(x.patterns)+' patterns. Select one to see where else it appears.<div class="cr-links-list">'+x.leading.map(s=>'<button data-find-pattern="'+e(s.label)+'">'+e(s.label)+' ('+n(s.turns)+')</button>').join('')+'</div>'])
+    const related=x.minedSkills.filter(label=>!x.leading.some(v=>v.label===label))
+    if(related.length)proof.push(['Other indexed skills',related.map(label=>'<button data-find-pattern="'+e(label)+'">'+e(label)+'</button>').join(' ')])
     const openMap=window.hapaAtlasAvailable?'<button data-atlas="repo" data-repo="'+p.repoId+'">Find on the map ↗</button>':''
-    return '<details id="record-'+p.repoId+'"><summary><div><strong>'+e(p.name)+'</strong><small>'+e(p.desc)+'</small></div><div class="cr-provenance">'+hitLabel(x)+'<small>'+e(p.classification)+' · '+e(p.sourceDate)+'</small></div></summary><div class="cr-detail">'+glossary(proof)+links(openMap,link(p.source,'GitHub repository'),p.demo&&p.source!==p.demo?link(p.demo,'Project page'):'',link('#'+(document.querySelector('#portfolio [data-repo-id="'+p.repoId+'"]')?.id||'portfolio'),'Portfolio entry ↓'))+'</div></details>'
+    return '<details id="record-'+p.repoId+'"><summary><div><strong>'+e(p.name)+'</strong><small>'+e(p.desc)+'</small></div><div class="cr-provenance">'+hitLabel(x)+'<small>'+e(p.classification)+' · '+e(p.sourceDate)+'</small></div></summary><div class="cr-detail">'+glossary(proof)+links(openMap,link(p.source,'GitHub repository'),p.demo&&p.source!==p.demo?link(p.demo,'Project page'):'','<button data-gallery="'+p.repoId+'">Gallery entry ↗</button>')+'</div></details>'
   }
   function matching() {
     const q=search.value.trim().toLowerCase().split(/\s+/)
     return projects.filter(p=>{
       const x=work.get(p.repoId)
       const status={all:true,requests:x.requests>0,replies:!x.requests&&x.replyOnly>0,source:!x.requests&&!x.replyOnly,release:p.releases.length>0,chapters:p.chapters.length>0}
-      const text=[p.name,p.id,p.repoId,p.type,p.family,p.classification,p.desc,p.source,...x.aliases,...x.minedSkills,...p.chapters.map(i=>chapters.find(c=>c.order===i)?.name)].join(' ').toLowerCase()
+      const text=[gallery.querySelector('[data-repo-id="'+p.repoId+'"]')?.dataset.search,p.name,p.id,p.repoId,p.type,p.family,p.classification,p.desc,p.source,...x.aliases,...x.minedSkills,...p.chapters.map(i=>chapters.find(c=>c.order===i)?.name)].join(' ').toLowerCase()
       return status[filter.value]&&q.every(word=>text.includes(word))
     }).sort((p,q)=>{
       const cmp={date:q.sourceDate.localeCompare(p.sourceDate),origin:p.repositoryCreated.localeCompare(q.repositoryCreated),amount:work.get(q.repoId).requests-work.get(p.repoId).requests,name:0}
@@ -215,16 +230,42 @@
     if(reset)page=0
     const pages=Math.ceil(rows.length/pageSize)
     const start=page*pageSize
+    element('cr-found').dataset.matches=rows.length
     element('cr-found').textContent=rows.length?(start+1)+'–'+Math.min(start+pageSize,rows.length)+' of '+rows.length+' projects':'No project matches this selection.'
-    element('cr-projects').innerHTML=rows.slice(start,start+pageSize).map(detail).join('')
+    const visible=rows.slice(start,start+pageSize)
+    element('cr-projects').hidden=grid
+    gallery.hidden=!grid
+    element('cr-gallery-slot').hidden=!grid
+    element('cr-grid-mode').setAttribute('aria-pressed',grid)
+    element('cr-list-mode').setAttribute('aria-pressed',!grid)
+    element('cr-projects').innerHTML=grid?'':visible.map(detail).join('')
+    if(grid){
+      for(const card of gallery.querySelectorAll('.project-card')){
+        const rank=visible.findIndex(x=>x.repoId===Number(card.dataset.repoId))
+        card.hidden=rank<0
+        card.style.order=rank
+      }
+      for(const p of visible){
+        const card=gallery.querySelector('[data-repo-id="'+p.repoId+'"]')
+        if(card)card.parentElement.append(card)
+      }
+    }
     element('cr-pager').innerHTML=pages>1?'<button data-page="-1" '+(page?'':'disabled')+'>← Previous</button><span class="cr-caption">Page '+(page+1)+' of '+pages+'</span><button data-page="1" '+(page<pages-1?'':'disabled')+'>Next →</button>':''
   }
-  function jumpProject(id) {
+  element('cr-list-mode').onclick=()=>{grid=false;list(false)}
+  element('cr-grid-mode').onclick=()=>{grid=true;list(false)}
+  function jumpProject(id,asGrid=false) {
     const p=projects.find(p=>p.repoId===Number(id))
     if(!p)return
+    grid=asGrid
     resetAll()
     page=Math.floor(matching().indexOf(p)/pageSize)
     list(false)
+    if(asGrid){
+      const card=gallery.querySelector('[data-repo-id="'+p.repoId+'"]')
+      if(card){card.tabIndex=-1;card.focus({preventScroll:true});move(card)}
+      return
+    }
     const item=element('record-'+p.repoId)
     item.open=true
     item.querySelector('summary').focus({preventScroll:true})
@@ -234,30 +275,35 @@
   element('cr-reset').onclick=resetAll
   search.oninput=filter.onchange=order.onchange=()=>list()
   document.addEventListener('click',ev=>{
-    const button=ev.target.closest('[data-step],[data-project],[data-to-step],[data-page],[data-find-pattern],[data-atlas]')
-    if(!button||!button.closest('.record,.architecture-timeline,#association-records'))return
+    const button=ev.target.closest('[data-step],[data-project],[data-to-step],[data-page],[data-gallery],[data-find-pattern],[data-atlas]')
+    if(!button||!button.closest('main'))return
     const b=button.dataset
     if(b.step!=null)trailView(+b.step,button.closest('.cr-step')?(+b.step>step?'arrow':'back'):'date')
     if(b.toStep!=null){trailView(+b.toStep,'date');move(element('cr-trail'))}
+    if(b.gallery)jumpProject(b.gallery,true)
     if(b.project)jumpProject(b.project)
-    if(b.page){page+=Number(b.page);list(false);move(element('cr-projects'));element('cr-projects').querySelector('summary')?.focus({preventScroll:true})}
+    if(b.page){page+=Number(b.page);list(false);const box=grid?gallery:element('cr-projects');move(box);box.querySelector(grid?'.project-card:not([hidden]) a':'summary')?.focus({preventScroll:true})}
     if(b.findPattern) {
-      const box=element('skill-codex-filter')
-      box.value=b.findPattern
-      box.dispatchEvent(new Event('input',{bubbles:true}))
-      box.focus({preventScroll:true})
+      window.findPattern(b.findPattern)
       move(element('complete-skill-codex'))
     }
     if(b.atlas && window.hapaAtlasAvailable && window.parent!==window)window.parent.postMessage({source:'living-resume',type:b.atlas,repoId:Number(b.repo)||null},'*')
   })
-  function route() {
-    const key=location.hash.slice(1)
-    if(key==='counting')panel('method',true)
+  function route(anchor) {
+    const key=typeof anchor==='string'?anchor:location.hash.slice(1)
+    const stepId=trail.findIndex(x=>'practice-'+x.date===key)
+    if(stepId!==-1){trailView(stepId);move(element('practice'))}
+    else if(key==='portfolio'){grid=true;list(false);move(element('builds'))}
+    else if(key.startsWith('project-')){
+      const entry=element(key)?.closest('[data-repo-id]')
+      if(entry)jumpProject(entry.dataset.repoId,true)
+    }
+    else if(key==='counting')panel('method',true)
     else if(key.startsWith('contribution/')&&Object.hasOwn(views,key.split('/')[1]))panel(key.split('/')[1],true)
     else if(/^record-\d+$/.test(key)) jumpProject(key.slice(7))
   }
   const allApps=data('hapa-app-turn-skill-layer').entries
-  element('association-records').innerHTML=allApps.map(x=>'<article class="turn-layer-card"><h3>'+e(x.app)+'</h3><strong>'+n(x.requests)+'</strong><small>requests · '+n(x.replyOnly)+' replies only · '+n(x.titleOnly)+' titles only</small><p>'+x.minedSkills.map(label=>'<button class="turn-skill" data-find-pattern="'+e(label)+'">'+e(label)+'</button>').join('')+'</p>'+(x.repoId?'<button class="cr-source-link" data-project="'+x.repoId+'">Open project ↗</button>':'<small>From the early design stories</small>')+'</article>').join('')
+  element('association-records').innerHTML=allApps.filter(x=>!x.repoId).map(x=>'<article class="turn-layer-card"><h3>'+e(x.app)+'</h3><strong>'+n(x.requests)+'</strong><small>requests · '+n(x.replyOnly)+' replies only · '+n(x.titleOnly)+' titles only</small><p>'+x.minedSkills.map(label=>'<button class="turn-skill" data-find-pattern="'+e(label)+'">'+e(label)+'</button>').join('')+'</p>'+(x.repoId?'<button class="cr-source-link" data-project="'+x.repoId+'">Open project ↗</button>':'<small>From the early design stories</small>')+'</article>').join('')
   for(const story of chapters) {
     const projectsHere=projects.filter(p=>p.chapters.includes(story.order))
     const cell=element('design-story-'+story.order)?.firstElementChild
@@ -265,9 +311,10 @@
     for(const p of projectsHere)cell.insertAdjacentHTML('beforeend','<button class="cr-source-link" data-project="'+p.repoId+'">See '+e(p.name)+' ↗</button>')
   }
   calendar()
-  panel('turns',false)
   trailView(0)
   list()
+  window.profileRoute=route
   window.addEventListener('hashchange',route)
+  window.addEventListener('gallery-ready',()=>{list(false);if(location.hash.startsWith('#project-'))route()})
   route()
 })()

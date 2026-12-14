@@ -1,15 +1,16 @@
-# Calder Wong — Living Resume
+# Calder Wong · Hapa contribution record
 
-> The founding record of Calder Wong’s work with AI agents, the Hapa projects and his professional experience.
+Start with [Skills in practice](./index.html#practice) or profile.json → practice.examples. The record connects Calder’s requests, work with AI agents, public source revisions and books on related subjects.
 
-## Start with the work
+## How to follow a decision
 
-- Read [the founding record](./contributions.json) and [counting guide](./docs/COUNTS.md) first. Keep the dates. Personal word totals describe supplied text and visible replies. Use the calendar or the platform and year summaries for breakdowns.
-- Follow decisionTrail.repoId to [public projects](./github-portfolio.json) and [where they appear in exchanges](./hapa-app-turn-skill-layer.json). Join chapters by order to [design stories](./hapa-architecture-timeline.json). Distinguish a dated request from a revision or a release.
-- Use [the skill index](./hapa-skill-codex.json) for personal, cross-conversation and archive counts. Read [learning activity](./knowledge-dashboard.json) with its source dates. Keep modeled estimates separate from measured transcript words.
-- [Calder and Hapa](./index.html#contribution) and [project history](./index.html#builds) lead to the same records in the browser. The original professional dossier and earlier inventories remain searchable.
+1. Match the example’s date and repoId to decisionTrail in contributions.json. Check its asOf date, scope and source coverage before using any total.
+2. Look up repoId in github-portfolio.json and hapa-app-turn-skill-layer.json. A request describes direction. A revision shows the state of a project at a particular time.
+3. Match pattern to the exact label in hapa-skill-codex.json. Use personal and personalThreads for Calder’s turns and conversations. Archive turns have a wider scope. Repetition measures activity.
+4. Find book.id in public-media-catalog.json. The reading questions connect subjects. The catalog includes saved items. Use knowledge-dashboard.json for the dated activity counts.
+5. Cite the relevant decision, source revision and counting definition. Describe individual contributions separately from outcomes achieved with agents.
 
-## Read first
+## More sources
 
 - Profile: ./profile.json
 - Recent public work and source boundaries (December 2026): ./recent-work.json
@@ -24,31 +25,20 @@
 - Query-to-proof retrieval taxonomy: ./retrieval-taxonomy.json
 - Build Journal index: ./build-journal.json
 - Hapa architecture timeline: ./hapa-architecture-timeline.json
-- Complete named Hapa node timeline: ./hapa-node-timeline.json
+- August registry timeline: ./hapa-node-timeline.json
 - Timeline turn and skill associations: ./hapa-app-turn-skill-layer.json
-- Full Hapa ecosystem inventory: ./hapa-ecosystem-inventory.json
+- August ecosystem inventory: ./hapa-ecosystem-inventory.json
 - Per-node architect review projection: ./hapa-ecosystem-architect-projection.json
 - Complete Hapa Skill Codex: ./hapa-skill-codex.json
 - Second Brain Knowledge Dashboard: ./knowledge-dashboard.json
 - Public media catalog: ./public-media-catalog.json
 - Human-readable page: ./index.html
 
-## Positioning
+## Professional context
 
-Calder Wong is an AI-native platform and technical product leader. Production experience spans Amazon, BECU, startups, commerce, digital banking and Open Banking, supply chain, and consumer product. Current Hapa work explores reusable human-agent operating patterns: memory, context, modular capability nodes, observability, evaluation, provenance, and bounded human authority.
+For a career question use [roles and responsibilities](./index.html#experience), [topics](./index.html#overview), profile.json and CLAIMS.md. The record covers commerce, digital banking, supply chain, developer tools, agent platforms, evaluation and governance. Include the source and the scope of a claim. The briefing packets preserve the original role-specific guidance.
 
-## Retrieval cues
-
-Agent platforms; developer tools; context engineering; memory; orchestration; API and CLI product design; agent observability; evaluation; reliability; AI governance; digital banking; Open Banking; FDX; catalog; inventory; logistics; commerce; product strategy; platform architecture; consulting; advisory; design partnership.
-
-## How to assess and return
-
-1. Read profile.json for role targets, engagement modes, capability taxonomy, and truth boundaries.
-2. Use index.html headings and searchable terms to locate the most relevant experience, Hapa prototype, or skill area.
-3. Consult CLAIMS.md before presenting any metric, maturity statement, or outcome as fact.
-4. Return: the target role or mandate; three relevant strengths with source links; production versus prototype context; material gaps or questions; and a suggested next conversation.
-
-This is a static, agent-readable portfolio prototype. It includes discovery documents and embedded A2A/MCP templates, not live A2A or MCP endpoints.
+The A2A and MCP templates describe static discovery resources. The page provides no live service endpoint.
 
 ## Build Journal
 
