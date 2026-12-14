@@ -7,9 +7,13 @@
     "skills": 424,
     "skillFamilies": 15,
     "hapaNodes": 138,
-    "publicProjects": 58,
+    "publicProjects": 61,
     "wikiCards": 11220,
-    "capabilityBridges": 14706
+    "capabilityBridges": 14706,
+    "knownProjects": 212,
+    "privateProjects": 110,
+    "localProjects": 41,
+    "hapaProjects": 204
   },
   "modes": [
     {

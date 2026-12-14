@@ -48,7 +48,7 @@ def header(z):
       <div class="cr-eyebrow"><i aria-hidden="true"></i> Hapa · Contributor record <span>{day}</span></div>
       <h2 id="founder-title">{name.split(' ')[0]} <em>{name.split(' ')[1]}</em></h2>
       <p>As Hapa’s first human contributor, Calder works with AI agents to build tools for writing, games and shared memory. <strong>Second Brain</strong> records the requests and replies behind that work.</p>
-      <div class="cr-nav"><a href="#practice">Skills in practice <span aria-hidden="true">↘</span></a><a href="#builds">{n(a['publicProjects'])} public projects <span aria-hidden="true">↓</span></a></div>
+      <div class="cr-nav"><a href="#practice">Skills in practice <span aria-hidden="true">↘</span></a><a href="#builds">{n(a['knownProjects'])} projects <span aria-hidden="true">↓</span></a></div>
     </div>
     <a class="cr-portrait" href="#character-sheet-top" aria-label="Open Calder’s full character sheet">
       <div class="cr-orbit"><i></i><i></i><i></i></div>
@@ -91,22 +91,32 @@ def header(z):
 </section>
 <section class="record cr-work" id="builds" aria-labelledby="work-title">
   <div class="cr-eyebrow"><i></i> Project history</div>
-  <h2 id="work-title">{n(a['publicProjects'])} public projects</h2>
-  <p class="cr-lede">Open a project for the requests that name it, the skills they involve, and the source or release you can inspect.</p>
+  <h2 id="work-title">{n(a['knownProjects'])} projects</h2>
+  <p class="cr-lede">Explore {n(a['hapaProjects'])} Hapa projects and {n(a['otherProjects'])} other projects. Open a project to see what it does and how it appears in Calder’s work with AI.</p>
+  <div class="cr-access" role="group" aria-label="Source availability">
+    <button type="button" data-access="all" aria-pressed="true">All projects <b>{n(a['knownProjects'])}</b></button>
+    <button type="button" data-access="public" aria-pressed="false">Public source <b>{n(a['publicProjects'])}</b></button>
+    <button type="button" data-access="private" aria-pressed="false">Source pending <b>{n(a['privateProjects'])}</b></button>
+    <button type="button" data-access="local" aria-pressed="false">Local work <b>{n(a['localProjects'])}</b></button>
+  </div>
+  <div id="cr-access-note" class="cr-note">The index shows every match on one page. Source links appear as code becomes public.</div>
   <div class="cr-filter">
     <label>Find a project<input type="search" id="cr-search" placeholder="Name, purpose or skill" autocomplete="off"></label>
-    <label>Evidence<select id="cr-evidence"><option value="all">All sources</option><option value="requests">Named in a request</option><option value="replies">In replies only</option><option value="source">Project records only</option><option value="release">Release records</option><option value="chapters">In a design story</option></select></label>
-    <label>Order<select id="cr-sort"><option value="date">Latest change</option><option value="origin">Earliest repository</option><option value="amount">Most requests</option><option value="name">Project name</option></select></label>
+    <label>Area<select id="cr-area"><option value="all">All areas</option><option value="hapa">All Hapa</option><option value="Soul">Soul · Memory</option><option value="Mind">Mind · Identity</option><option value="Voice">Voice · Interaction</option><option value="Execution">Execution · Tools</option><option value="Self">Self · Roles</option><option value="Creation">Creation · Media</option><option value="World">World · Games</option><option value="Other">Other work</option></select></label>
+    <label>Evidence<select id="cr-evidence"><option value="all">All evidence</option><option value="node">Mapped node</option><option value="requests">Named in a request</option><option value="replies">In replies only</option><option value="source">Project records only</option><option value="release">Release records</option><option value="chapters">In a design story</option></select></label>
+    <label>Order<select id="cr-sort"><option value="amount">Most requests</option><option value="date">Latest evidence</option><option value="origin">Earliest repository</option><option value="name">Project name</option></select></label>
   </div>
   <div class="cr-spread cr-results"><span id="cr-found" role="status"></span>
     <div class="cr-switch" role="group" aria-label="Project view">
-      <button id="cr-list-mode" aria-pressed="true">History</button><button id="cr-grid-mode" aria-pressed="false">Gallery</button>
+      <button id="cr-list-mode" aria-pressed="true">History</button><button id="cr-grid-mode" aria-pressed="false">Gallery</button><button id="cr-index-mode" aria-pressed="false">Index</button>
     </div>
     <button id="cr-reset" class="cr-code" type="button">Clear filters</button>
   </div>
+  <div id="cr-index" hidden></div>
   <div id="cr-projects"></div>
   <div id="cr-gallery-slot"></div>
   <div id="cr-pager" class="cr-spread"></div>
+  <details id="cr-support"><summary>Other source records <small>Upstream forks and reserved names</small></summary><div class="cr-detail" id="cr-sources"></div></details>
   <div class="cr-next"><a href="#architecture-timeline">{n(a['chapters'])} design stories ↗</a><a href="#build-journal">Build journal ↗</a><a href="./github-portfolio.json">Project data ↗</a></div>
 </section>"""
 
@@ -114,7 +124,8 @@ def header(z):
 def sheet_counts(z,codex):
     return dict(generatedAt=z['asOf'],turns=z['conversations']['totals']['exchanges'],
                 skills=z['skills']['personal'],skillFamilies=len({x['family'] for x in codex if x['personal']}),
-                hapaNodes=z['ecosystem']['nodes'],publicProjects=z['ecosystem']['publicProjects'],
+                hapaNodes=z['ecosystem']['nodes'],**{k:z['ecosystem'][k] for k in
+                    ('knownProjects','publicProjects','privateProjects','localProjects','hapaProjects')},
                 wikiCards=z['cards']['wikiCards'],capabilityBridges=z['skills']['bridges'])
 
 
@@ -126,13 +137,14 @@ def sync_identity(page,records,codex):
         if 'calder-profile-data' in m[1]:
             u=content['profile']
             u['lastUpdated']=z['asOf']
-            u['collections']={'portfolio':'Featured project cards. Read every public project in github-portfolio.json.','skills':'Earlier scored topics. Read current personal and archive counts in hapa-skill-codex.json.','practice':'Dated examples and editorial reading links in profile.json.'}
+            u['collections']={'portfolio':'The original gallery highlights selected projects. Read the complete directory in github-portfolio.json.','skills':'Earlier scored topics. Read current personal and archive counts in hapa-skill-codex.json.','practice':'Dated examples and editorial reading links in profile.json.'}
             u['identity']['headline']=p['identity']['headline']
             u['positioning']['summary']=p['positioning']['summary']
             u['snapshot']=dict(asOf=z['asOf'],aiTurns=z['conversations']['totals']['exchanges'],
                 sentWords=z['conversations']['totals']['sentWords'],replyWords=z['conversations']['totals']['replyWords'],
                 minedSkills=z['skills']['personal'],nodes=z['ecosystem']['nodes'],wikiCards=z['cards']['wikiCards'],
-                turnCards=z['cards']['turnCards'],capabilityBridges=z['skills']['bridges'],publicReposMapped=z['ecosystem']['publicProjects'])
+                turnCards=z['cards']['turnCards'],capabilityBridges=z['skills']['bridges'],publicReposMapped=z['ecosystem']['publicProjects'],
+                **{k:z['ecosystem'][k] for k in ('knownProjects','privateProjects','localProjects','hapaProjects')})
         else:
             content['dateModified']=z['asOf']
             content['description']=p['positioning']['summary']
@@ -158,10 +170,39 @@ def assemble(data_only=False):
     apps=records['hapa-app-turn-skill-layer.json']['entries']
     a=z['ecosystem']
     check(z['schema']=='hapa.founder-contributions/v1','unexpected version')
-    ids={r['repoId'] for r in rows}
-    check(len(rows)==a['publicProjects']==len(ids) and ids=={x['repoId'] for x in apps if x['repoId']},'repo joins')
+    directory=records['github-portfolio.json']
+    coverage=directory['coverage']
+    repo_rows=[r for r in rows if r['repoId'] is not None]
+    ids={r['repoId'] for r in repo_rows}
+    keys={r['projectKey']:r for r in rows}
+    check(len(keys)==len(rows)==a['knownProjects']==len(apps)==coverage['projects'],'project denominator')
+    check(sum(p['classification']=='Node' for p in rows)==a['nodes']==coverage['mappedNodes'],'mapped projects')
+    check(len(directory['supportingSources'])==coverage['sourceOnlyRecords'],'supporting records')
+    check(all(p['scope'] in ('upstream','reservation') and p['id'] not in {r['id'] for r in rows}
+              for p in directory['supportingSources']),'supporting source in project count')
+    check(len(ids)==len(repo_rows) and all(type(k) is int and k>0 for k in ids),'repository identity')
+    check(len(repo_rows)+len(directory['supportingSources'])==coverage['accountRepositories'],'account inventory')
+    check(len({v['id'] for v in rows})==len(rows) and all(re.fullmatch('[a-z0-9-]+',v['id']) for v in rows),'duplicate slug')
+    check(all(r['projectKey']==str(r['repoId'] or r['id']) and r.get('relatedKey',r['projectKey']) in keys
+              and r.get('relatedKey')!=r['projectKey'] for r in rows),'project key drift')
+    check(set(keys)=={x['projectKey'] for x in apps} and
+          all(keys[x['projectKey']]['repoId']==x['repoId'] for x in apps),'mention joins')
     check(all(d['repoId'] in ids for d in z['decisionTrail']),'source missing')
-    check(sum(1 for i in rows if i['classification']=='Node')==a['mappedPublicNodes'],'node roles')
+    check(all(r['access'] in ('public','private','local') and
+          (r['repoId'] is None)==(r['access']=='local') for r in rows),'invalid availability')
+    for access in ('public','private','local'):
+        check(sum(r['access']==access for r in rows)==a[access+'Projects']==coverage['byAccess'].get(access,0),'source scope drift')
+    for scope in ('hapa','other'):
+        check(sum(r['scope']==scope for r in rows)==a[scope+'Projects']==coverage['byScope'].get(scope,0),'membership drift')
+    check(sum(r['registryEntry'] for r in rows)==a['publicRegistryProjects']==directory['registry']['count'],'registry drift')
+    check(sum(r['classification']=='Node' for r in rows)==a['nodes']==coverage['mappedNodes'],'node roles')
+    check(sum(r['classification']=='Node' and r['access']=='public' for r in rows)==a['mappedPublicNodes'],'source roles')
+    check(all(not any(r.get(k) for k in ('source','demo','proof','branch','sourceCommit','releases'))
+              for r in rows+directory['supportingSources'] if r['access']!='public'),'unpublished source in reader')
+    public=[r for r in rows if r['access']=='public']
+    check(all(r['name'] and r['desc'] and r['basis'] for r in rows),'no explanation')
+    check(all(sum(x['months'].values())==x['requests'] and x['requests']+x['replyOnly']==x['directMentionTurns']
+              and x['directMentionTurns']+x['titleOnly']==x['reconciledAssociationTurns'] for x in apps),'activity drift')
     check(len(codex)==sk['archive'] and sum(i['personal']>0 for i in codex)==sk['personal'],'skills')
     check(sum(i['personalThreads']>1 for i in codex)==sk['crossConversation'],'repeated patterns')
     check(len(records['hapa-architecture-timeline.json']['entries'])==a['chapters'],'chapter coverage')
@@ -176,14 +217,14 @@ def assemble(data_only=False):
     check(a['nodes']==snapshot['verifiedMapNodes']==snapshot['hapaNodes'],'node scope')
     check(a['indexRecords']==snapshot['nodeIndexRecords'],'node index')
     check(a['withChapters']==sum(bool(r['chapters']) for r in rows),'chapter match')
-    check(len({r['source'].casefold().rstrip('/') for r in rows})==len(ids),'duplicate repository')
-    check(len([r for r in apps if r['repoId']])==len(rows),'duplicate conversation mapping')
+    check(len({r['source'].casefold().rstrip('/') for r in public})==len(public),'duplicate repository')
+    check(len({x['app'] for x in apps})==len(apps),'duplicate conversation mapping')
     check(z['asOf']==records['profile.json']['updated']==records['agent-discovery.json']['updated'],'edition dates')
     check(all(r['sources'] and all(s.get('scope') and s.get('url','').startswith('https://') for s in r['sources'])
               for r in records['claims.json']['claims']),'statement without attribution')
     check(all(r['proof'].endswith('/commit/'+r['sourceCommit']) and
               re.fullmatch('[0-9a-f]{40}',r['sourceCommit']) and r['source'].startswith('https://github.com/')
-              for r in rows),'revision link drift')
+              for r in public),'revision link drift')
     check({r['name'] for r in z['decisionTrail'] if 'name' in r}==set(),'unexpected identity field')
     check(t['exchanges']+z['archive']['otherPairs']==cards['turnCards'],'archive scope')
     check(sk['crossConversation']<=sk['repeatPersonal']<=sk['personal']<=sk['archive'],'skill scopes')
@@ -197,7 +238,7 @@ def assemble(data_only=False):
           requests=={(x['repoId'],x['date']) for x in cases},'review newly dated decisions')
     items={v['id']:v for v in json.loads((ROOT/'public-media-catalog.json').read_bytes())['items']}
     check(len({c['date'] for c in cases})==len(cases),'ambiguous example URL')
-    check(len({row['repoId'] for row in rows})==len(rows),'duplicate project')
+    check(all(row['releaseReview']=='checked' or not row['releases'] for row in rows),'unverified release')
     check(records['character-sheet.json']['skillFamilies']==sorted({r['family'] for r in codex if r['personal']}),'refresh skill subjects')
     for x in cases:
         check(all(x.get(k) for k in ('skill','example','question','shelf','title')),'missing example field')

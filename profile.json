@@ -74,7 +74,7 @@
   },
   "practice": {
     "basis": "The examples pair dated requests in Second Brain with project revisions. A pattern summarizes requests across a project. Each reading question is an editorial link by subject between a book and a decision. The source record doesn’t tell us what inspired the decision.",
-    "keys": "Join contributions.decisionTrail by date and repoId, github-portfolio.projects and hapa-app-turn-skill-layer.entries by repoId, hapa-skill-codex.skills by exact label and public-media-catalog.items by book.id.",
+    "keys": "Join contributions.decisionTrail by date and repoId, github-portfolio.projects and hapa-app-turn-skill-layer.entries by projectKey (including local work), hapa-skill-codex.skills by exact label and public-media-catalog.items by book.id.",
     "examples": [
       {
         "date": "2025-04-20",

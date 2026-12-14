@@ -7,7 +7,7 @@
 [Skills in practice](index.html#practice) starts with a decision Calder made while working with AI agents. Use the selector to follow a different example. Each one links a dated request in Second Brain to a project, its source revision, a repeated skill and a book on the same topic.
 
 - [Activity](index.html#contribution) separates personal turns, words supplied, visible replies, learning history, Cards and nodes.
-- [Projects](index.html#builds) keeps the same search, filters and page when you switch between history and gallery.
+- [Projects](index.html#builds) includes work at every stage. Search by name, purpose or skill. Filter by area, source availability and evidence. Open the [full index](index.html#directory) to scan everything at once.
 - [Skills](index.html#skills) starts with patterns in Calder’s own turns. [Reading and media](index.html#knowledge) connects titles to examples and includes the catalog.
 - [Character Sheet](index.html#character-sheet-top), [design stories](index.html#architecture-timeline) and [work history](index.html#career) retain the detailed background.
 

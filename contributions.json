@@ -1221,20 +1221,26 @@
       "node_map": 4,
       "proposed_node": 10
     },
-    "publicProjects": 58,
+    "publicProjects": 61,
     "mappedPublicNodes": 44,
     "chapters": 22,
-    "withChapters": 22,
+    "withChapters": 25,
     "nodeNames": {
       "asked": 82,
       "noText": 1,
       "replyOnly": 55
     },
     "projectNames": {
-      "asked": 47,
-      "noText": 1,
-      "replyOnly": 10
-    }
+      "asked": 105,
+      "replyOnly": 97,
+      "noText": 10
+    },
+    "knownProjects": 212,
+    "hapaProjects": 204,
+    "otherProjects": 8,
+    "privateProjects": 110,
+    "localProjects": 41,
+    "publicRegistryProjects": 58
   },
   "learning": {
     "channels": {
@@ -1402,6 +1408,7 @@
     "skill": "An action and a subject grouped by the Second Brain miner. A pattern can describe several turns. A turn can illustrate multiple patterns.",
     "node": "One distinct capability with app or source evidence, including local services. Shared concepts, avatars, boards and aliases have their own records.",
     "card": "One Turn Card represents a stored exchange. The wiki library, protocol records and selected wisdom summaries have their own scopes. Keep their counts separate.",
-    "learning": "Recorded watch, reading and listening activity covers 24,761 distinct items. Transcript words measure text available for watched titles. Modeled words include some of the same material."
+    "learning": "Recorded watch, reading and listening activity covers 24,761 distinct items. Transcript words measure text available for watched titles. Modeled words include some of the same material.",
+    "project": "A documented undertaking or edition. Several projects can share an app. Project names can appear in the same exchange. Count nodes separately."
   }
 }

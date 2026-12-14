@@ -4,7 +4,7 @@
   const el = id => document.getElementById(id)
   const records = window.hapaProfile
   const codex=records['hapa-skill-codex.json'].skills
-  const projects=records['hapa-app-turn-skill-layer.json'].entries.filter(p=>p.repoId)
+  const projects=records['hapa-app-turn-skill-layer.json'].entries
   const cases=records['profile.json'].practice.examples
   const trail=records['contributions.json'].decisionTrail
   const n=v=>v.toLocaleString('en-US')
@@ -48,7 +48,7 @@
       const refs=related(x.label)
       const terms=x.personal?'<p>First recorded '+esc(x.firstPersonal||'date unavailable')+' · most recent '+esc(x.lastPersonal||'date unavailable')+(x.firstPersonal&&x.lastPersonal?' · '+n(Math.round((Date.parse(x.lastPersonal)-Date.parse(x.firstPersonal))/86400000)+1)+' calendar days inclusive':'')+'</p>':'<p>This pattern appears only in the wider archive.</p>'
       const examples=indices.map(i=>'<button data-to-step="'+i+'">'+esc(trail[i].title)+' ↗</button>')
-      const links=refs.map(p=>'<button data-project="'+p.repoId+'">'+esc(p.app)+' ↗</button>')
+      const links=refs.map(p=>'<button data-project="'+esc(p.projectKey)+'">'+esc(p.app)+' ↗</button>')
       const archive='<p>Whole archive · '+n(x.turns)+' turns · '+n(x.cards)+' cards · '+n(x.examples)+' examples · '+n(x.repeatedAsks)+' repeated requests · '+esc(x.firstSeen)+' to '+esc(x.lastUpdated)+'</p>'
       return '<details class="skill-line"><summary><span><small>'+esc(family(x.family))+'</small>'+esc(x.label)+'</span><span class="skill-meter"><i style="width:'+(100*x.personalThreads/max).toFixed(2)+'%"></i></span><b>'+n(x.personalThreads)+'<small>conversations</small></b><b>'+n(x.personal)+'<small>turns</small></b></summary><div>'+terms+
         (examples.length?'<div class="cr-links">'+examples.join('')+'</div>':'')+

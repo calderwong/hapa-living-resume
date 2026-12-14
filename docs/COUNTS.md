@@ -21,11 +21,22 @@ See the [measurement code and collection guide](https://github.com/calderwong/ha
 | Measure | Meaning | Where to inspect |
 | --- | --- | --- |
 | 138 nodes | Distinct Hapa applications or services with evidence of a separate capability. 122 also match registry entries. | [Nodes](../index.html#contribution/nodes) |
-| 58 public projects | Repository records with exact IDs, revisions, dates and any releases found during the review. 44 are mapped nodes. A related edition or source collection can be worth studying on its own. | [Project directory](../github-portfolio.json) |
-| 22 design stories | The original explanations of specific product and architectural choices. A project may appear several times. 22 different public projects have a story link, with separate dated evidence for the other 36. | [Design history](../hapa-architecture-timeline.json) |
+| 212 projects | 204 Hapa projects and 8 others. The 138 nodes above are included. The rest include earlier editions, experiments, designs and shared workflows. | [Browse the index](../index.html#directory) · [Data](../github-portfolio.json) |
+| 22 design stories | Explanations of particular choices link to 25 projects. A story can connect several projects, and the same project can recur. | [Design history](../hapa-architecture-timeline.json) |
 | 424 personal skill patterns | Actions and subjects grouped by the miner. 347 recur in multiple turns and 328 across conversations. A single turn can supply several examples. The full archive has 450 patterns. | [Skill Codex](../hapa-skill-codex.json) |
 | 11,220 wiki Cards | The active Hapa Card library. Its index also contains 92 skill Cards, 16 protocol records and 2 retained earlier paths. | [Card counts](../contributions.json#cards) |
 | 15,692 Turn Cards | One per exchange across the full archive, including the 9,609 personal turns. A link to a stored result can point to a Turn Card. Verifying a build requires the owning source. | [Archive measures](../hapa-productivity-metrics.json) |
+
+The account contained 180 repositories at the December 13 check. Of these, 171 have a project entry, 8 are upstream forks kept for reference and one reserves a name. The last nine appear in `supportingSources`. Another 41 projects are documented locally. They include designs and workflows hosted in other tools. The 212 project entries break down as follows.
+
+| Source availability | Hapa | Other | Total |
+| --- | ---: | ---: | ---: |
+| Public source | 58 | 3 | 61 |
+| Repository awaiting publication | 105 | 5 | 110 |
+| Local work | 41 | 0 | 41 |
+| All | 204 | 8 | 212 |
+
+105 projects appear in Calder’s requests, 97 appear only in replies and 10 rely on project records. One turn can name several projects. The number of projects will change as new work is identified.
 
 A mention records contact with an idea. Source revisions show what existed. Release entries identify tagged publications, including prereleases. None of these alone proves which request caused a specific line of code or how many people use a tool.
 
@@ -44,9 +55,9 @@ Each example pairs a book in the public catalog with a decision on a related sub
 ## How an agent can use this edition
 
 1. Start with [contributions.json](../contributions.json). Read `asOf`, `measuredUtc`, `scope`, `definitions` and `sources`. Group `calendar` by `month` or `platform` for paired words and turns. For distinct conversations use the provided total. A conversation can span years.
-2. Join `decisionTrail[].repoId` to `github-portfolio.json → projects[].repoId` and [project matches](../hapa-app-turn-skill-layer.json) by numeric ID. The two additional historical subjects without a public repository ID have separate entries. Preserve those null IDs.
-3. Read the project's `sourceCommit` and `proof`. Compare `firstRequest`, `lastRequest`, `repositoryCreated`, `sourceDate` and `releases[].at` only within the meaning of each date. Join `chapters` to the design story's `order`. Follow `leading[].label` to the Skill Codex.
-4. In the browser, use `CalderResume.readResource('profile://calder/contributions')`. The resources `decisions`, `project-mentions`, `portfolio` and `skill-patterns` at the same prefix return the matching lists. Earlier career and profile resources remain available.
+2. Match a dated decision’s `repoId` to [projects](../github-portfolio.json). Use `projectKey` to join every project to its [conversation record](../hapa-app-turn-skill-layer.json). This key is the repository ID as a string or a stable local key. Null repository IDs never establish a match. `relatedKey` connects work such as Papa’s Island, its playable Godot edition and its progress viewer.
+3. Open `#record-<projectKey>` for a particular project. Compare `firstRequest`, `lastRequest`, `repositoryCreated`, `sourceDate` and `releases[].at` within the meaning of each date. A public revision has `sourceCommit` and `proof`. Join `chapters` to the design story's `order`. Follow `leading[].label` to the Skill Codex.
+4. In the browser, `CalderResume.readResource('profile://calder/project-directory')` returns projects, coverage and the source list. Use `project-mentions`, `decisions` and `skill-patterns` under the same prefix. `portfolio` retains the original gallery highlights in `featuredCard` alongside each corresponding current entry.
 5. Source-counting conventions are in [the claim ledger](../CLAIMS.md). Named work history stays attributed to Calder. The June character sheet and August registry preserve what their authors could see then.
 
 To reproduce an example, join its date and numeric repository ID to the decision, its exact pattern to the skill label and its book ID to the title record. For example, [the decision on separating inputs from outputs](../index.html#practice-2026-05-26) links to Second Brain, a schema design pattern and *Data Science for Business*.
@@ -55,7 +66,7 @@ To reproduce an example, join its date and numeric repository ID to the decision
 
 Start with the owner's current Second Brain. Ingest available new turns and run the skills, lineage, search and measurement flows before assembling an edition. Use the owner’s [collection procedure](https://github.com/calderwong/hapa-second-brain-node/blob/31262e1675ea4e93cfa9e764bfc27f98c24f225d/docs/CONTRIBUTION_REFRESH.md) for local checks. Keep the earlier contributor boundary and any later human contributions distinct.
 
-Refresh public repository metadata from the registered projects. Reconcile exact identities with the Constellations editor. Review the proposed public aggregates, dated decision summaries and project links before adopting the six data files in this repository. Names, original turns, local paths, private repository metadata and account histories from private sources require separate consideration. Publish only the permitted projections.
+Compare the complete owner repository inventory, Hapa registrations, project records, design histories and local work with the Constellations editor. Review new project identities, aliases and editions before projecting counts. Preserve existing links as source availability changes. Review any new descriptions and the six data files before adoption. Keep local paths, source contents from unpublished repositories and original turns with the owner.
 
 Keep the character sheet’s current source window and family list aligned with personal patterns. Earlier totals belong only in its dated historical editions. Add an example and check its project, book and pattern when extending the decision trail. The assembler rejects unmatched records. It builds the page from the dated data and the founder and evidence scripts and styles. Update the in-page and machine-readable explanations together.
 

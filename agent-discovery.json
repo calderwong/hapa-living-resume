@@ -36,7 +36,7 @@
   "crawlWorkflow": [
     "Start with contributions. Read definitions, the asOf date, calendar, decisionTrail and source coverage.",
     "For a specific example, read structuredProfile.practice.examples. Match the date and repository ID to decisionTrail, the pattern label to hapaSkillCodex, and the book ID to public-media-catalog.json. Reading questions are editorial.",
-    "Join decisionTrail to projectDirectory and appTurnSkillLayer by repoId. Join project chapters to architectureTimeline by order. Keep repeated mentions, revision dates and release dates separate.",
+    "Match decisionTrail to projectDirectory by repoId. Join projectDirectory to appTurnSkillLayer by projectKey. Include unpublished and local projects. Never join two null repoId values. Join project chapters to architectureTimeline by order. Keep repeated mentions, revision dates and release dates separate.",
     "Use hapaSkillCodex for personal exchanges, distinct conversations and full archive counts by pattern. Use knowledgeDashboard for recorded learning and dated source coverage.",
     "For work history or professional interests, open the career section in humanProfile. Use claimLedger for the source of each claim.",
     "Describe the requested change, what the revision shows, and who contributed. Use the dates and scope for each count."

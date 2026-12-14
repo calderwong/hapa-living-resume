@@ -15,7 +15,7 @@
         {
           "label": "Project dates and evidence",
           "url": "https://calderwong.github.io/hapa-living-resume/github-portfolio.json",
-          "scope": "Public repository IDs, revisions and releases."
+          "scope": "All reviewed projects, their source availability and evidence dates. Revision links and release details appear where publicly available."
         }
       ],
       "class": "derived_snapshot"

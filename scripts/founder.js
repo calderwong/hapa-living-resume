@@ -5,8 +5,9 @@
   const data = key => window.hapaProfile[key + '.json']
   const z = data('contributions'), convo = z.conversations, t = convo.totals
   const a = z.ecosystem, skills = z.skills, cards = z.cards, learning = z.learning
-  const projects = data('github-portfolio').projects
-  const work = new Map(data('hapa-app-turn-skill-layer').entries.filter(x => x.repoId).map(x => [x.repoId,x]))
+  const {projects,supportingSources} = data('github-portfolio')
+  const directory = new Map(projects.map(p=>[p.projectKey,p]))
+  const work = new Map(data('hapa-app-turn-skill-layer').entries.map(x => [x.projectKey,x]))
   const chapters = data('hapa-architecture-timeline').entries
   const codex = data('hapa-skill-codex').skills
   const e = value => String(value ?? '').replace(/[&<>"']/g,c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c])
@@ -120,9 +121,9 @@
   }
   function nodes() {
     return heading('What did the work produce?', 'A node is an app or service that does a distinct job. The map groups the tools by what they do. A shared concept, a character or a second copy of an app can help explain the system without adding another node.')
-      +pair(large(a.nodes,'verified nodes in this edition. Calder named '+n(a.nodeNames.asked)+' directly. '+n(a.nodeNames.replyOnly)+' more appear in replies. '+n(a.nodeNames.noText)+' has source evidence without a name match in the exchanges.'),large(a.publicProjects,'public projects. '+n(a.mappedPublicNodes)+' represent distinct mapped nodes. The rest include reference material, experiments and other editions of a tool.'))
-      +glossary([['Node directory',n(a.registeredNodes)+' of the '+n(a.nodes)+' nodes match a registration. There are '+n(a.registrations)+' registration records in all, including aliases, related components and items under review.'],['Map annotations',n(a.roles)+' roles explain how concepts connect. '+n(a.otherRecords)+' further records preserve project history, related work and references. These sit outside the node count.'],['Development history',n(a.withChapters)+' of the '+n(a.publicProjects)+' projects appear in the original '+n(a.chapters)+' design stories. The other '+n(a.publicProjects-a.withChapters)+' now have their own dated project records.'],['Skill index',n(skills.nodeSkills)+' rows describe using or improving '+n(a.indexRecords)+' index entries, including proposals. This is a planning resource.']])
-      +links(showNodes,link('#builds','Search all public projects ↓'),link(z.sources.publicRegistry,'Public directory'))
+      +pair(large(a.nodes,'verified nodes in this edition. Calder named '+n(a.nodeNames.asked)+' directly. '+n(a.nodeNames.replyOnly)+' more appear in replies. '+n(a.nodeNames.noText)+' has source evidence without a name match in the exchanges.'),large(a.knownProjects,'projects, including '+n(a.hapaProjects)+' in Hapa. A project can be a tool, a distinct edition, a shared workflow or a design still in progress.'))
+      +glossary([['What can I explore?',n(a.publicProjects)+' projects link to public code, '+n(a.privateProjects)+' have repositories awaiting publication and '+n(a.localProjects)+' are documented through local builds, designs and collections.'],['Node directory',n(a.registeredNodes)+' of the '+n(a.nodes)+' nodes match a registration. There are '+n(a.registrations)+' registrations in all, including related components and earlier names.'],['Map annotations',n(a.roles)+' roles explain how concepts connect. '+n(a.otherRecords)+' further records preserve project history and references.'],['Design history',n(a.withChapters)+' projects connect to the original '+n(a.chapters)+' design stories. A single story can involve several projects.'],['Skill index',n(skills.nodeSkills)+' rows describe using or improving '+n(a.indexRecords)+' index entries, including proposals.']])
+      +links(showNodes,link('#builds','Search all projects ↓'),link(z.sources.publicRegistry,'Hapa’s public repository registry'))
   }
   function methods() {
     const d=z.definitions
@@ -166,15 +167,41 @@
   const cases=trail.map(d=>examples.find(x=>d.date===x.date&&d.repoId===x.repoId))
   const gallery=element('portfolio')
   element('cr-gallery-slot').append(gallery)
-  let grid=false
+  let grid=false, compact=false
   let step=0, page=0, pageSize=6
-  const search=element('cr-search'), filter=element('cr-evidence'), order=element('cr-sort')
+  const search=element('cr-search'), filter=element('cr-evidence'), order=element('cr-sort'), area=element('cr-area')
+  const choices=[...document.querySelectorAll('#builds [data-access]')]
+  const notes={
+    all:'The index shows every match on one page. Source links appear as code becomes public.',
+    public:'These projects link to a public repository and the revision checked for this edition.',
+    private:'These projects have GitHub repositories. Their code hasn’t been published yet.',
+    local:'These projects have local builds, design briefs or records inside another app. Some share a host project.'
+  }
+  let access='all'
+  const setAccess=value=>{
+    access=value
+    choices.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.access===value)))
+    element('cr-access-note').textContent=notes[value]
+  }
+  const badges={public:'Public source',private:'Source pending',local:'Local work'}
+  const fold=value=>String(value??'').normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f’']/g,'').replace(/[^a-z0-9]+/g,' ').trim()
+  const recent=(p,x)=>[p.sourceDate,x.lastRequest,x.lastReplyOnly,...p.releases.map(r=>r.at)].filter(Boolean).sort().at(-1)||''
+  const compared=(first,second,reverse=false)=>!first?(!second?0:1):!second?-1:reverse?second.localeCompare(first):first.localeCompare(second)
+  const detailsLink=p=>'<button data-project="'+e(p.projectKey)+'">'+e(p.name)+' ↗</button>'
+  const relatedTo=new Map()
+  for(const p of projects){
+    if(!p.relatedKey)continue
+    if(!relatedTo.has(p.relatedKey))relatedTo.set(p.relatedKey,[])
+    relatedTo.get(p.relatedKey).push(p)
+  }
+  element('cr-sources').innerHTML='<p>These records stay outside the project total. A fork keeps another team’s work available for study. An empty repository only reserves a name.</p>'+
+    glossary(supportingSources.map(s=>[s.proof?link(s.proof,s.name):e(s.name),e(s.desc)]))
   const hitLabel = x => x.requests ? n(x.requests)+(x.requests===1?' request':' requests') : x.replyOnly?'Replies only':x.titleOnly?'Title only':'Project records'
   function trailView(id,focus=false) {
     step=(id+trail.length)%trail.length
     const d=trail[step],p=projects.find(x=>x.repoId===d.repoId)
     const c=cases[step]
-    const linked=work.get(d.repoId).leading.find(v=>v.label===c.pattern)
+    const linked=work.get(String(d.repoId)).leading.find(v=>v.label===c.pattern)
     const pattern=codex.find(v=>v.label===c.pattern)
     const b=c.book
     element('cr-trail').innerHTML =
@@ -196,32 +223,52 @@
     return '<li>'+link('#design-story-'+i,story.name)+' · '+e(story.when)+'<p>'+e(story.why)+'</p></li>'
   }
   function detail(p) {
-    const x=work.get(p.repoId)
-    const dates=trail.map((d,i)=>({...d,i})).filter(d=>d.repoId===p.repoId)
+    const x=work.get(p.projectKey)
+    const dates=p.repoId?trail.map((d,i)=>({...d,i})).filter(d=>d.repoId===p.repoId):[]
     const counts=[]
-    if(x.requests)counts.push(n(x.requests)+' inputs mention this project.'+(x.firstRequest?' The earliest dated one is <time>'+date(x.firstRequest)+'</time>.':'')+(x.lastRequest&&x.lastRequest!==x.firstRequest?' The latest is <time>'+date(x.lastRequest)+'</time>.':''))
-    if(x.replyOnly)counts.push(n(x.replyOnly)+' additional exchanges name it only in replies.'+(x.firstReplyOnly?' First dated reply match <time>'+date(x.firstReplyOnly)+'</time>.':''))
-    if(x.titleOnly)counts.push(n(x.titleOnly)+' more match only a conversation title.')
-    const proof=[['In Second Brain',counts.join(' ')||'The public project record supplies this entry. No exchange matched the project by name.']]
+    if(x.requests)counts.push(n(x.requests)+(x.requests===1?' request mentions this project.':' requests mention this project.')+(x.firstRequest?' The earliest dated one is <time>'+date(x.firstRequest)+'</time>.':'')+(x.lastRequest&&x.lastRequest!==x.firstRequest?' The latest is <time>'+date(x.lastRequest)+'</time>.':''))
+    if(x.replyOnly)counts.push(n(x.replyOnly)+(x.replyOnly===1?' exchange names it only in a reply.':' exchanges name it only in replies.')+(x.firstReplyOnly?' First dated reply match <time>'+date(x.firstReplyOnly)+'</time>.':''))
+    if(x.titleOnly)counts.push(n(x.titleOnly)+(x.titleOnly===1?' match comes from a conversation title.':' matches come from conversation titles.'))
+    const proof=[['In Second Brain',counts.join(' ')||'This project is documented in its own record. No name match was found in this edition of the conversation index.']]
     if(dates.length)proof.push(['Dated decisions',dates.map(d=>'<div class="cr-links-list"><button data-to-step="'+d.i+'">'+date(d.date)+' · '+e(d.title)+' ↗</button></div>').join('')])
     if(p.chapters.length) proof.push(['Design history','<ul>'+p.chapters.map(story).join('')+'</ul>'])
-    proof.push(['On GitHub','Repository created <time>'+date(p.repositoryCreated)+'</time>. Latest checked revision '+link(p.proof,p.sourceCommit.slice(0,10))+' on <time>'+date(p.sourceDate)+'</time>.'])
+    if(p.access==='public'){
+      proof.push(['Public source','Repository created <time>'+date(p.repositoryCreated)+'</time>. Checked revision '+link(p.proof,p.sourceCommit.slice(0,10))+' from <time>'+date(p.sourceDate)+'</time>.'])
+    }else if(p.access==='private'){
+      proof.push(['Project history','Repository created <time>'+date(p.repositoryCreated)+'</time>. The revision recorded here dates to <time>'+date(p.sourceDate)+'</time>. The code is not public yet.'])
+    }else{
+      proof.push(['Project record',e(p.basis)+'.'])
+    }
+    const connections=[directory.get(p.relatedKey),...(relatedTo.get(p.projectKey)||[])].filter(Boolean)
+    if(connections.length)proof.push(['Related work','<div class="cr-links-list">'+connections.map(detailsLink).join('')+'</div>'])
     if(p.releases.length)proof.push(['Recorded releases',p.releases.map(r=>'<div><time>'+date(r.at)+'</time> · '+(r.prerelease?'Prerelease ':'Release ')+link(r.url,r.tag)+'</div>').join('')])
-    if(x.leading.length)proof.push(['Skills in requests',n(x.patterns)+' patterns. Select one to see where else it appears.<div class="cr-links-list">'+x.leading.map(s=>'<button data-find-pattern="'+e(s.label)+'">'+e(s.label)+' ('+n(s.turns)+')</button>').join('')+'</div>'])
+    if(x.leading.length)proof.push(['Skills in requests',n(x.patterns)+(x.patterns===1?' pattern.':' patterns.')+' Select a skill to see where else it appears.<div class="cr-links-list">'+x.leading.map(s=>'<button data-find-pattern="'+e(s.label)+'">'+e(s.label)+' ('+n(s.turns)+')</button>').join('')+'</div>'])
     const related=x.minedSkills.filter(label=>!x.leading.some(v=>v.label===label))
     if(related.length)proof.push(['Other indexed skills',related.map(label=>'<button data-find-pattern="'+e(label)+'">'+e(label)+'</button>').join(' ')])
-    const openMap=window.hapaAtlasAvailable?'<button data-atlas="repo" data-repo="'+p.repoId+'">Find on the map ↗</button>':''
-    return '<details id="record-'+p.repoId+'"><summary><div><strong>'+e(p.name)+'</strong><small>'+e(p.desc)+'</small></div><div class="cr-provenance">'+hitLabel(x)+'<small>'+e(p.classification)+' · '+e(p.sourceDate)+'</small></div></summary><div class="cr-detail">'+glossary(proof)+links(openMap,link(p.source,'GitHub repository'),p.demo&&p.source!==p.demo?link(p.demo,'Project page'):'','<button data-gallery="'+p.repoId+'">Gallery entry ↗</button>')+'</div></details>'
+    const key=e(p.projectKey)
+    const openMap=window.hapaAtlasAvailable&&window.hapaAtlasProjects?.includes(p.projectKey)?'<button data-atlas="repo" data-repo="'+key+'">Find on the map ↗</button>':''
+    const marker=p.area==='Other'?'Other work':e(p.area)
+    const type=marker===p.classification?'':(' · '+e(p.classification))
+    return '<details id="record-'+key+'"><summary><div><strong>'+e(p.name)+'</strong><small>'+e(p.desc)+'</small></div><div class="cr-provenance">'+hitLabel(x)+'<small>'+marker+type+'</small><small class="cr-status" data-source="'+p.access+'">'+badges[p.access]+'</small></div></summary><div class="cr-detail">'+glossary(proof)+links(openMap,p.source?link(p.source,'GitHub repository'):'',p.demo&&p.source!==p.demo?link(p.demo,'Project page'):'','<button data-gallery="'+key+'">Gallery entry ↗</button>')+'</div></details>'
   }
+  const corpus=new Map(projects.map(p=>{
+    const x=work.get(p.projectKey)
+    return [p.projectKey,fold([p.scope,p.name,p.id,p.repoId,p.area,p.type,p.family,p.classification,p.desc,p.basis,p.source,
+      ...x.aliases,...x.minedSkills,...p.chapters.map(i=>chapters.find(c=>c.order===i)?.name)].join(' '))]
+  }))
+  const galleryTerms=new Map()
   function matching() {
-    const q=search.value.trim().toLowerCase().split(/\s+/)
+    const q=fold(search.value).split(' ').filter(Boolean)
     return projects.filter(p=>{
-      const x=work.get(p.repoId)
-      const status={all:true,requests:x.requests>0,replies:!x.requests&&x.replyOnly>0,source:!x.requests&&!x.replyOnly,release:p.releases.length>0,chapters:p.chapters.length>0}
-      const text=[gallery.querySelector('[data-repo-id="'+p.repoId+'"]')?.dataset.search,p.name,p.id,p.repoId,p.type,p.family,p.classification,p.desc,p.source,...x.aliases,...x.minedSkills,...p.chapters.map(i=>chapters.find(c=>c.order===i)?.name)].join(' ').toLowerCase()
+      if(access!=='all'&&p.access!==access)return false
+      if(area.value!=='all'&&area.value!==p.area&&area.value!==p.scope)return false
+      const x=work.get(p.projectKey)
+      const status={all:true,node:p.classification==='Node',requests:x.requests>0,replies:!x.requests&&x.replyOnly>0,source:!x.requests&&!x.replyOnly&&!x.titleOnly,release:p.releases.length>0,chapters:p.chapters.length>0}
+      const text=corpus.get(p.projectKey)+' '+(galleryTerms.get(p.projectKey)||'')
       return status[filter.value]&&q.every(word=>text.includes(word))
     }).sort((p,q)=>{
-      const cmp={date:q.sourceDate.localeCompare(p.sourceDate),origin:p.repositoryCreated.localeCompare(q.repositoryCreated),amount:work.get(q.repoId).requests-work.get(p.repoId).requests,name:0}
+      const x=work.get(p.projectKey),y=work.get(q.projectKey)
+      const cmp={date:compared(recent(p,x),recent(q,y),true),origin:compared(p.repositoryCreated,q.repositoryCreated),amount:y.requests-x.requests,name:0}
       return cmp[order.value]||p.name.localeCompare(q.name)
     })
   }
@@ -229,51 +276,59 @@
     const rows=matching()
     if(reset)page=0
     const pages=Math.ceil(rows.length/pageSize)
-    const start=page*pageSize
+    const start=compact?0:page*pageSize
     element('cr-found').dataset.matches=rows.length
-    element('cr-found').textContent=rows.length?(start+1)+'–'+Math.min(start+pageSize,rows.length)+' of '+rows.length+' projects':'No project matches this selection.'
-    const visible=rows.slice(start,start+pageSize)
-    element('cr-projects').hidden=grid
+    element('cr-found').textContent=rows.length?(compact?'':(start+1)+'–'+Math.min(start+pageSize,rows.length)+' of ')+rows.length+(rows.length===1?' project':' projects'):'No project matches this selection.'
+    const visible=compact?rows:rows.slice(start,start+pageSize)
+    const index=element('cr-index')
+    index.hidden=!compact
+    index.innerHTML=compact?rows.map(p=>'<a href="#record-'+e(p.projectKey)+'"><strong>'+e(p.name)+'</strong><small>'+e(p.area==='Other'?'Other work':p.area)+' · <span class="cr-status" data-source="'+p.access+'">'+badges[p.access]+'</span></small></a>').join(''):''
+    element('cr-projects').hidden=grid||compact
     gallery.hidden=!grid
     element('cr-gallery-slot').hidden=!grid
     element('cr-grid-mode').setAttribute('aria-pressed',grid)
-    element('cr-list-mode').setAttribute('aria-pressed',!grid)
-    element('cr-projects').innerHTML=grid?'':visible.map(detail).join('')
+    element('cr-list-mode').setAttribute('aria-pressed',!grid&&!compact)
+    element('cr-index-mode').setAttribute('aria-pressed',compact)
+    element('cr-projects').innerHTML=grid||compact?'':visible.map(detail).join('')
     if(grid){
       for(const card of gallery.querySelectorAll('.project-card')){
-        const rank=visible.findIndex(x=>x.repoId===Number(card.dataset.repoId))
+        const rank=visible.findIndex(x=>x.projectKey===card.dataset.repoId)
         card.hidden=rank<0
         card.style.order=rank
       }
       for(const p of visible){
-        const card=gallery.querySelector('[data-repo-id="'+p.repoId+'"]')
+        const card=gallery.querySelector('[data-repo-id="'+p.projectKey+'"]')
         if(card)card.parentElement.append(card)
       }
     }
-    element('cr-pager').innerHTML=pages>1?'<button data-page="-1" '+(page?'':'disabled')+'>← Previous</button><span class="cr-caption">Page '+(page+1)+' of '+pages+'</span><button data-page="1" '+(page<pages-1?'':'disabled')+'>Next →</button>':''
+    element('cr-pager').innerHTML=!compact&&pages>1?'<button data-page="-1" '+(page?'':'disabled')+'>← Previous</button><span class="cr-caption">Page '+(page+1)+' of '+pages+'</span><button data-page="1" '+(page<pages-1?'':'disabled')+'>Next →</button>':''
   }
-  element('cr-list-mode').onclick=()=>{grid=false;list(false)}
-  element('cr-grid-mode').onclick=()=>{grid=true;list(false)}
+  element('cr-list-mode').onclick=()=>{compact=false;grid=false;list(false)}
+  element('cr-grid-mode').onclick=()=>{compact=false;grid=true;list(false)}
+  element('cr-index-mode').onclick=()=>{compact=true;grid=false;list(false)}
   function jumpProject(id,asGrid=false) {
-    const p=projects.find(p=>p.repoId===Number(id))
+    const p=directory.get(String(id))
     if(!p)return
+    compact=false
     grid=asGrid
-    resetAll()
+    if(!matching().includes(p))resetAll()
     page=Math.floor(matching().indexOf(p)/pageSize)
     list(false)
     if(asGrid){
-      const card=gallery.querySelector('[data-repo-id="'+p.repoId+'"]')
+      const card=gallery.querySelector('[data-repo-id="'+p.projectKey+'"]')
       if(card){card.tabIndex=-1;card.focus({preventScroll:true});move(card)}
       return
     }
-    const item=element('record-'+p.repoId)
+    const item=element('record-'+p.projectKey)
     item.open=true
     item.querySelector('summary').focus({preventScroll:true})
     move(item)
   }
-  function resetAll(){ search.value='';filter.value='all';order.value='date';list() }
+  function resetAll(){ search.value='';filter.value=area.value='all';order.value='amount';setAccess('all');list() }
+  for(const b of choices)b.onclick=()=>{setAccess(b.dataset.access);list()}
+  document.addEventListener('portfolio-search-reset',()=>{setAccess('all');area.value='all'})
   element('cr-reset').onclick=resetAll
-  search.oninput=filter.onchange=order.onchange=()=>list()
+  search.oninput=filter.onchange=order.onchange=area.onchange=()=>list()
   document.addEventListener('click',ev=>{
     const button=ev.target.closest('[data-step],[data-project],[data-to-step],[data-page],[data-gallery],[data-find-pattern],[data-atlas]')
     if(!button||!button.closest('main'))return
@@ -287,34 +342,37 @@
       window.findPattern(b.findPattern)
       move(element('complete-skill-codex'))
     }
-    if(b.atlas && window.hapaAtlasAvailable && window.parent!==window)window.parent.postMessage({source:'living-resume',type:b.atlas,repoId:Number(b.repo)||null},'*')
+    if(b.atlas && window.hapaAtlasAvailable && window.parent!==window)window.parent.postMessage({source:'living-resume',type:b.atlas,projectKey:b.repo||null},'*')
   })
   function route(anchor) {
     const key=typeof anchor==='string'?anchor:location.hash.slice(1)
     const stepId=trail.findIndex(x=>'practice-'+x.date===key)
     if(stepId!==-1){trailView(stepId);move(element('practice'))}
-    else if(key==='portfolio'){grid=true;list(false);move(element('builds'))}
+    else if(key==='directory'){compact=true;grid=false;order.value='name';list();move(element('builds'))}
+    else if(key==='portfolio'){compact=false;grid=true;list(false);move(element('builds'))}
     else if(key.startsWith('project-')){
       const entry=element(key)?.closest('[data-repo-id]')
       if(entry)jumpProject(entry.dataset.repoId,true)
     }
     else if(key==='counting')panel('method',true)
     else if(key.startsWith('contribution/')&&Object.hasOwn(views,key.split('/')[1]))panel(key.split('/')[1],true)
-    else if(/^record-\d+$/.test(key)) jumpProject(key.slice(7))
+    else if(/^record-[a-z0-9-]+$/.test(key)) jumpProject(key.slice(7))
   }
-  const allApps=data('hapa-app-turn-skill-layer').entries
-  element('association-records').innerHTML=allApps.filter(x=>!x.repoId).map(x=>'<article class="turn-layer-card"><h3>'+e(x.app)+'</h3><strong>'+n(x.requests)+'</strong><small>requests · '+n(x.replyOnly)+' replies only · '+n(x.titleOnly)+' titles only</small><p>'+x.minedSkills.map(label=>'<button class="turn-skill" data-find-pattern="'+e(label)+'">'+e(label)+'</button>').join('')+'</p>'+(x.repoId?'<button class="cr-source-link" data-project="'+x.repoId+'">Open project ↗</button>':'<small>From the early design stories</small>')+'</article>').join('')
   for(const story of chapters) {
     const projectsHere=projects.filter(p=>p.chapters.includes(story.order))
     const cell=element('design-story-'+story.order)?.firstElementChild
     if (!cell) continue
-    for(const p of projectsHere)cell.insertAdjacentHTML('beforeend','<button class="cr-source-link" data-project="'+p.repoId+'">See '+e(p.name)+' ↗</button>')
+    for(const p of projectsHere)cell.insertAdjacentHTML('beforeend','<button class="cr-source-link" data-project="'+p.projectKey+'">See '+e(p.name)+' ↗</button>')
   }
   calendar()
   trailView(0)
   list()
   window.profileRoute=route
   window.addEventListener('hashchange',route)
-  window.addEventListener('gallery-ready',()=>{list(false);if(location.hash.startsWith('#project-'))route()})
+  window.addEventListener('gallery-ready',()=>{
+    for(const c of gallery.querySelectorAll('[data-repo-id]'))galleryTerms.set(c.dataset.repoId,fold(c.dataset.search))
+    list(false)
+    if(/^#(project|record)-/.test(location.hash))route()
+  })
   route()
 })()

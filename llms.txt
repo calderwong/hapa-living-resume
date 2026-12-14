@@ -5,10 +5,16 @@ Start with [Skills in practice](./index.html#practice) or profile.json → pract
 ## How to follow a decision
 
 1. Match the example’s date and repoId to decisionTrail in contributions.json. Check its asOf date, scope and source coverage before using any total.
-2. Look up repoId in github-portfolio.json and hapa-app-turn-skill-layer.json. A request describes direction. A revision shows the state of a project at a particular time.
+2. Look up repoId in github-portfolio.json. Join each project to hapa-app-turn-skill-layer.json by projectKey. Local projects have distinct keys and null repoId values. A request describes direction. A revision shows project state at a particular time.
 3. Match pattern to the exact label in hapa-skill-codex.json. Use personal and personalThreads for Calder’s turns and conversations. Archive turns have a wider scope. Repetition measures activity.
 4. Find book.id in public-media-catalog.json. The reading questions connect subjects. The catalog includes saved items. Use knowledge-dashboard.json for the dated activity counts.
 5. Cite the relevant decision, source revision and counting definition. Describe individual contributions separately from outcomes achieved with agents.
+
+## Projects
+
+- All projects and coverage · ./github-portfolio.json or profile://calder/project-directory
+- Conversation matches and skills · ./hapa-app-turn-skill-layer.json or profile://calder/project-mentions
+- Browse ./index.html#directory or link to ./index.html#record-<projectKey>.
 
 ## More sources
 
@@ -52,7 +58,7 @@ Historical Hapa builds can be evaluated through a repeatable interviewer-and-arc
 - Economic and delivery numbers: conditional planning scenarios, not promises.
 - Knowledge Dashboard: public-safe aggregate counts only. It excludes titles, raw transcripts, private notes, source paths, URLs, and personal reading or watch lists. Topic totals overlap and must not be added together; topic-to-skill links are retrieval connections, not proficiency ratings.
 - Public Media Catalog: user-approved titles, creators, media classification, and canonical public links for books, audiobooks, Amazon/Prime records, and YouTube videos. It excludes raw transcripts, descriptions, notes, ratings, timestamps, and private source data. A catalog record does not prove completion, endorsement, or full viewing.
-- The public project directory follows the Hapa registry at the cited cutoff. Project types distinguish nodes, experiments, references and related editions.
+- The directory covers known projects across public code, work awaiting publication and local designs or builds. Use coverage.byScope for membership and coverage.byAccess for source availability. Only mapped capabilities count as nodes. Exclude supportingSources from project totals.
 
 ## Contact
 

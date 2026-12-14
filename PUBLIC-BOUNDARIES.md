@@ -6,7 +6,8 @@ This site is a public discovery surface, not a dump of Calder Wong's private wor
 
 - Professional experience is described as career context, with attribution to Calder or a linked source.
 - Hapa artifacts are labeled as public prototypes, MVPs, pre-release packages, or research surfaces unless an owning repository says otherwise.
-- Structured resources may link to public repositories, public demos, or public documentation.
+- The project directory includes work while its code awaits publication. It gives a description, project identity, source availability, applicable dates and aggregate conversation matches. A local project can be a documented design, a collection or a workflow within another application.
+- Structured resources may link to public repositories, public demos, or public documentation. Publication of an entry leaves source access unchanged.
 
 ## What is deliberately excluded
 
