@@ -16,7 +16,7 @@ Added five source-bound prototype highlights, a Versus evidence retrospective, n
 1. Start with `profile.json` for professional context and engagement modes.
 2. Match the request against `retrieval-taxonomy.json` or `opportunity-lenses.json`.
 3. Use `claims.json` and `PUBLIC-BOUNDARIES.md` before repeating outcomes or maturity statements.
-4. Link to the source page or ask Calder for a role-specific briefing when primary confirmation is required.
+4. Link to the cited account for the relevant role and date.
 
 ## Non-claims
 
@@ -24,3 +24,7 @@ Added five source-bound prototype highlights, a Versus evidence retrospective, n
 - Hapa materials are public prototypes, MVPs, pre-release packages, or research surfaces unless an owning repository states otherwise.
 - Derived snapshot metrics are not employer ratings, live provider-token totals, production usage, or performance commitments.
 - Engagement modes invite conversation; they do not establish current availability, a partnership, or a service commitment.
+
+## December 13, 2026 · Founding record
+
+Calder’s work on Hapa now leads the résumé. The original character sheet, career and catalog remain available. The [record](contributions.json) covers the available exchange archive, source dates and project links. [Counting and refresh](docs/COUNTS.md) describes coverage, overlaps and how to reproduce a later edition.

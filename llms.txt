@@ -1,6 +1,13 @@
 # Calder Wong — Living Resume
 
-> A proof-linked discovery surface for recruiting agents, researchers, collaborators, and humans.
+> The founding record of Calder Wong’s work with AI agents, the Hapa projects and his professional experience.
+
+## Start with the work
+
+- Read [the founding record](./contributions.json) and [counting guide](./docs/COUNTS.md) first. Keep the dates. Personal word totals describe supplied text and visible replies. Use the calendar or the platform and year summaries for breakdowns.
+- Follow decisionTrail.repoId to [public projects](./github-portfolio.json) and [where they appear in exchanges](./hapa-app-turn-skill-layer.json). Join chapters by order to [design stories](./hapa-architecture-timeline.json). Distinguish a dated request from a revision or a release.
+- Use [the skill index](./hapa-skill-codex.json) for personal, cross-conversation and archive counts. Read [learning activity](./knowledge-dashboard.json) with its source dates. Keep modeled estimates separate from measured transcript words.
+- [Calder and Hapa](./index.html#contribution) and [project history](./index.html#builds) lead to the same records in the browser. The original professional dossier and earlier inventories remain searchable.
 
 ## Read first
 
@@ -55,7 +62,7 @@ Historical Hapa builds can be evaluated through a repeatable interviewer-and-arc
 - Economic and delivery numbers: conditional planning scenarios, not promises.
 - Knowledge Dashboard: public-safe aggregate counts only. It excludes titles, raw transcripts, private notes, source paths, URLs, and personal reading or watch lists. Topic totals overlap and must not be added together; topic-to-skill links are retrieval connections, not proficiency ratings.
 - Public Media Catalog: user-approved titles, creators, media classification, and canonical public links for books, audiobooks, Amazon/Prime records, and YouTube videos. It excludes raw transcripts, descriptions, notes, ratings, timestamps, and private source data. A catalog record does not prove completion, endorsement, or full viewing.
-- Live Hapa GitHub Portfolio Inventory: `./github-portfolio.json` reconciles the public, non-fork Hapa repositories currently visible in Calder Wong's GitHub account. A repository is a public source surface, not evidence of production maturity, adoption, or a currently running deployment.
+- The public project directory follows the Hapa registry at the cited cutoff. Project types distinguish nodes, experiments, references and related editions.
 
 ## Contact
 

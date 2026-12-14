@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "identity": {
     "name": "Calder Wong",
     "alternateNames": [
@@ -44,6 +44,11 @@
       "consulting advisory and design partnership"
     ],
     "resources": [
+      "./contributions.json",
+      "./github-portfolio.json",
+      "./hapa-app-turn-skill-layer.json",
+      "./hapa-skill-codex.json",
+      "./knowledge-dashboard.json",
       "./llms.txt",
       "./CLAIMS.md",
       "./claims.json",
@@ -60,5 +65,11 @@
     "hapa": "Hapa artifacts are public prototypes, working MVPs, pre-release packages, or local-first research surfaces unless an owning repository states otherwise.",
     "derived": "Character Sheet counts and rankings are derived snapshots, not current provider-token totals, employer ratings, or production usage metrics.",
     "scenarios": "Economic and delivery estimates are conditional planning scenarios, not performance commitments."
+  },
+  "contributions": {
+    "scope": "Calder’s work before Hapa adds a second human contributor",
+    "record": "./contributions.json",
+    "projects": "./github-portfolio.json",
+    "counting": "./docs/COUNTS.md"
   }
 }

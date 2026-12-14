@@ -48,7 +48,7 @@
         "./living-resume-update-loop.json",
         "./claims.json#becu-open-banking"
       ],
-      "caveat": "Use source classes and confirmation flags before quoting outcomes or maturity."
+      "caveat": "Cite the dated source and identify whose account supports the outcome."
     },
     {
       "id": "fintech-open-banking",

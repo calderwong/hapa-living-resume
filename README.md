@@ -2,6 +2,14 @@
 
 [Open the live GitHub Pages demo](https://calderwong.github.io/hapa-living-resume/)
 
+## How Calder built Hapa
+
+[Read the founding record](index.html#contribution) or [explore the project history](index.html#builds). The opening screen separates words supplied and returned, learning activity, Hapa Cards, skill patterns and distinct tools. Use the dates to trace a request to a project, then open the source revision or release. The original character sheet, career history and learning catalog follow.
+
+For agents, start with [the contribution record](contributions.json) and [counting and refresh guide](docs/COUNTS.md). The [discovery index](agent-discovery.json) links the remaining resources.
+
+## Professional profile
+
 Hapa Living Resume is a public prototype that combines a living résumé, portfolio, Skill Codex, Proof Map, Hapa ecosystem timeline, and an agent-readable discovery surface. The live demo is based on Calder Wong: his professional experience, public Hapa work, and the knowledge-to-practice loop behind them. It is designed for people—recruiters, collaborators, and hiring teams—while also giving search and recruiting agents structured, source-aware paths through the same story.
 
 The larger purpose is a reusable scaffold for agent-readable professional context. An agent should be able to understand not only what a person has done, but the knowledge that informed the work, the decisions and patterns that emerged, the evidence behind claims, and how those capabilities were applied in practice. Calder’s site is the first working example, not a claim that every person’s story can be inferred automatically.
@@ -33,7 +41,7 @@ This is a public-safe projection, not a data dump. It deliberately distinguishes
 
 ## Verify discovery assets
 
-Before publishing, run `node scripts/verify-discovery.mjs`. It checks the canonical URL, crawler files, social-preview metadata, agent-discovery entry point, structured resources, and the CardAppPrototype case-study route.
+Run `python3 -B scripts/assemble-profile.py --check` to compare the page with its structured sources. Before publishing, run `node scripts/verify-discovery.mjs`. It checks the canonical URL, crawler files, social-preview metadata, agent-discovery entry point, structured resources, and the CardAppPrototype case-study route.
 
 
 ## Maintainer checks

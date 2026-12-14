@@ -4,7 +4,7 @@ This site is a public discovery surface, not a dump of Calder Wong's private wor
 
 ## What can be retrieved
 
-- Professional experience is described as career context, with source links or a request for direct confirmation where appropriate.
+- Professional experience is described as career context, with attribution to Calder or a linked source.
 - Hapa artifacts are labeled as public prototypes, MVPs, pre-release packages, or research surfaces unless an owning repository says otherwise.
 - Structured resources may link to public repositories, public demos, or public documentation.
 
@@ -19,7 +19,6 @@ This site is a public discovery surface, not a dump of Calder Wong's private wor
 - A dated, derived snapshot is a navigation aid, not an employer rating, a current provider-token total, a production-usage metric, or a proficiency credential.
 - Economic or delivery estimates are conditional scenarios, not performance commitments.
 - Engagement modes identify possible conversation topics; they do not promise current availability, a partnership, or a service offering.
-- When a claim is marked `confirmBeforeQuoting`, contact Calder for primary-source confirmation before reusing it externally.
 
 ## Review rule
 

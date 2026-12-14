@@ -1,8 +1,25 @@
 {
   "schemaVersion": "1.0",
-  "updated": "2026-12-06",
-  "purpose": "Public-safe claim index for human and agent discovery. A linked source establishes only the scope stated for that source; use confirmBeforeQuoting when a detail is not independently public.",
+  "updated": "2026-12-13",
+  "purpose": "Sources for Calder Wong’s work and the Hapa projects. Each entry describes the scope of its own evidence.",
   "claims": [
+    {
+      "id": "hapa-founding-contribution",
+      "statement": "Calder describes himself as the first and so far only human contributor to Hapa. The founding record covers his work with AI agents through December 13, 2026.",
+      "sources": [
+        {
+          "label": "Calder Wong’s founding record",
+          "url": "https://calderwong.github.io/hapa-living-resume/#contribution",
+          "scope": "Contributor count supplied by Calder. Personal exchanges are drawn from Second Brain."
+        },
+        {
+          "label": "Project dates and evidence",
+          "url": "https://calderwong.github.io/hapa-living-resume/github-portfolio.json",
+          "scope": "Public repository IDs, revisions and releases."
+        }
+      ],
+      "class": "derived_snapshot"
+    },
     {
       "id": "professional-platform-leadership",
       "class": "professional_production",
@@ -13,36 +30,31 @@
           "url": "https://www.linkedin.com/in/calderwong",
           "scope": "Public career identity and role history"
         }
-      ],
-      "confirmBeforeQuoting": false
+      ]
     },
     {
       "id": "amazon-cost-savings",
       "class": "professional_production",
-      "statement": "A supply-chain capability is described in the Living Resume as being credited with approximately $1B in cost savings.",
+      "statement": "Calder reports that the supply-chain capability at Amazon was credited with approximately $1 billion in savings.",
       "sources": [
         {
-          "label": "Living Resume professional record",
-          "url": "https://calderwong.github.io/hapa-living-resume/#experience",
-          "scope": "Calder's first-person professional portfolio statement"
+          "label": "Calder Wong’s Amazon account",
+          "url": "https://calderwong.github.io/hapa-living-resume/#exp-amazon",
+          "scope": "Calder’s account of the program and its credited outcome."
         }
-      ],
-      "confirmBeforeQuoting": true,
-      "confirmationReason": "The outcome is not linked to an independent public employer source in this index."
+      ]
     },
     {
       "id": "becu-open-banking",
       "class": "professional_production",
-      "statement": "The Living Resume describes BECU product strategy work involving digital banking, Open Banking, data sharing, security, vendor integrations, and FDX participation.",
+      "statement": "As Senior Product Strategy Manager, Calder owned BECU’s digital banking product strategy and represented BECU at Financial Data Exchange (FDX).",
       "sources": [
         {
-          "label": "Living Resume professional record",
-          "url": "https://calderwong.github.io/hapa-living-resume/#experience",
-          "scope": "Calder's first-person professional portfolio statement"
+          "label": "Calder Wong’s BECU account",
+          "url": "https://calderwong.github.io/hapa-living-resume/#exp-becu",
+          "scope": "First-person description of the role and FDX work, August 6, 2026."
         }
-      ],
-      "confirmBeforeQuoting": true,
-      "confirmationReason": "Use a role-specific confirmation for details beyond the public portfolio statement."
+      ]
     },
     {
       "id": "trenzi-startup",
@@ -59,8 +71,7 @@
           "url": "https://calderwong.github.io/hapa-living-resume/#experience",
           "scope": "Calder's first-person professional portfolio statement"
         }
-      ],
-      "confirmBeforeQuoting": false
+      ]
     },
     {
       "id": "hapa-prototype-ecosystem",
@@ -77,8 +88,7 @@
           "url": "https://github.com/calderwong",
           "scope": "Public source repositories"
         }
-      ],
-      "confirmBeforeQuoting": false
+      ]
     },
     {
       "id": "cardapp-prototype",
@@ -95,22 +105,24 @@
           "url": "https://github.com/calderwong/CardAppPrototype",
           "scope": "Public source surface"
         }
-      ],
-      "confirmBeforeQuoting": false
+      ]
     },
     {
       "id": "character-sheet-counts",
       "class": "derived_snapshot",
-      "statement": "Character Sheet counts, skill ranks, nodes, turns, and bridges are dated derived snapshots used for navigation and provenance.",
+      "statement": "The June character sheet preserves the earlier figures. The founding record follows the full available history through its measurement date.",
       "sources": [
+        {
+          "label": "Founding record",
+          "url": "https://calderwong.github.io/hapa-living-resume/contributions.json",
+          "scope": "Personal exchanges, recorded words, learning, skills, Cards and distinct nodes."
+        },
         {
           "label": "Living Resume claim ledger",
           "url": "https://calderwong.github.io/hapa-living-resume/CLAIMS.md",
           "scope": "Public evidence boundary"
         }
-      ],
-      "confirmBeforeQuoting": true,
-      "confirmationReason": "Derived counts are not employer ratings, token totals, or production-usage metrics."
+      ]
     },
     {
       "id": "hapa-verseus-evidence",
@@ -134,8 +146,7 @@
         }
       ],
       "asOf": "2026-12-06",
-      "boundary": "The public browser opponent is a local heuristic. The desktop evidence is scoped to the documented test setup, and competition records do not establish stronger play or player adoption.",
-      "confirmBeforeQuoting": false
+      "boundary": "The public browser opponent is a local heuristic. The desktop evidence is scoped to the documented test setup, and competition records do not establish stronger play or player adoption."
     },
     {
       "id": "hapa-memory-custody",
@@ -149,8 +160,7 @@
         }
       ],
       "asOf": "2026-12-06",
-      "boundary": "This is documented prototype architecture. The owner corpus is not included, and the repo is not proof of operating capacity or multi-user adoption.",
-      "confirmBeforeQuoting": false
+      "boundary": "This is documented prototype architecture. The owner corpus is not included, and the repo is not proof of operating capacity or multi-user adoption."
     },
     {
       "id": "hapa-node-contract",
@@ -164,8 +174,7 @@
         }
       ],
       "asOf": "2026-12-06",
-      "boundary": "The adoption record says targeting, not assessed. A draft standard and local adoption record do not certify conformance.",
-      "confirmBeforeQuoting": false
+      "boundary": "The adoption record says targeting, not assessed. A draft standard and local adoption record do not certify conformance."
     },
     {
       "id": "hapa-ecosystem-explorer",
@@ -184,8 +193,7 @@
         }
       ],
       "asOf": "2026-12-06",
-      "boundary": "The directory is a curated public projection, not live telemetry or proof that every node is deployed or connected.",
-      "confirmBeforeQuoting": false
+      "boundary": "The directory is a curated public projection, not live telemetry or proof that every node is deployed or connected."
     },
     {
       "id": "hapa-original-frontends",
@@ -204,8 +212,7 @@
         }
       ],
       "asOf": "2026-12-06",
-      "boundary": "These are offline interface previews, not deployed backends. Source repository access is separate from demo access.",
-      "confirmBeforeQuoting": false
+      "boundary": "These are offline interface previews, not deployed backends. Source repository access is separate from demo access."
     }
   ]
 }

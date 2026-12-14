@@ -2,6 +2,8 @@
 
 Status: public static prototype/release projection, separate from private sources.
 
+- [Founding record and how to refresh it](COUNTS.md)
+- [Measured contribution data](../contributions.json)
 - [Purpose, setup and verification](../README.md)
 - [Agent boundaries](../AGENTS.md)
 - [Public data boundaries](../PUBLIC-BOUNDARIES.md)

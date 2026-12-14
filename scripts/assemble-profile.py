@@ -131,6 +131,24 @@ def assemble(data_only=False):
             check(sum(x.get(k,0) for x in cells)==t[k],'drift '+k)
         check(sum(z['withinHapa'][group]['totals'][k] for group in
                   ('requests','replyOnly','titleOnly','other'))==t[k],'scope drift')
+    snapshot=records['hapa-productivity-metrics.json']['metrics']
+    check(a['nodes']==snapshot['verifiedMapNodes']==snapshot['hapaNodes'],'node scope')
+    check(a['indexRecords']==snapshot['nodeIndexRecords'],'node index')
+    check(a['withChapters']==sum(bool(r['chapters']) for r in rows),'chapter match')
+    check(len({r['source'].casefold().rstrip('/') for r in rows})==len(ids),'duplicate repository')
+    check(len([r for r in apps if r['repoId']])==len(rows),'duplicate conversation mapping')
+    check(z['asOf']==records['profile.json']['updated']==records['agent-discovery.json']['updated'],'edition dates')
+    check(all(r['sources'] and all(s.get('scope') and s.get('url','').startswith('https://') for s in r['sources'])
+              for r in records['claims.json']['claims']),'statement without attribution')
+    check(all(r['proof'].endswith('/commit/'+r['sourceCommit']) and
+              re.fullmatch('[0-9a-f]{40}',r['sourceCommit']) and r['source'].startswith('https://github.com/')
+              for r in rows),'revision link drift')
+    check({r['name'] for r in z['decisionTrail'] if 'name' in r}==set(),'unexpected identity field')
+    check(t['exchanges']+z['archive']['otherPairs']==cards['turnCards'],'archive scope')
+    check(sk['crossConversation']<=sk['repeatPersonal']<=sk['personal']<=sk['archive'],'skill scopes')
+    check(sk['repeatPersonal']==sum(r['personal']>1 for r in codex),'skill repetition')
+    check(cards['indexed']==sum(cards[k] for k in ('wikiCards','skillCards','protocolCards','retainedPaths')),'Card libraries')
+    check(sum(c['events'] for c in z['learning']['channels'].values())==z['learning']['totals']['events'],'learning events')
     if data_only:
         return encode(records)
     link='<script id="founder-record" type="application/json">'+encode(records)+'</script>'
@@ -151,6 +169,9 @@ window.profileSource=function profileSource(name) {
                 lambda m:m[1]+encode(records['agent-discovery.json'])+m[2],page,flags=re.S)
     page=re.sub(r'(<script type="text/plain" id="llms-txt">).*?(</script>)',
                 lambda m:m[1]+(ROOT/'llms.txt').read_text().strip()+m[2],page,flags=re.S)
+    numbers={**a, **t, **cards, **sk, **z['learning']['totals']}
+    page=re.sub(r'(<(strong|span) data-current="(\w+)">)[\d,]*(</\2>)',
+                lambda m:m[1]+number(numbers[m[3]])+m[4],page)
     return page
 
 

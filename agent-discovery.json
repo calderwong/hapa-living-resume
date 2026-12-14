@@ -1,10 +1,13 @@
 {
   "name": "Calder Wong Living Resume Discovery Index",
-  "version": "1.3.0",
-  "updated": "2026-12-06",
+  "version": "2.0.0",
+  "updated": "2026-12-13",
   "status": "static discovery resource; not an executable agent endpoint",
-  "purpose": "Help recruiting, opportunity-matching, and research agents locate relevant experience, Hapa proof surfaces, evidence classes, and human contact paths.",
+  "purpose": "Read Calder’s work with AI agents and the evidence for Hapa’s development alongside his full professional history.",
   "entrypoints": {
+    "contributions": "./contributions.json",
+    "countingGuide": "./docs/COUNTS.md",
+    "projectDirectory": "./github-portfolio.json",
     "humanProfile": "./index.html",
     "structuredProfile": "./profile.json",
     "agentGuide": "./llms.txt",
@@ -31,6 +34,9 @@
     "recentWork": "./recent-work.json"
   },
   "crawlWorkflow": [
+    "Start with contributions. Read definitions, the asOf date, calendar, decisionTrail and source coverage.",
+    "Join decisionTrail to projectDirectory and appTurnSkillLayer by repoId. Join project chapters to architectureTimeline by order. Keep repeated mentions, revision dates and release dates separate.",
+    "Use hapaSkillCodex for personal exchanges, distinct conversations and full archive counts by pattern. Use knowledgeDashboard for recorded learning and dated source coverage.",
     "Read structuredProfile for role targets, engagement modes, and truth boundaries.",
     "Use humanProfile headings and searchable text to find role-relevant evidence.",
     "Check claimLedger before describing claims, metrics, maturity, or outcomes.",
@@ -82,5 +88,5 @@
       ]
     }
   ],
-  "verification": "Treat each claim according to its source class in CLAIMS.md. Contact the named person for primary-source confirmation or a tailored briefing."
+  "verification": "Cite the source, scope and date that support each claim. The request history, project revisions and releases answer different questions."
 }
