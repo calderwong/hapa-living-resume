@@ -85,7 +85,7 @@ def header(z):
 <section class="record cr-work" id="builds" aria-labelledby="work-title">
   <div class="cr-eyebrow"><i></i> Hapa · Development history</div>
   <h2 id="work-title">From a request to a working tool</h2>
-  <p class="cr-lede">The questions below come from Calder’s conversations. Follow the dates to see what he asked for, then inspect the projects to see what exists.</p>
+  <p class="cr-lede">Choose a date to see what Calder asked for. Each request leads to a project where you can inspect the work.</p>
   <div id="cr-trail"></div>
   <header class="cr-spread cr-project-header"><h3>All {n(a['publicProjects'])} public projects</h3><a href="./github-portfolio.json" class="cr-code">Project data ↗</a></header>
   <p class="cr-lede">Each project has a dated source revision. The <a href="#architecture-timeline">{n(a['chapters'])} design stories</a> explain how decisions crossed projects. Some projects share a story. Others have several.</p>
