@@ -1,5 +1,7 @@
 # Calder Wong · Hapa contribution record
 
+**Historical edition (December 13, 2026).** Use [current Hapa agent data](https://calderwong.github.io/hapa-ecosystem-flowcraft/Hapa-Constellations/agent-data.html) or the [current human résumé](https://calderwong.github.io/hapa-ecosystem-flowcraft/Hapa-Constellations/#origins) for current measures. The historic counts below use their own definitions and should not be merged with the new edition.
+
 Start with [Skills in practice](./index.html#practice) or profile.json → practice.examples. The record connects Calder’s requests, work with AI agents, public source revisions and books on related subjects.
 
 ## How to follow a decision

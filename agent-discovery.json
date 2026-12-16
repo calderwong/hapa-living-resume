@@ -3,6 +3,14 @@
   "version": "2.0.0",
   "updated": "2026-12-13",
   "status": "static discovery resource; not an executable agent endpoint",
+  "edition": {
+    "kind": "historical",
+    "snapshot": "2026-12-13",
+    "currentHuman": "https://calderwong.github.io/hapa-ecosystem-flowcraft/Hapa-Constellations/#origins",
+    "currentAgent": "https://calderwong.github.io/hapa-ecosystem-flowcraft/Hapa-Constellations/agent-data.html",
+    "currentActivity": "https://calderwong.github.io/hapa-ecosystem-flowcraft/Hapa-Constellations/Skill-Activity.json",
+    "scope": "This edition preserves its dated portfolio and counts. Read current measurements from Hapa Constellations. Do not merge counts with different definitions."
+  },
   "purpose": "Read Calder’s work with AI agents and the evidence for Hapa’s development alongside his full professional history.",
   "entrypoints": {
     "contributions": "./contributions.json",
