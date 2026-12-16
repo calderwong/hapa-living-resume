@@ -7,7 +7,10 @@
     "currentHuman": "https://calderwong.github.io/hapa-ecosystem-flowcraft/Hapa-Constellations/#origins",
     "currentAgent": "https://calderwong.github.io/hapa-ecosystem-flowcraft/Hapa-Constellations/agent-data.html",
     "currentActivity": "https://calderwong.github.io/hapa-ecosystem-flowcraft/Hapa-Constellations/Skill-Activity.json",
-    "scope": "This edition preserves its dated portfolio and counts. Read current measurements from Hapa Constellations. Do not merge counts with different definitions."
+    "currentOwner": "Hapa Constellations",
+    "currentRole": "Primary maintained public résumé",
+    "currentSourceSchema": "hapa.constellations.public-state/1",
+    "scope": "This standalone résumé preserves its dated portfolio and counts for provenance. Its current-counts panel reads the canonical Constellations agent-data page directly; this archive does not store a second copy of the current totals. Do not merge the two editions."
   },
   "identity": {
     "name": "Calder Wong",

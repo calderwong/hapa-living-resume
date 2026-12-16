@@ -1,6 +1,8 @@
 # Hapa Living Resume
 
-[Open the live GitHub Pages demo](https://calderwong.github.io/hapa-living-resume/)
+[Open the standalone provenance edition](https://calderwong.github.io/hapa-living-resume/) · [Primary maintained résumé](https://calderwong.github.io/hapa-ecosystem-flowcraft/Hapa-Constellations/#origins)
+
+The standalone page preserves the December 13, 2026 edition and the original interface. Its current-counts panel fetches the [same public evidence page](https://calderwong.github.io/hapa-ecosystem-flowcraft/Hapa-Constellations/agent-data.html) used by agents. If that page is unavailable, the standalone still works as an archive; it never substitutes archival totals for current ones.
 
 ## Explore the work behind Hapa
 

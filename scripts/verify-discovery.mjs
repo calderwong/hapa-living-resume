@@ -39,6 +39,17 @@ const [html, robots, sitemap, profile, claims, publicBoundaries, releaseNotes, e
 JSON.parse(profile);
 const claimIndex = JSON.parse(claims);
 const discoveryIndex = JSON.parse(discovery);
+const canonicalEdition = 'https://calderwong.github.io/hapa-ecosystem-flowcraft/Hapa-Constellations/agent-data.html';
+const profileEdition = JSON.parse(profile).edition;
+const currentReader = await readFile('scripts/current-edition.js','utf8');
+if (profileEdition?.kind !== 'historical' || profileEdition.currentAgent !== canonicalEdition ||
+    discoveryIndex.edition?.currentAgent !== canonicalEdition ||
+    !html.includes('id="current-resume-source" href="' + canonicalEdition + '"') ||
+    !html.includes('src="./scripts/current-edition.js"') ||
+    !currentReader.includes('fetch(canonical') || !currentReader.includes('counts.replaceChildren()')) {
+  throw new Error('Current figures must use the primary published data page, separate from the provenance snapshot.');
+}
+
 const retrievalTaxonomy = JSON.parse(taxonomy);
 const economicGuide = JSON.parse(economics);
 const briefingPackets = JSON.parse(briefings);
